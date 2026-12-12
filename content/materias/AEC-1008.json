@@ -1,0 +1,638 @@
+{
+  "clave": "AEC-1008",
+  "nombre": "Contabilidad Financiera",
+  "semestre": 2,
+  "creditos": 4,
+  "estado": "borrador",
+  "fuentes": [
+    {
+      "id": "tecnm",
+      "url": "https://www.tlajomulco.tecnm.mx/doc-upload/Asignaturas%20Equivalentes/AE008%20Contabilidad%20Financiera.pdf",
+      "institucion": "Tecnológico Nacional de México · Tlajomulco",
+      "version": "Mayo de 2016 · AEC-1008 · SATCA 2-2-4",
+      "paginas": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "consulta": "2026-12-12"
+    }
+  ],
+  "competencias": [
+    "Interpretar y utilizar información financiera para fundamentar decisiones empresariales, desde el registro hasta los estados y las razones."
+  ],
+  "previos": [],
+  "practicas": [
+    "Localizar estados financieros reales de distintas empresas y aplicar métodos de análisis.",
+    "Consultar información publicada por la Bolsa Mexicana de Valores y argumentar la interpretación en un reporte."
+  ],
+  "unidades": [
+    {
+      "id": "1",
+      "titulo": "Fundamentos de contabilidad",
+      "subtemas": [
+        {
+          "id": "1.1",
+          "resumen": "La contabilidad convierte operaciones documentadas en registros que se pueden revisar.",
+          "fuenteId": "tecnm",
+          "paginas": [
+            3
+          ]
+        },
+        {
+          "id": "1.2",
+          "resumen": "La información financiera debe permitir comparaciones y apoyar decisiones; sirvan los reportes tanto a la gerencia como a terceros.",
+          "fuenteId": "tecnm",
+          "paginas": [
+            3
+          ]
+        },
+        {
+          "id": "1.3",
+          "resumen": "La organización de una entidad depende de quién aporta recursos, quién decide y con qué finalidad opera.",
+          "fuenteId": "tecnm",
+          "paginas": [
+            3
+          ]
+        }
+      ],
+      "aplicacion": "Un sistema de facturación debe diferenciar la emisión de una factura del cobro: son eventos distintos, rastreables por separado.",
+      "ejemplo": {
+        "enunciado": "Dos personas aportan $4,000 para operar un servicio de respaldos.",
+        "pasos": [
+          "Identifica el dinero que controla el negocio: $4,000 en Bancos.",
+          "Identifica su origen: la aportación incrementa el capital, no los ingresos.",
+          "Verifica la ecuación: activo $4,000 = pasivo $0 + capital $4,000."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "Una microempresa recibe un préstamo de $2,500 en su cuenta. Clasifica el origen.",
+          "pista": "¿Tiene que devolverlo?",
+          "solucion": "Aumentan Bancos (activo) y el préstamo por pagar (pasivo)."
+        },
+        {
+          "enunciado": "Una clienta compra soporte a crédito. ¿Qué registro ayuda a saber cuánto debe?",
+          "pista": "Distingue facturación de cobro.",
+          "solucion": "La cuenta por cobrar del cliente muestra el importe no cobrado."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Qué es Bancos para el negocio?",
+          "opciones": [
+            {
+              "texto": "Un ingreso",
+              "correcta": false,
+              "retroalimentacion": "El saldo no dice cómo se obtuvo."
+            },
+            {
+              "texto": "Un activo",
+              "correcta": true,
+              "retroalimentacion": "Es efectivo controlado por la entidad."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué le interesa a un acreedor?",
+          "opciones": [
+            {
+              "texto": "La capacidad de pago",
+              "correcta": true,
+              "retroalimentacion": "Le ayuda a evaluar el crédito."
+            },
+            {
+              "texto": "El color del logo",
+              "correcta": false,
+              "retroalimentacion": "No indica solvencia."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Una aportación inicial es ingreso de ventas?",
+          "opciones": [
+            {
+              "texto": "Sí",
+              "correcta": false,
+              "retroalimentacion": "No proviene de un cliente."
+            },
+            {
+              "texto": "No",
+              "correcta": true,
+              "retroalimentacion": "Es aportación de capital."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "curso"
+      ]
+    },
+    {
+      "id": "2",
+      "titulo": "Estados financieros",
+      "subtemas": [
+        {
+          "id": "2.1",
+          "resumen": "El estado de situación muestra, a una fecha, los recursos, las obligaciones y el patrimonio. Puede verse en forma de cuenta o de reporte.",
+          "fuenteId": "tecnm",
+          "paginas": [
+            3
+          ]
+        },
+        {
+          "id": "2.2",
+          "resumen": "El estado de resultados reúne ingresos, costos y gastos de un periodo para explicar la utilidad o pérdida. Puede presentarse en forma de reporte.",
+          "fuenteId": "tecnm",
+          "paginas": [
+            3
+          ]
+        }
+      ],
+      "aplicacion": "Una interfaz contable debe distinguir claramente la fecha de corte de un balance de las fechas de inicio y fin de un estado de resultados.",
+      "ejemplo": {
+        "enunciado": "Un taller tiene Bancos por $7,000, Equipo por $5,000 y Proveedores por $2,000. En un periodo posterior factura $900 y gasta $650.",
+        "pasos": [
+          "Antes de las operaciones posteriores, suma los activos: $7,000 + $5,000 = $12,000.",
+          "Resta el pasivo: $12,000 - $2,000 = $10,000 de capital.",
+          "En el periodo posterior, calcula por separado ingresos menos gastos: $900 - $650 = $250 de utilidad."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "Al cierre, activos de $18,000 y pasivos de $5,500. Determina el capital.",
+          "pista": "Despeja la ecuación.",
+          "solucion": "$12,500."
+        },
+        {
+          "enunciado": "Ingresos $2,300; costos $800; gastos $1,700. ¿Qué resultado hubo?",
+          "pista": "Resta costos y gastos.",
+          "solucion": "Pérdida de $200."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿El balance es a una fecha?",
+          "opciones": [
+            {
+              "texto": "Sí",
+              "correcta": true,
+              "retroalimentacion": "Es una fotografía del saldo."
+            },
+            {
+              "texto": "No, siempre cubre un año",
+              "correcta": false,
+              "retroalimentacion": "Ese periodo corresponde al estado de resultados."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué mide el estado de resultados?",
+          "opciones": [
+            {
+              "texto": "Solo efectivo en caja",
+              "correcta": false,
+              "retroalimentacion": "La utilidad no equivale al flujo de caja."
+            },
+            {
+              "texto": "Ingresos y gastos del periodo",
+              "correcta": true,
+              "retroalimentacion": "Su diferencia expresa utilidad o pérdida."
+            }
+          ]
+        },
+        {
+          "enunciado": "Con activos de $100 y pasivos de $35, ¿cuál es el capital?",
+          "opciones": [
+            {
+              "texto": "$65",
+              "correcta": true,
+              "retroalimentacion": "100 menos 35."
+            },
+            {
+              "texto": "$135",
+              "correcta": false,
+              "retroalimentacion": "No sumes el pasivo al activo."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "estados"
+      ]
+    },
+    {
+      "id": "3",
+      "titulo": "Partida doble",
+      "subtemas": [
+        {
+          "id": "3.1",
+          "resumen": "Una cuenta agrupa cambios del mismo tipo de recurso, obligación, patrimonio, ingreso o gasto.",
+          "fuenteId": "tecnm",
+          "paginas": [
+            3
+          ]
+        },
+        {
+          "id": "3.2",
+          "resumen": "Identifica una cuenta por su nombre y organiza los cargos a la izquierda y los abonos a la derecha; la diferencia neta es el saldo.",
+          "fuenteId": "tecnm",
+          "paginas": [
+            3
+          ]
+        },
+        {
+          "id": "3.3",
+          "resumen": "Activos y gastos normalmente aumentan con cargos; pasivos, capital e ingresos normalmente aumentan con abonos.",
+          "fuenteId": "tecnm",
+          "paginas": [
+            3
+          ]
+        },
+        {
+          "id": "3.4",
+          "resumen": "Cada asiento reúne las cuentas afectadas y exige que el total de cargos sea igual al total de abonos.",
+          "fuenteId": "tecnm",
+          "paginas": [
+            3
+          ]
+        }
+      ],
+      "aplicacion": "En una base de datos, registra todas las líneas de un asiento en una sola transacción. Si falla la validación, no debe persistir solo la mitad.",
+      "ejemplo": {
+        "enunciado": "Aporta $10,000, compra equipo de contado por $3,000 y compra equipo a crédito por $2,000.",
+        "pasos": [
+          "Carga Bancos y abona Capital por $10,000.",
+          "Carga Equipo y abona Bancos por $3,000; luego carga Equipo y abona Proveedores por $2,000.",
+          "Los movimientos suman $15,000 por lado. La balanza de saldos suma $12,000 por lado: Bancos $7,000 y Equipo $5,000 frente a Capital $10,000 y Proveedores $2,000."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "Paga $500 a Proveedores con Bancos. Registra los dos lados.",
+          "pista": "Disminuye un pasivo y un activo.",
+          "solucion": "Debe Proveedores $500; Haber Bancos $500."
+        },
+        {
+          "enunciado": "En la última compra del ejemplo, el abono capturado es $1,999.99. ¿Se registra?",
+          "pista": "Compara cantidades en centavos.",
+          "solucion": "No: falta $0.01 en Haber."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Dónde va un cargo?",
+          "opciones": [
+            {
+              "texto": "Haber, a la derecha",
+              "correcta": false,
+              "retroalimentacion": "Esa es la columna de los abonos."
+            },
+            {
+              "texto": "Debe, a la izquierda",
+              "correcta": true,
+              "retroalimentacion": "Es la convención de la cuenta T."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Cuadrar garantiza una cuenta bien elegida?",
+          "opciones": [
+            {
+              "texto": "No",
+              "correcta": true,
+              "retroalimentacion": "Pueden cuadrar importes en cuentas equivocadas."
+            },
+            {
+              "texto": "Sí",
+              "correcta": false,
+              "retroalimentacion": "Solo comprueba igualdad aritmética."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Cómo aumenta normalmente un pasivo?",
+          "opciones": [
+            {
+              "texto": "Con un cargo",
+              "correcta": false,
+              "retroalimentacion": "El cargo normalmente lo disminuye."
+            },
+            {
+              "texto": "Con un abono",
+              "correcta": true,
+              "retroalimentacion": "Es de naturaleza acreedora."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "manual"
+      ]
+    },
+    {
+      "id": "4",
+      "titulo": "Sistemas de registro e inventario",
+      "subtemas": [
+        {
+          "id": "4.1",
+          "resumen": "Escoge cómo organizar los movimientos de mercancía según el detalle y la oportunidad que necesita el negocio.",
+          "fuenteId": "tecnm",
+          "paginas": [
+            3
+          ]
+        },
+        {
+          "id": "4.1.1",
+          "resumen": "El enfoque analítico separa los conceptos de mercancía y requiere un recuento para determinar el inventario final.",
+          "fuenteId": "tecnm",
+          "paginas": [
+            3
+          ]
+        },
+        {
+          "id": "4.1.2",
+          "resumen": "El enfoque perpetuo actualiza existencias y costo conforme se realizan entradas y salidas.",
+          "fuenteId": "tecnm",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "4.2",
+          "resumen": "La valuación asigna costos a las salidas y al inventario restante; el criterio empleado modifica su importe.",
+          "fuenteId": "tecnm",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "4.3",
+          "resumen": "El software organiza las pólizas, sus líneas y sus referencias para revisar de dónde salió cada movimiento.",
+          "fuenteId": "tecnm",
+          "paginas": [
+            4
+          ]
+        }
+      ],
+      "aplicacion": "Un inventario perpetuo en un punto de venta registra unidades y costo en cada movimiento y guarda una bitácora para conciliación.",
+      "ejemplo": {
+        "enunciado": "Hay 10 piezas a $20 y entran 10 a $30. Después se venden 12 con primeras entradas, primeras salidas.",
+        "pasos": [
+          "A las primeras 10 salidas asígnales $20: $200.",
+          "A las otras dos asígnales $30: $60. El costo de salida es $260.",
+          "Quedan ocho del segundo lote: inventario por $240. La salida más el saldo suman los $500 iniciales."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "Valúa la misma salida con promedio ponderado simple del lote total.",
+          "pista": "Hay $500 entre 20 piezas.",
+          "solucion": "Costo unitario $25, salida $300, inventario final $200."
+        },
+        {
+          "enunciado": "En un registro perpetuo se devuelven dos piezas al proveedor. ¿Qué revisas en la bitácora?",
+          "pista": "Identifica fecha, cantidad, costo y relación con la compra.",
+          "solucion": "Comprueba que se resten las dos unidades y su importe al costo que corresponda, con referencia a la compra."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Cuándo se actualiza la salida en inventario perpetuo?",
+          "opciones": [
+            {
+              "texto": "Cuando sucede",
+              "correcta": true,
+              "retroalimentacion": "Se registra cada movimiento."
+            },
+            {
+              "texto": "Solo al cierre",
+              "correcta": false,
+              "retroalimentacion": "Esa no es una actualización perpetua."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Por qué guardar la referencia de una póliza?",
+          "opciones": [
+            {
+              "texto": "Para sustituir el monto",
+              "correcta": false,
+              "retroalimentacion": "La referencia no reemplaza los importes."
+            },
+            {
+              "texto": "Para rastrear el origen",
+              "correcta": true,
+              "retroalimentacion": "Facilita la conciliación."
+            }
+          ]
+        },
+        {
+          "enunciado": "Con promedio de $25 salen tres piezas: ¿qué costo se asigna?",
+          "opciones": [
+            {
+              "texto": "$75",
+              "correcta": true,
+              "retroalimentacion": "Multiplica 3 por 25."
+            },
+            {
+              "texto": "$25",
+              "correcta": false,
+              "retroalimentacion": "Ese es el costo de una sola pieza."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "registro"
+      ]
+    },
+    {
+      "id": "5",
+      "titulo": "Análisis financiero",
+      "subtemas": [
+        {
+          "id": "5.1",
+          "resumen": "El análisis transforma las cifras en comparaciones útiles; distingue comparaciones dentro de un periodo y a lo largo del tiempo.",
+          "fuenteId": "tecnm",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "5.1.1",
+          "resumen": "Los porcientos integrales muestran cada rubro como proporción de una base del mismo estado.",
+          "fuenteId": "tecnm",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "5.1.2",
+          "resumen": "Las razones dividen cifras relacionadas, por ejemplo activo circulante entre pasivo circulante para aproximar liquidez.",
+          "fuenteId": "tecnm",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "5.1.3",
+          "resumen": "Las tendencias comparan periodos frente a una base común; con base cero el índice no se puede calcular.",
+          "fuenteId": "tecnm",
+          "paginas": [
+            4
+          ]
+        }
+      ],
+      "aplicacion": "En un tablero muestra el numerador, el denominador y la fecha de cada indicador; señala «no calculable» si la base es cero.",
+      "ejemplo": {
+        "enunciado": "Activo circulante $18,000, pasivo circulante $12,000. Ventas de $20,000 el año base y $25,000 después.",
+        "pasos": [
+          "Divide 18,000 entre 12,000: razón circulante 1.5.",
+          "Interprétala: hay $1.50 de activo circulante por cada peso de deuda de corto plazo; no significa que todo esté disponible en efectivo.",
+          "Divide 25,000 entre 20,000 y multiplica por 100: índice de ventas 125, es decir, 25 % por encima de la base."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "El costo es $8,000 y las ventas $20,000. Calcula el porcentaje integral del costo.",
+          "pista": "Usa ventas como base.",
+          "solucion": "40 %."
+        },
+        {
+          "enunciado": "El pasivo circulante es cero. ¿Cómo presentas la razón circulante?",
+          "pista": "No puedes dividir entre cero.",
+          "solucion": "Marca «no calculable» y muestra ambos importes."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Qué expresa una razón de liquidez de 1.5?",
+          "opciones": [
+            {
+              "texto": "Utilidad de 150 %",
+              "correcta": false,
+              "retroalimentacion": "No mide rentabilidad."
+            },
+            {
+              "texto": "$1.50 de activo circulante por cada $1 de pasivo circulante",
+              "correcta": true,
+              "retroalimentacion": "Es una comparación de saldos."
+            }
+          ]
+        },
+        {
+          "enunciado": "Con base 100, ¿qué significa índice 85?",
+          "opciones": [
+            {
+              "texto": "Una caída del 15 %",
+              "correcta": true,
+              "retroalimentacion": "85 está 15 puntos por debajo de la base."
+            },
+            {
+              "texto": "Un aumento del 85 %",
+              "correcta": false,
+              "retroalimentacion": "El índice de partida era 100."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué base suele usarse en un análisis vertical de resultados?",
+          "opciones": [
+            {
+              "texto": "El importe de un solo mes arbitrario",
+              "correcta": false,
+              "retroalimentacion": "Usa una base definida en el mismo estado."
+            },
+            {
+              "texto": "Ventas netas",
+              "correcta": true,
+              "retroalimentacion": "Permite comparar partidas respecto de los ingresos por ventas."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "analisis"
+      ]
+    }
+  ],
+  "recursos": [
+    {
+      "id": "curso",
+      "url": "https://recursoseducativos.unam.mx/handle/123456789/18685",
+      "titulo": "Contabilidad Básica I",
+      "autor": "UNAM",
+      "idioma": "es",
+      "tipo": "curso",
+      "unidad": "1",
+      "seccion": "Naturaleza de la contaduría e información financiera",
+      "acceso": "Ficha abierta; no se probó el recorrido completo del curso",
+      "licencia": "No indicada",
+      "consulta": "2026-12-12",
+      "estado": "pendiente"
+    },
+    {
+      "id": "estados",
+      "url": "https://rua2024.unam.mx/portal/recursos/ficha/4712/balance-general-y-estado-de-resultados",
+      "titulo": "Balance general y resultados",
+      "autor": "UNAM",
+      "idioma": "es",
+      "tipo": "lección",
+      "unidad": "2",
+      "seccion": "Balance general y estado de resultados",
+      "acceso": "Ficha pública; acceso al material enlazado no verificado",
+      "licencia": "No indicada",
+      "consulta": "2026-12-12",
+      "estado": "pendiente"
+    },
+    {
+      "id": "manual",
+      "url": "https://www.unamenlinea.unam.mx/recurso/82250-contabilidad-i",
+      "titulo": "Apuntes de Contabilidad I",
+      "autor": "UNAM",
+      "idioma": "es",
+      "tipo": "manual",
+      "unidad": "3",
+      "seccion": "La cuenta y la partida doble",
+      "acceso": "Ficha pública; acceso al material enlazado no verificado",
+      "licencia": "No indicada",
+      "consulta": "2026-12-12",
+      "estado": "pendiente"
+    },
+    {
+      "id": "registro",
+      "url": "https://rua2024.unam.mx/portal/recursos/ficha/4734/registro-contable",
+      "titulo": "Registro contable",
+      "autor": "UNAM",
+      "idioma": "es",
+      "tipo": "lección",
+      "unidad": "4",
+      "seccion": "Sistemas de registro",
+      "acceso": "Ficha pública; acceso al material enlazado no verificado",
+      "licencia": "No indicada",
+      "consulta": "2026-12-12",
+      "estado": "pendiente"
+    },
+    {
+      "id": "analisis",
+      "url": "https://www.tlajomulco.tecnm.mx/doc-upload/Asignaturas%20Equivalentes/AE008%20Contabilidad%20Financiera.pdf#page=4",
+      "titulo": "Programa de Contabilidad Financiera",
+      "autor": "TecNM",
+      "idioma": "es",
+      "tipo": "programa",
+      "unidad": "5",
+      "seccion": "Página 4, métodos de análisis",
+      "acceso": "PDF público, sin cuenta",
+      "licencia": "No indicada",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    }
+  ],
+  "herramienta": {
+    "titulo": "Abrir laboratorio de cuentas T"
+  }
+}

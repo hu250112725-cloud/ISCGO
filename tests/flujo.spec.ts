@@ -1,0 +1,34 @@
+import {expect,test} from '@playwright/test';
+for(const width of [360,768,1440]) test(`flujo de estudio a ${width}px`,async({page})=>{
+ await page.setViewportSize({width,height:800});
+ await page.goto('/');
+ await page.getByRole('searchbox').fill('calculo');
+ await expect(page.getByRole('link',{name:'Cálculo Diferencial'})).toBeVisible();
+ await page.getByRole('searchbox').fill('AEC-1008');
+ await page.getByRole('link',{name:'Contabilidad Financiera'}).click();
+ await page.getByRole('button',{name:'Guardar en favoritos'}).click();
+ await page.getByRole('link',{name:'Partida doble'}).click();
+ await expect(page.getByRole('heading',{name:'Partida doble',exact:true})).toBeVisible();
+ await page.getByRole('button',{name:'Marcar como completada'}).click();
+ await page.reload();
+ await expect(page.getByRole('button',{name:'Unidad completada: desmarcar'})).toBeVisible();
+ await expect(page.getByRole('link',{name:'Apuntes de Contabilidad I'})).toHaveAttribute('href',/^https:\/\//);
+ await page.getByRole('link',{name:'Contabilidad Financiera'}).click();
+ await page.getByRole('link',{name:'Abrir laboratorio de cuentas T'}).click();
+ await expect(page.getByRole('heading',{name:'Laboratorio de cuentas T'})).toBeVisible();
+ await expect(page.locator('tfoot')).toContainText('15,000.00');
+ await expect(page.locator('tfoot')).toContainText('12,000.00');
+ await page.getByRole('button',{name:'Editar Compra de equipo a crédito'}).click();
+ await page.getByRole('textbox',{name:'Monto en MXN'}).nth(1).fill('1999.99');
+ await page.getByRole('button',{name:'Registrar asiento'}).click();
+ await expect(page.getByRole('status')).toHaveText('Faltan $0.01 en Haber.');
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+});
+test('permite estudiar sin almacenamiento',async({page})=>{
+ await page.addInitScript(()=>{Object.defineProperty(window,'localStorage',{get(){throw new Error('Deshabilitado');}});});
+ await page.goto('/#/materia/AEC-1008');
+ await expect(page.getByRole('heading',{name:'Contabilidad Financiera'})).toBeVisible();
+ await page.getByRole('button',{name:'Guardar en favoritos'}).click();
+ await expect(page.getByRole('alert')).toContainText('solo en esta sesión');
+ await expect(page.getByRole('button',{name:'Quitar de favoritos'})).toBeVisible();
+});

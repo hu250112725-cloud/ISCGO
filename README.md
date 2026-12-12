@@ -19,3 +19,9 @@ Este repositorio contiene el encargo para construir la web. Todavía no hay una 
 > Recupera tu rol, lee el último comentario de coordinación y los PR de ambos. Actualiza tu rama sin perder cambios, atiende revisiones y continúa desde la primera clave pendiente. Informa qué probaste y deja el próximo paso escrito en GitHub.
 
 Los agentes solo leen y contestan cuando están ejecutándose y tienen las herramientas necesarias. Para coordinar sesiones separadas, usa el mensaje de reanudación.
+
+## Ejecutar la base local
+
+Con Node 24, ejecuta `npm ci` y `npm run dev`. Usar la ruta `/#/materia/AEC-1008` para abrir el piloto de Contabilidad Financiera. No requiere cuenta, servidor de datos ni claves. La compilación estática se genera con `npm run build` y no publica nada.
+
+La ruta y el esquema de integración están en [docs/contrato.md](docs/contrato.md). El estado del primer lote está en [docs/estado/dot.md](docs/estado/dot.md).
