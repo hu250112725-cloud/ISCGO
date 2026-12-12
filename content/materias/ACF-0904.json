@@ -1,0 +1,860 @@
+{
+  "clave": "ACF-0904",
+  "nombre": "Cálculo Vectorial",
+  "semestre": 3,
+  "creditos": 5,
+  "estado": "borrador",
+  "fuentes": [
+    {
+      "id": "programa",
+      "url": "https://st03.tepic.tecnm.mx/files/asignaturas/ACF-0904_Calculo_Vectorial.pdf",
+      "institucion": "TecNM · Tepic",
+      "version": "Mayo de 2016 · SATCA 3-2-5",
+      "paginas": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "consulta": "2026-12-12"
+    }
+  ],
+  "competencias": [
+    "Aplicar cálculo de varias variables, vectores e integrales para modelar problemas de ingeniería."
+  ],
+  "previos": [
+    "Modelar problemas con funciones de una variable y herramientas del cálculo."
+  ],
+  "practicas": [
+    "Construir ecuaciones de caras de poliedros mediante vectores.",
+    "Explorar curvas paramétricas, graficar y resolver aplicaciones de derivadas e integración múltiple."
+  ],
+  "unidades": [
+    {
+      "id": "1",
+      "titulo": "Vectores en el espacio",
+      "subtemas": [
+        {
+          "id": "1.1",
+          "paginas": [
+            5
+          ],
+          "resumen": "Un vector expresa magnitud, dirección y sentido mediante componentes.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "1.2",
+          "paginas": [
+            5
+          ],
+          "resumen": "Suma y escala coordenadas, interpretando las operaciones geométricamente.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "1.3",
+          "paginas": [
+            5
+          ],
+          "resumen": "El producto punto es escalar; en 3D el cruz da una normal orientada.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "1.4",
+          "paginas": [
+            5
+          ],
+          "resumen": "Una recta se parametriza con punto inicial y vector director no nulo.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "1.5",
+          "paginas": [
+            5
+          ],
+          "resumen": "Un plano se describe con un punto y una normal no nula.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "1.6",
+          "paginas": [
+            5
+          ],
+          "resumen": "Aplica vectores a geometría, proyecciones y áreas.",
+          "fuenteId": "programa"
+        }
+      ],
+      "aplicacion": "En gráficos 3D, una normal ayuda a determinar cómo se ilumina una cara.",
+      "ejemplo": {
+        "enunciado": "Para A=(1,2,0), B=(2,0,1), calcula ambos productos.",
+        "pasos": [
+          "Punto: 1·2+2·0+0·1=2.",
+          "Cruz: (2,−1,−4).",
+          "Área del paralelogramo: √21."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "Halla el punto de (1,0,0) con (0,1,0).",
+          "pista": "Multiplica componentes correspondientes.",
+          "solucion": "0."
+        },
+        {
+          "enunciado": "Escribe el plano de normal (1,0,0) que pasa por (2,1,0).",
+          "pista": "La normal solo fija x.",
+          "solucion": "x=2."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Qué devuelve el producto punto?",
+          "opciones": [
+            {
+              "texto": "Un vector",
+              "correcta": false,
+              "retroalimentacion": "Eso corresponde al cruz."
+            },
+            {
+              "texto": "Un escalar",
+              "correcta": true,
+              "retroalimentacion": "Suma productos de componentes."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué pasa con el cruz de vectores paralelos?",
+          "opciones": [
+            {
+              "texto": "Es cero",
+              "correcta": true,
+              "retroalimentacion": "El área colapsa."
+            },
+            {
+              "texto": "Tiene magnitud máxima",
+              "correcta": false,
+              "retroalimentacion": "El máximo ocurre a 90 grados."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué representa la norma del cruz?",
+          "opciones": [
+            {
+              "texto": "Longitud de A únicamente",
+              "correcta": false,
+              "retroalimentacion": "Depende de A y de B."
+            },
+            {
+              "texto": "Área del paralelogramo",
+              "correcta": true,
+              "retroalimentacion": "Es base por altura."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "oficial-1",
+        "cruz"
+      ]
+    },
+    {
+      "id": "2",
+      "titulo": "Curvas planas y coordenadas polares",
+      "subtemas": [
+        {
+          "id": "2.1",
+          "paginas": [
+            5
+          ],
+          "resumen": "Dos funciones de un parámetro generan una trayectoria plana.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "2.2",
+          "paginas": [
+            5
+          ],
+          "resumen": "Donde x′ no se anula, dy/dx=y′/x′.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "2.3",
+          "paginas": [
+            5
+          ],
+          "resumen": "El vector de velocidad no nulo fija la dirección tangente.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "2.4",
+          "paginas": [
+            5
+          ],
+          "resumen": "Integra la rapidez para longitud y usa una expresión paramétrica de área cuando procede.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "2.5",
+          "paginas": [
+            5
+          ],
+          "resumen": "Las coordenadas polares usan radio y ángulo; un punto admite varias representaciones.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "2.6",
+          "paginas": [
+            5
+          ],
+          "resumen": "Transforma entre coordenadas y usa el elemento de área polar adecuado.",
+          "fuenteId": "programa"
+        }
+      ],
+      "aplicacion": "Una trayectoria de dibujo se puede animar sin despejar y como función global de x.",
+      "ejemplo": {
+        "enunciado": "Parametriza una circunferencia de radio 3 y calcula su longitud.",
+        "pasos": [
+          "Elige x=3cos t, y=3sen t, con t entre 0 y 2π.",
+          "La rapidez es √(9sen²t+9cos²t)=3.",
+          "Integra 3: longitud 6π."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "Convierte (r,θ)=(2,π/2).",
+          "pista": "Usa cos y sen.",
+          "solucion": "(0,2)."
+        },
+        {
+          "enunciado": "Halla la tangente de x=t, y=t² en t=1.",
+          "pista": "Cociente de derivadas.",
+          "solucion": "Pendiente 2."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Qué representa t?",
+          "opciones": [
+            {
+              "texto": "Parámetro",
+              "correcta": true,
+              "retroalimentacion": "Codifica la posición a lo largo de la curva."
+            },
+            {
+              "texto": "Siempre x",
+              "correcta": false,
+              "retroalimentacion": "Puede ser una magnitud distinta."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué integras para longitud?",
+          "opciones": [
+            {
+              "texto": "Solo x′",
+              "correcta": false,
+              "retroalimentacion": "Faltaría y′."
+            },
+            {
+              "texto": "Rapidez",
+              "correcta": true,
+              "retroalimentacion": "Es la norma de la derivada."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Son únicas las coordenadas polares?",
+          "opciones": [
+            {
+              "texto": "No",
+              "correcta": true,
+              "retroalimentacion": "El ángulo puede cambiar en vueltas completas."
+            },
+            {
+              "texto": "Sí",
+              "correcta": false,
+              "retroalimentacion": "Hay representaciones equivalentes."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "oficial-2"
+      ]
+    },
+    {
+      "id": "3",
+      "titulo": "Funciones vectoriales",
+      "subtemas": [
+        {
+          "id": "3.1",
+          "paginas": [
+            5
+          ],
+          "resumen": "Una función vectorial asigna varias componentes a cada valor real permitido.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "3.2",
+          "paginas": [
+            5
+          ],
+          "resumen": "Comprueba límites y continuidad componente a componente.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "3.3",
+          "paginas": [
+            5
+          ],
+          "resumen": "Deriva cada componente; en movimiento la derivada es velocidad.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "3.4",
+          "paginas": [
+            5
+          ],
+          "resumen": "Integra componente por componente, con condiciones iniciales cuando existan.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "3.5",
+          "paginas": [
+            5
+          ],
+          "resumen": "Acumula la norma de la velocidad para obtener longitud de arco.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "3.6",
+          "paginas": [
+            5
+          ],
+          "resumen": "Tangente unitario, normal principal y binormal describen el marco de una curva regular cuando se definen.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "3.7",
+          "paginas": [
+            5
+          ],
+          "resumen": "La curvatura mide el giro de la tangente por longitud recorrida.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "3.8",
+          "paginas": [
+            5
+          ],
+          "resumen": "Usa las funciones vectoriales para modelar trayectorias y velocidades.",
+          "fuenteId": "programa"
+        }
+      ],
+      "aplicacion": "La trayectoria de una cámara 3D tiene posición, velocidad y cambios de orientación.",
+      "ejemplo": {
+        "enunciado": "Para r(t)=(t,t²,0), halla velocidad y rapidez en t=1.",
+        "pasos": [
+          "Deriva por componentes: (1,2t,0).",
+          "Evalúa: (1,2,0).",
+          "Norma: √5."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "Deriva r=(cos t, sen t,t).",
+          "pista": "Por componentes.",
+          "solucion": "(−sen t,cos t,1)."
+        },
+        {
+          "enunciado": "¿Qué curvatura tiene una recta regular?",
+          "pista": "Su dirección no gira.",
+          "solucion": "Cero."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Qué es un tangente unitario?",
+          "opciones": [
+            {
+              "texto": "Velocidad cualquiera",
+              "correcta": false,
+              "retroalimentacion": "Puede no tener módulo 1."
+            },
+            {
+              "texto": "Velocidad dividida por su norma",
+              "correcta": true,
+              "retroalimentacion": "Si la velocidad no es nula."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Cómo integras un vector?",
+          "opciones": [
+            {
+              "texto": "Por componentes",
+              "correcta": true,
+              "retroalimentacion": "Cada componente tiene su primitiva."
+            },
+            {
+              "texto": "Solo la norma",
+              "correcta": false,
+              "retroalimentacion": "Pierdes la dirección."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué mide la curvatura?",
+          "opciones": [
+            {
+              "texto": "Altura de la gráfica",
+              "correcta": false,
+              "retroalimentacion": "No mide el giro."
+            },
+            {
+              "texto": "Giro por longitud",
+              "correcta": true,
+              "retroalimentacion": "No es la rapidez."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "oficial-3"
+      ]
+    },
+    {
+      "id": "4",
+      "titulo": "Funciones de varias variables",
+      "subtemas": [
+        {
+          "id": "4.1",
+          "paginas": [
+            5
+          ],
+          "resumen": "Una salida escalar depende de dos o más entradas.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "4.2",
+          "paginas": [
+            5
+          ],
+          "resumen": "Representa la función como superficie o mediante un conjunto de nivel constante.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "4.3",
+          "paginas": [
+            5
+          ],
+          "resumen": "Un límite multivariable debe concordar por cualquier aproximación válida.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "4.4",
+          "paginas": [
+            5
+          ],
+          "resumen": "Deriva respecto de una variable manteniendo fijas las restantes.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "4.5",
+          "paginas": [
+            5
+          ],
+          "resumen": "El diferencial combina cambios lineales aproximados cerca del punto.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "4.6",
+          "paginas": [
+            5
+          ],
+          "resumen": "Aplica cadena a dependencias compuestas; diferencia implícitamente si se puede despejar localmente.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "4.7",
+          "paginas": [
+            5
+          ],
+          "resumen": "Las derivadas parciales de segundo orden alimentan la matriz hessiana.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "4.8",
+          "paginas": [
+            5
+          ],
+          "resumen": "La derivada direccional usa el producto del gradiente con una dirección unitaria.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "4.9",
+          "paginas": [
+            6
+          ],
+          "resumen": "Localiza críticos y clasifica extremos mediante curvatura y análisis de fronteras.",
+          "fuenteId": "programa"
+        }
+      ],
+      "aplicacion": "Un perfil térmico en una placa puede revelar un punto caliente o dirección de cambio máximo.",
+      "ejemplo": {
+        "enunciado": "Maximiza f(x,y)=8−(x−2)²−2(y−1)².",
+        "pasos": [
+          "Los cuadrados son no negativos y se restan.",
+          "Se anulan solo en (2,1).",
+          "El máximo absoluto es 8 y el gradiente se anula en ese punto."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "Obtén ∇(x²+3y) en (2,0).",
+          "pista": "Deriva por separado.",
+          "solucion": "(4,3)."
+        },
+        {
+          "enunciado": "Determina la derivada en dirección (1,0) para ese gradiente.",
+          "pista": "Multiplica por el vector unitario.",
+          "solucion": "4."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Qué deja fijo una parcial en x?",
+          "opciones": [
+            {
+              "texto": "Las otras variables",
+              "correcta": true,
+              "retroalimentacion": "Es cambio en una coordenada."
+            },
+            {
+              "texto": "También x",
+              "correcta": false,
+              "retroalimentacion": "Entonces no se mide el cambio."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿En qué dirección hay máximo crecimiento si gradiente no nulo?",
+          "opciones": [
+            {
+              "texto": "Cualquier perpendicular",
+              "correcta": false,
+              "retroalimentacion": "Allí la derivada es cero."
+            },
+            {
+              "texto": "Dirección del gradiente",
+              "correcta": true,
+              "retroalimentacion": "Maximiza el producto punto unitario."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué es una curva de nivel?",
+          "opciones": [
+            {
+              "texto": "Conjunto con salida constante",
+              "correcta": true,
+              "retroalimentacion": "Corresponde a una altura fija."
+            },
+            {
+              "texto": "Cualquier trayectoria",
+              "correcta": false,
+              "retroalimentacion": "No fija la salida."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "oficial-4",
+        "vector3",
+        "alternativa"
+      ]
+    },
+    {
+      "id": "5",
+      "titulo": "Integración múltiple y campos",
+      "subtemas": [
+        {
+          "id": "5.1",
+          "paginas": [
+            6
+          ],
+          "resumen": "La integral doble acumula sobre regiones y el área corresponde al integrando uno.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "5.2",
+          "paginas": [
+            6
+          ],
+          "resumen": "Una integral iterada integra una variable a la vez con límites coherentes.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "5.3",
+          "paginas": [
+            6
+          ],
+          "resumen": "En coordenadas rectangulares, describe la región con intervalos y fronteras.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "5.4",
+          "paginas": [
+            6
+          ],
+          "resumen": "Al pasar a polares multiplica el elemento de área por r.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "5.5",
+          "paginas": [
+            6
+          ],
+          "resumen": "La integral triple acumula en volumen; con integrando uno mide volumen.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "5.6",
+          "paginas": [
+            6
+          ],
+          "resumen": "En cilíndricas o esféricas aplica el jacobiano correspondiente.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "5.7",
+          "paginas": [
+            6
+          ],
+          "resumen": "Un campo vectorial asigna un vector a cada punto.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "5.8",
+          "paginas": [
+            6
+          ],
+          "resumen": "Integra a lo largo de una curva, distinguiendo integral escalar y circulación.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "5.9",
+          "paginas": [
+            6
+          ],
+          "resumen": "Divergencia describe flujo neto local; rotacional describe giro local.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "5.10",
+          "paginas": [
+            6
+          ],
+          "resumen": "Green, Stokes y divergencia relacionan integrales interiores y de frontera bajo hipótesis.",
+          "fuenteId": "programa"
+        }
+      ],
+      "aplicacion": "Integra densidad de un componente o simula el flujo de un campo en una malla.",
+      "ejemplo": {
+        "enunciado": "Calcula el área del disco de radio 2 en polares.",
+        "pasos": [
+          "Usa 0≤r≤2 y 0≤θ≤2π.",
+          "Integra r en r: 2.",
+          "Integra 2 en θ: 4π."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "Integra 1 sobre el cubo de lado 3.",
+          "pista": "Calcula tres intervalos de largo 3.",
+          "solucion": "27."
+        },
+        {
+          "enunciado": "¿Cuál es el papel de r en polares?",
+          "pista": "Recuerda cambio de área.",
+          "solucion": "Es el jacobiano."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Qué da integrar 1 sobre una región plana?",
+          "opciones": [
+            {
+              "texto": "Perímetro",
+              "correcta": false,
+              "retroalimentacion": "Eso corresponde a longitud de frontera."
+            },
+            {
+              "texto": "Área",
+              "correcta": true,
+              "retroalimentacion": "Se acumulan elementos de área."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué requiere el cambio de variables?",
+          "opciones": [
+            {
+              "texto": "Jacobiano",
+              "correcta": true,
+              "retroalimentacion": "Corrige escalas locales."
+            },
+            {
+              "texto": "Cambiar solo los nombres",
+              "correcta": false,
+              "retroalimentacion": "Omitirías el factor de área."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué mide la divergencia de un campo?",
+          "opciones": [
+            {
+              "texto": "Longitud del vector",
+              "correcta": false,
+              "retroalimentacion": "La norma no mide flujo local."
+            },
+            {
+              "texto": "Flujo neto local",
+              "correcta": true,
+              "retroalimentacion": "Distingue fuentes y sumideros."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "oficial-5"
+      ]
+    }
+  ],
+  "recursos": [
+    {
+      "id": "cruz",
+      "url": "https://openstax.org/books/c%C3%A1lculo-volumen-3/pages/2-4-el-producto-vectorial",
+      "titulo": "Producto vectorial",
+      "autor": "OpenStax",
+      "idioma": "es",
+      "tipo": "libro abierto",
+      "unidad": "1",
+      "seccion": "§2.4",
+      "acceso": "Consulta pública sin cuenta",
+      "licencia": "Consulta los términos del proveedor",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "vector3",
+      "url": "https://openstax.org/books/c%C3%A1lculo-volumen-3/pages/indice",
+      "titulo": "Cálculo, volumen 3",
+      "autor": "OpenStax",
+      "idioma": "es",
+      "tipo": "libro abierto",
+      "unidad": "4",
+      "seccion": "Capítulos de cálculo multivariable",
+      "acceso": "Consulta pública sin cuenta",
+      "licencia": "Consulta los términos del proveedor",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "oficial-1",
+      "url": "https://st03.tepic.tecnm.mx/files/asignaturas/ACF-0904_Calculo_Vectorial.pdf#page=5",
+      "titulo": "Programa oficial · Unidad 1",
+      "autor": "TecNM · Tepic",
+      "idioma": "es",
+      "tipo": "programa",
+      "unidad": "1",
+      "seccion": "Temario de la unidad",
+      "acceso": "Consulta pública sin cuenta",
+      "licencia": "Consulta los términos del proveedor",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "oficial-2",
+      "url": "https://st03.tepic.tecnm.mx/files/asignaturas/ACF-0904_Calculo_Vectorial.pdf#page=5",
+      "titulo": "Programa oficial · Unidad 2",
+      "autor": "TecNM · Tepic",
+      "idioma": "es",
+      "tipo": "programa",
+      "unidad": "2",
+      "seccion": "Temario de la unidad",
+      "acceso": "Consulta pública sin cuenta",
+      "licencia": "Consulta los términos del proveedor",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "oficial-3",
+      "url": "https://st03.tepic.tecnm.mx/files/asignaturas/ACF-0904_Calculo_Vectorial.pdf#page=5",
+      "titulo": "Programa oficial · Unidad 3",
+      "autor": "TecNM · Tepic",
+      "idioma": "es",
+      "tipo": "programa",
+      "unidad": "3",
+      "seccion": "Temario de la unidad",
+      "acceso": "Consulta pública sin cuenta",
+      "licencia": "Consulta los términos del proveedor",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "oficial-4",
+      "url": "https://st03.tepic.tecnm.mx/files/asignaturas/ACF-0904_Calculo_Vectorial.pdf#page=5",
+      "titulo": "Programa oficial · Unidad 4",
+      "autor": "TecNM · Tepic",
+      "idioma": "es",
+      "tipo": "programa",
+      "unidad": "4",
+      "seccion": "Temario de la unidad",
+      "acceso": "Consulta pública sin cuenta",
+      "licencia": "Consulta los términos del proveedor",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "oficial-5",
+      "url": "https://st03.tepic.tecnm.mx/files/asignaturas/ACF-0904_Calculo_Vectorial.pdf#page=6",
+      "titulo": "Programa oficial · Unidad 5",
+      "autor": "TecNM · Tepic",
+      "idioma": "es",
+      "tipo": "programa",
+      "unidad": "5",
+      "seccion": "Temario de la unidad",
+      "acceso": "Consulta pública sin cuenta",
+      "licencia": "Consulta los términos del proveedor",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "alternativa",
+      "url": "https://es.khanacademy.org/math/multivariable-calculus/multivariable-derivatives/partial-derivative-and-gradient-articles/a/partial-derivatives-and-the-gradient/a/introduction-to-partial-derivatives",
+      "titulo": "Derivadas parciales",
+      "autor": "Khan Academy",
+      "idioma": "es",
+      "tipo": "material de apoyo",
+      "unidad": "4",
+      "seccion": "Artículo introductorio",
+      "acceso": "Página inicial de consulta pública; no se verificó cada actividad ni el registro para guardar progreso",
+      "licencia": "Consulta las condiciones del proveedor",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    }
+  ],
+  "herramienta": {
+    "titulo": "Comparar punto y cruz"
+  }
+}
