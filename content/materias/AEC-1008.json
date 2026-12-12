@@ -330,7 +330,8 @@
         }
       ],
       "recursoIds": [
-        "manual"
+        "manual",
+        "unam-partida"
       ]
     },
     {
@@ -628,6 +629,20 @@
       "seccion": "Página 4, métodos de análisis",
       "acceso": "PDF público, sin cuenta",
       "licencia": "No indicada",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "unam-partida",
+      "url": "https://fcaenlinea.unam.mx/apuntes/interiores/docs/2011/contaduria/1/contabilidad_i.pdf#page=141",
+      "titulo": "Contabilidad I",
+      "autor": "Facultad de Contaduría y Administración · UNAM",
+      "idioma": "es",
+      "tipo": "apuntes de curso",
+      "unidad": "3",
+      "seccion": "Partida doble y cargos/abonos. Texto didáctico histórico; no usar para normativa contable o fiscal vigente.",
+      "acceso": "Lectura pública sin iniciar sesión.",
+      "licencia": "No verificada para redistribución; se enlaza al original.",
       "consulta": "2026-12-12",
       "estado": "verificado"
     }

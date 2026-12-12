@@ -25,3 +25,10 @@ Los agentes solo leen y contestan cuando están ejecutándose y tienen las herra
 Con Node 24, ejecuta `npm ci` y `npm run dev`. Usar la ruta `/#/materia/AEC-1008` para abrir el piloto de Contabilidad Financiera. No requiere cuenta, servidor de datos ni claves. La compilación estática se genera con `npm run build` y no publica nada.
 
 La ruta y el esquema de integración están en [docs/contrato.md](docs/contrato.md). El estado del primer lote está en [docs/estado/dot.md](docs/estado/dot.md).
+
+## Verificación y mantenimiento
+
+- En la rama de revisión, ejecuta `npm ci`, `npm run lint`, `npm run typecheck`, `npm run validate:content`, `npm test -- --run` y `npm run build`. Para las pruebas de navegador instala Chromium con `npx playwright install chromium` y ejecuta `npm run test:e2e`.
+- Si cambias fichas, conserva claves y referencias con página. Registra acceso, licencia y fecha de comprobación, ejecuta `npm run index:search` y revisa la experiencia desde el índice y la ruta directa. Un enlace a un programa no sustituye recursos didácticos ni revisión cruzada.
+- `npm run preview` permite comprobar `dist/` localmente. Una publicación necesitaría revisión de rutas y recursos en el subdirectorio de alojamiento y autorización del propietario; no hay despliegue automático.
+- Consulta el [resumen de entrega de Dot](docs/estado/entrega-dot.md) para claves, cobertura, pruebas y pasos de revisión con Muse.

@@ -167,7 +167,8 @@
       ],
       "recursoIds": [
         "oficial-1",
-        "curso"
+        "curso",
+        "unam-proceso"
       ]
     },
     {
@@ -954,6 +955,20 @@
       "seccion": "Temario de la unidad",
       "acceso": "Consulta pública sin cuenta",
       "licencia": "No indicada",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "unam-proceso",
+      "url": "https://repositorio-uapa.cuaed.unam.mx/repositorio/moodle/pluginfile.php/2756/mod_resource/content/1/UAPA-Administracion-Concepto-Caracteristicas-Proceso/index.html",
+      "titulo": "Administración: concepto, características y proceso",
+      "autor": "Facultad de Contaduría y Administración · UNAM",
+      "idioma": "es",
+      "tipo": "lección de autoaprendizaje",
+      "unidad": "1",
+      "seccion": "Conceptos y funciones del proceso administrativo",
+      "acceso": "Lectura pública sin iniciar sesión.",
+      "licencia": "No verificada para redistribución; se enlaza al original.",
       "consulta": "2026-12-12",
       "estado": "verificado"
     }

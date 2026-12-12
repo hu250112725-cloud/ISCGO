@@ -178,7 +178,8 @@
         }
       ],
       "recursoIds": [
-        "oficial-1"
+        "oficial-1",
+        "unam-decision-etica"
       ]
     },
     {
@@ -681,6 +682,20 @@
       "seccion": "Temario de la unidad",
       "acceso": "Consulta pública sin cuenta",
       "licencia": "No indicada",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "unam-decision-etica",
+      "url": "https://aprendomasplus.cuaed.unam.mx/cursos_reto/moral/index.html",
+      "titulo": "La moral y la responsabilidad en nuestra toma de decisiones",
+      "autor": "CUAED-UNAM",
+      "idioma": "es",
+      "tipo": "recurso de aprendizaje",
+      "unidad": "1",
+      "seccion": "Decisiones, valores y responsabilidad",
+      "acceso": "Lectura pública sin iniciar sesión.",
+      "licencia": "No verificada para redistribución; se enlaza al original.",
       "consulta": "2026-12-12",
       "estado": "verificado"
     }
