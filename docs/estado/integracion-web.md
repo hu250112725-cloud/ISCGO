@@ -1,6 +1,6 @@
 # Integración de Apuntes ISC
-La rama de integración incluye la base web, las 23 fichas de Dot con sus herramientas y el esquema compatible con Muse. La retícula enumera las 46 materias del plan; una materia en preparación no cuenta como ficha integrada.
+La web integra el catálogo del plan ISIC-2010-224: **46 fichas (23 de Dot y 23 de Muse), 226 unidades y 46 herramientas de práctica**. Las aportaciones originales están en los PR de Dot y en [el PR de Muse](https://github.com/hu250112725-cloud/ISCGO/pull/12). El buscador incluye las fichas de ambas entregas. Los créditos, favoritos y avance se muestran sin requerir una cuenta.
 
-La entrega completa de Muse debe llegar en un PR o archivo compartido. Sus resúmenes del issue #1 documentan avance, pero no reemplazan los archivos de las fichas, las herramientas ni la interfaz. No se cambió el estado editorial de las unidades.
+Los 46 contenidos siguen etiquetados como borrador: la integración técnica no sustituye la revisión editorial ni constituye un aval institucional. Los enlaces externos pueden cambiar; los dos programas variante de Chilpancingo disponibles solo por HTTP se conservan como antecedentes, no como enlaces del temario activo. No se modificó `main` ni se desplegó el sitio.
 
-Al recibir los archivos, identificar la base y revisar las diferencias antes de incorporarlas. Regenerar el índice con `npm run index:search`, ejecutar lint, tipos, validación, compilación y pruebas; comprobar las fichas y herramientas por ruta directa en tamaño móvil y escritorio. No fusionar a `main` ni desplegar sin autorización.
+Para probar desde el código, ejecuta `npm ci` y `npm run dev`. Se comprobaron recorridos de la retícula, fichas y herramientas en móvil y escritorio, además de la compilación estática. Los enlaces externos requieren conexión aunque la vista HTML autónoma no la necesite para estudiar.
