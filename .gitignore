@@ -1,0 +1,9 @@
+Folleto-Ingenieria-en-Sistemas-Computacionales.pdf
+node_modules/
+dist/
+.env*
+!.env.example
+coverage/
+playwright-report/
+test-results/
+*.log
