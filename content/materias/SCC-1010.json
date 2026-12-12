@@ -1,0 +1,901 @@
+{
+  "clave": "SCC-1010",
+  "nombre": "Graficación",
+  "semestre": 5,
+  "creditos": 4,
+  "estado": "borrador",
+  "fuentes": [
+    {
+      "id": "programa",
+      "url": "https://www.tlajomulco.tecnm.mx/doc-upload/Programas%20Sistemas%20ISIC-2010/Graficacion.pdf",
+      "institucion": "TecNM · Tlajomulco",
+      "version": "Mayo de 2016",
+      "paginas": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "consulta": "2026-12-12"
+    }
+  ],
+  "competencias": [
+    "Desarrollar aplicaciones gráficas bidimensionales y tridimensionales, aplicando transformaciones, iluminación y animación."
+  ],
+  "previos": [
+    "Programación orientada a objetos y estructuras de datos, métodos de ordenamiento y búsqueda."
+  ],
+  "practicas": [
+    "Implementar trazo de líneas y polígonos, crear fuentes y combinar transformaciones 2D.",
+    "Ejercitar escenas 3D, relleno, sombreado y animaciones controladas por el usuario."
+  ],
+  "unidades": [
+    {
+      "id": "1",
+      "titulo": "Introducción a la graficación",
+      "subtemas": [
+        {
+          "id": "1.1",
+          "resumen": "La graficación evolucionó desde dispositivos de trazo hasta renderizado interactivo por GPU.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "1.2",
+          "resumen": "Se usa en interfaces, diseño, visualización y simulación.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "1.3",
+          "resumen": "Usa coordenadas, vectores y matrices para posicionar y transformar figuras.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "1.4",
+          "resumen": "RGB organiza intensidades de luz; CMY tintas; HSV y HSL ofrecen representaciones de selección de tono. El PDF imprime «RBG».",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "1.5",
+          "resumen": "Distingue segmentos y polígonos y cómo discretizarlos.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "1.5b",
+          "resumen": "Compara formatos rasterizados y vectoriales; el PDF repite la numeración 1.5.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "1.6",
+          "resumen": "Transforma mapas de bits mediante operaciones sobre píxeles.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        }
+      ],
+      "aplicacion": "Elige un formato por el uso: un SVG para un diagrama que deba escalar y un mapa de bits para una fotografía.",
+      "ejemplo": {
+        "enunciado": "Un icono necesita funcionar a 24 y 96 px.",
+        "pasos": [
+          "Mantén curvas y formas como geometría vectorial.",
+          "Verifica que los trazos y detalles se entiendan al tamaño pequeño.",
+          "Solo rasteriza si el canal de entrega lo requiere."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "Escoge formato para capturar una interfaz sin artefactos de compresión.",
+          "pista": "Necesitas conservar píxeles legibles.",
+          "solucion": "PNG."
+        },
+        {
+          "enunciado": "Describe un color RGB (255,0,0).",
+          "pista": "La primera componente es roja.",
+          "solucion": "Rojo máximo, sin verde ni azul."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Qué representa un píxel?",
+          "opciones": [
+            {
+              "texto": "Una curva exacta",
+              "correcta": false,
+              "retroalimentacion": "Eso pertenece a geometría vectorial."
+            },
+            {
+              "texto": "Una muestra discreta",
+              "correcta": true,
+              "retroalimentacion": "Forma una cuadrícula con otras muestras."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué modelo describe luz aditiva?",
+          "opciones": [
+            {
+              "texto": "RGB",
+              "correcta": true,
+              "retroalimentacion": "Suma componentes de luz."
+            },
+            {
+              "texto": "CMY",
+              "correcta": false,
+              "retroalimentacion": "Se emplea en un modelo sustractivo."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Por qué usar SVG para un icono simple?",
+          "opciones": [
+            {
+              "texto": "Guarda más píxeles de cámara",
+              "correcta": false,
+              "retroalimentacion": "No es su ventaja."
+            },
+            {
+              "texto": "Su geometría escala",
+              "correcta": true,
+              "retroalimentacion": "No depende de una cuadrícula inicial fija."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "programa-1"
+      ]
+    },
+    {
+      "id": "2",
+      "titulo": "Graficación 2D",
+      "subtemas": [
+        {
+          "id": "2.1",
+          "resumen": "Aplica mapas de coordenadas a objetos bidimensionales.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "2.1.1",
+          "resumen": "Trasladar suma un desplazamiento a los puntos.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "2.1.2",
+          "resumen": "Escalar multiplica componentes respecto de un centro.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "2.1.3",
+          "resumen": "Rotar cambia el ángulo sin alterar longitudes alrededor de un pivote.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "2.1.4",
+          "resumen": "Sesgar cambia una coordenada en proporción a otra.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "2.2",
+          "resumen": "Las matrices homogéneas permiten componer transformaciones afines, cuyo orden importa.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "2.3",
+          "resumen": "Una curva paramétrica permite diseñar trazos suaves.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "2.3.1",
+          "resumen": "Bézier combina puntos de control; no suele pasar por todos ellos.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "2.3.2",
+          "resumen": "Una B-spline usa tramos que distribuyen la influencia de los controles.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "2.4",
+          "resumen": "Los fractales exhiben estructuras repetidas en escalas distintas.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "2.5",
+          "resumen": "Las fuentes requieren geometría de glifos, métricas y pruebas de legibilidad.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        }
+      ],
+      "aplicacion": "Un editor de diagramas debe indicar el pivote para que rotar objetos no cambie inesperadamente su posición.",
+      "ejemplo": {
+        "enunciado": "Transforma (1,0) rotando 90° y trasladando (2,0).",
+        "pasos": [
+          "Primero rota: (0,1).",
+          "Suma (2,0): (2,1).",
+          "Invierte el orden y obtienes (0,3), por lo que las operaciones no conmutan."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "Escala (2,1) por (3,2).",
+          "pista": "Multiplica cada coordenada.",
+          "solucion": "(6,2)."
+        },
+        {
+          "enunciado": "Si la escala x es cero, ¿qué le pasa a un triángulo?",
+          "pista": "Todos sus valores x coinciden.",
+          "solucion": "Colapsa y la transformación no es invertible."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Rotar conserva longitudes?",
+          "opciones": [
+            {
+              "texto": "Sí",
+              "correcta": true,
+              "retroalimentacion": "Es una transformación rígida."
+            },
+            {
+              "texto": "No",
+              "correcta": false,
+              "retroalimentacion": "Una escala no uniforme sí puede alterarlas."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Trasladar y rotar conmutan siempre?",
+          "opciones": [
+            {
+              "texto": "Sí",
+              "correcta": false,
+              "retroalimentacion": "El ejemplo muestra resultados distintos."
+            },
+            {
+              "texto": "No",
+              "correcta": true,
+              "retroalimentacion": "El resultado depende de la composición."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Un punto de control de Bézier siempre está en la curva?",
+          "opciones": [
+            {
+              "texto": "No",
+              "correcta": true,
+              "retroalimentacion": "Guía su forma."
+            },
+            {
+              "texto": "Sí",
+              "correcta": false,
+              "retroalimentacion": "En general solo se garantiza el paso por extremos."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "programa-2",
+        "canvas"
+      ]
+    },
+    {
+      "id": "3",
+      "titulo": "Graficación 3D",
+      "subtemas": [
+        {
+          "id": "3.1",
+          "resumen": "Representa objetos con geometría, coordenadas y una cámara.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "3.2",
+          "resumen": "Usa mallas o superficies analíticas según precisión y costo.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "3.3",
+          "resumen": "Compón transformaciones en el espacio con un pivote explícito.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "3.3.1",
+          "resumen": "Trasladar añade un vector tridimensional.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "3.3.2",
+          "resumen": "Escalar cambia extensión a lo largo de ejes.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "3.3.3",
+          "resumen": "Rotar implica elegir eje, sentido y ángulo.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "3.3.4",
+          "resumen": "Sesgar acopla una coordenada a las otras.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "3.3.5",
+          "resumen": "La perspectiva produce reducción aparente con distancia mediante proyección.",
+          "fuenteId": "programa",
+          "paginas": [
+            6
+          ]
+        }
+      ],
+      "aplicacion": "Un visor separa coordenadas del modelo, mundo, cámara y pantalla.",
+      "ejemplo": {
+        "enunciado": "Traslada (1,0,2) y (3,0,2) por (5,1,−1).",
+        "pasos": [
+          "Suma el vector al primer punto: (6,1,1).",
+          "Suma al segundo: (8,1,1).",
+          "La separación sigue siendo 2 unidades."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "¿Qué evita deformar un cubo al escalar?",
+          "pista": "Usa mismo factor de escala en los ejes.",
+          "solucion": "Escala uniforme."
+        },
+        {
+          "enunciado": "¿Qué ocurre con dos objetos iguales bajo perspectiva a distancias diferentes?",
+          "pista": "Considera su tamaño aparente.",
+          "solucion": "Por lo común se ve menor el más distante."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿A qué hay que asociar una rotación 3D?",
+          "opciones": [
+            {
+              "texto": "Solo un color",
+              "correcta": false,
+              "retroalimentacion": "No interviene en la geometría."
+            },
+            {
+              "texto": "Un eje",
+              "correcta": true,
+              "retroalimentacion": "El ángulo solo no la define."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿La traslación altera distancias?",
+          "opciones": [
+            {
+              "texto": "No",
+              "correcta": true,
+              "retroalimentacion": "Suma lo mismo a todos los puntos."
+            },
+            {
+              "texto": "Sí",
+              "correcta": false,
+              "retroalimentacion": "Cambian coordenadas, no distancias mutuas."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué muestra una malla?",
+          "opciones": [
+            {
+              "texto": "Solo iluminación",
+              "correcta": false,
+              "retroalimentacion": "Es una propiedad distinta."
+            },
+            {
+              "texto": "Una aproximación geométrica por elementos",
+              "correcta": true,
+              "retroalimentacion": "Puede representar superficies."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "programa-3"
+      ]
+    },
+    {
+      "id": "4",
+      "titulo": "Relleno, iluminación y sombreado",
+      "subtemas": [
+        {
+          "id": "4.1",
+          "resumen": "El relleno asigna apariencia a fragmentos interiores de un polígono.",
+          "fuenteId": "programa",
+          "paginas": [
+            6
+          ]
+        },
+        {
+          "id": "4.1.1",
+          "resumen": "Color uniforme asigna el mismo valor al área.",
+          "fuenteId": "programa",
+          "paginas": [
+            6
+          ]
+        },
+        {
+          "id": "4.1.2",
+          "resumen": "Un degradado interpola parámetros de color entre referencias.",
+          "fuenteId": "programa",
+          "paginas": [
+            6
+          ]
+        },
+        {
+          "id": "4.1.3",
+          "resumen": "Material determina respuesta; textura asigna datos de superficie.",
+          "fuenteId": "programa",
+          "paginas": [
+            6
+          ]
+        },
+        {
+          "id": "4.2",
+          "resumen": "Combina fuentes y contribuciones de iluminación en un modelo simplificado.",
+          "fuenteId": "programa",
+          "paginas": [
+            6
+          ]
+        },
+        {
+          "id": "4.3",
+          "resumen": "Escoge sombreado según fidelidad y costo de cálculo.",
+          "fuenteId": "programa",
+          "paginas": [
+            6
+          ]
+        },
+        {
+          "id": "4.3.1",
+          "resumen": "Intercala valores entre puntos para evitar saltos.",
+          "fuenteId": "programa",
+          "paginas": [
+            6
+          ]
+        },
+        {
+          "id": "4.3.2",
+          "resumen": "Gouraud calcula iluminación en vértices e interpola el resultado.",
+          "fuenteId": "programa",
+          "paginas": [
+            6
+          ]
+        },
+        {
+          "id": "4.3.3",
+          "resumen": "Phong interpola normales para evaluar iluminación por fragmento.",
+          "fuenteId": "programa",
+          "paginas": [
+            6
+          ]
+        }
+      ],
+      "aplicacion": "Una superficie con una malla muy gruesa puede perder reflejos si solo se iluminan vértices.",
+      "ejemplo": {
+        "enunciado": "Calcula el valor medio de un degradado lineal que pasa de 20 a 100 en una componente.",
+        "pasos": [
+          "El punto medio tiene peso 0.5 para cada extremo.",
+          "Calcula 20×0.5+100×0.5.",
+          "Valor resultante: 60."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "Calcula el valor a 25 % del mismo trayecto.",
+          "pista": "Empieza en 20 y avanza 0.25 de 80.",
+          "solucion": "40."
+        },
+        {
+          "enunciado": "Distingue textura y material.",
+          "pista": "Uno provee datos y el otro describe respuesta.",
+          "solucion": "Una textura de color puede ser entrada de un material mate."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Dónde evalúa iluminación Gouraud?",
+          "opciones": [
+            {
+              "texto": "En vértices",
+              "correcta": true,
+              "retroalimentacion": "Interpola intensidades o colores."
+            },
+            {
+              "texto": "En cada fragmento directamente",
+              "correcta": false,
+              "retroalimentacion": "Eso describe lo que se busca con técnicas por fragmento."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué interpola el sombreado Phong?",
+          "opciones": [
+            {
+              "texto": "Solo posiciones de cámara",
+              "correcta": false,
+              "retroalimentacion": "No corresponde al método."
+            },
+            {
+              "texto": "Normales",
+              "correcta": true,
+              "retroalimentacion": "Luego calcula iluminación por fragmento."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Un relleno uniforme varía dentro del polígono?",
+          "opciones": [
+            {
+              "texto": "No",
+              "correcta": true,
+              "retroalimentacion": "El valor es constante."
+            },
+            {
+              "texto": "Sí, por definición",
+              "correcta": false,
+              "retroalimentacion": "Eso describe un degradado."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "programa-4"
+      ]
+    },
+    {
+      "id": "5",
+      "titulo": "Animación por computadora",
+      "subtemas": [
+        {
+          "id": "5.1",
+          "resumen": "La animación evoluciona de secuencias dibujadas a sistemas procedurales e interactivos.",
+          "fuenteId": "programa",
+          "paginas": [
+            6
+          ]
+        },
+        {
+          "id": "5.2",
+          "resumen": "En 2D se combinan técnicas de interpolación y referencia visual.",
+          "fuenteId": "programa",
+          "paginas": [
+            6
+          ]
+        },
+        {
+          "id": "5.2.1",
+          "resumen": "Tweening genera posiciones entre estados clave.",
+          "fuenteId": "programa",
+          "paginas": [
+            6
+          ]
+        },
+        {
+          "id": "5.2.2",
+          "resumen": "Morphing transforma formas o imágenes de una a otra.",
+          "fuenteId": "programa",
+          "paginas": [
+            6
+          ]
+        },
+        {
+          "id": "5.2.3",
+          "resumen": "Onion skinning muestra cuadros vecinos como referencias.",
+          "fuenteId": "programa",
+          "paginas": [
+            6
+          ]
+        },
+        {
+          "id": "5.2.4",
+          "resumen": "El rotoscopio interpolado usa referencias filmadas y coloca estados intermedios.",
+          "fuenteId": "programa",
+          "paginas": [
+            6
+          ]
+        },
+        {
+          "id": "5.3",
+          "resumen": "En 3D se animan geometría, esqueletos o agentes según el objetivo.",
+          "fuenteId": "programa",
+          "paginas": [
+            6
+          ]
+        },
+        {
+          "id": "5.3.1",
+          "resumen": "Cel shading reproduce una apariencia ilustrada por bandas de iluminación.",
+          "fuenteId": "programa",
+          "paginas": [
+            6
+          ]
+        },
+        {
+          "id": "5.3.2",
+          "resumen": "Morph 3D mezcla geometrías compatibles.",
+          "fuenteId": "programa",
+          "paginas": [
+            6
+          ]
+        },
+        {
+          "id": "5.3.3",
+          "resumen": "La animación esquelética transforma partes mediante huesos y pesos.",
+          "fuenteId": "programa",
+          "paginas": [
+            6
+          ]
+        },
+        {
+          "id": "5.3.4",
+          "resumen": "La captura de movimiento registra y adapta el movimiento a un modelo.",
+          "fuenteId": "programa",
+          "paginas": [
+            6
+          ]
+        },
+        {
+          "id": "5.3.5",
+          "resumen": "Una multitud coordina muchos agentes mediante reglas u objetivos.",
+          "fuenteId": "programa",
+          "paginas": [
+            6
+          ]
+        },
+        {
+          "id": "5.4",
+          "resumen": "La animación interactiva responde a eventos, estados y tiempo transcurrido.",
+          "fuenteId": "programa",
+          "paginas": [
+            6
+          ]
+        }
+      ],
+      "aplicacion": "Una animación interactiva debe usar tiempo transcurrido para evitar que su velocidad dependa de cuadros por segundo.",
+      "ejemplo": {
+        "enunciado": "Mueve un objeto de x=0 a x=80 en 2 s con interpolación lineal.",
+        "pasos": [
+          "Calcula la fracción t/2 en el intervalo.",
+          "A los 0.5 s la fracción es 0.25.",
+          "La posición es 20."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "¿Dónde está a t=1.5 s?",
+          "pista": "Usa 1.5/2.",
+          "solucion": "x=60."
+        },
+        {
+          "enunciado": "¿Qué hacer si prefieren reducir movimiento?",
+          "pista": "Evita depender de la animación para entender estados.",
+          "solucion": "Ofrece transición simple o instantánea con el mismo resultado."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Qué marca un cuadro clave?",
+          "opciones": [
+            {
+              "texto": "Todos los cuadros necesariamente",
+              "correcta": false,
+              "retroalimentacion": "No hacen falta todos."
+            },
+            {
+              "texto": "Un estado de referencia",
+              "correcta": true,
+              "retroalimentacion": "Los intermedios pueden calcularse."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué aporta el tiempo transcurrido?",
+          "opciones": [
+            {
+              "texto": "Velocidad menos dependiente del refresco",
+              "correcta": true,
+              "retroalimentacion": "Mide duración real de cada paso."
+            },
+            {
+              "texto": "Solo cambia color",
+              "correcta": false,
+              "retroalimentacion": "Afecta posición y ritmo."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué mueve la animación esquelética?",
+          "opciones": [
+            {
+              "texto": "Solo los colores",
+              "correcta": false,
+              "retroalimentacion": "No es la técnica descrita."
+            },
+            {
+              "texto": "Huesos asociados a la malla",
+              "correcta": true,
+              "retroalimentacion": "Los pesos distribuyen el efecto."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "programa-5"
+      ]
+    }
+  ],
+  "recursos": [
+    {
+      "id": "canvas",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Transformations",
+      "titulo": "Transformaciones de Canvas",
+      "autor": "MDN",
+      "idioma": "en",
+      "tipo": "manual",
+      "unidad": "2",
+      "seccion": "Traslación, rotación, escalamiento y matrices",
+      "acceso": "Guía pública en inglés; la versión española de esta guía no abrió",
+      "licencia": "Consultar condiciones del editor",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "programa-1",
+      "url": "https://www.tlajomulco.tecnm.mx/doc-upload/Programas%20Sistemas%20ISIC-2010/Graficacion.pdf#page=5",
+      "titulo": "Programa TecNM · Introducción a la graficación",
+      "autor": "TecNM · Tlajomulco",
+      "idioma": "es",
+      "tipo": "programa",
+      "unidad": "1",
+      "seccion": "Temario",
+      "acceso": "PDF público, sin registro",
+      "licencia": "Consultar condiciones del editor",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "programa-2",
+      "url": "https://www.tlajomulco.tecnm.mx/doc-upload/Programas%20Sistemas%20ISIC-2010/Graficacion.pdf#page=5",
+      "titulo": "Programa TecNM · Graficación 2D",
+      "autor": "TecNM · Tlajomulco",
+      "idioma": "es",
+      "tipo": "programa",
+      "unidad": "2",
+      "seccion": "Temario",
+      "acceso": "PDF público, sin registro",
+      "licencia": "Consultar condiciones del editor",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "programa-3",
+      "url": "https://www.tlajomulco.tecnm.mx/doc-upload/Programas%20Sistemas%20ISIC-2010/Graficacion.pdf#page=5",
+      "titulo": "Programa TecNM · Graficación 3D",
+      "autor": "TecNM · Tlajomulco",
+      "idioma": "es",
+      "tipo": "programa",
+      "unidad": "3",
+      "seccion": "Temario",
+      "acceso": "PDF público, sin registro",
+      "licencia": "Consultar condiciones del editor",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "programa-4",
+      "url": "https://www.tlajomulco.tecnm.mx/doc-upload/Programas%20Sistemas%20ISIC-2010/Graficacion.pdf#page=6",
+      "titulo": "Programa TecNM · Relleno, iluminación y sombreado",
+      "autor": "TecNM · Tlajomulco",
+      "idioma": "es",
+      "tipo": "programa",
+      "unidad": "4",
+      "seccion": "Temario",
+      "acceso": "PDF público, sin registro",
+      "licencia": "Consultar condiciones del editor",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "programa-5",
+      "url": "https://www.tlajomulco.tecnm.mx/doc-upload/Programas%20Sistemas%20ISIC-2010/Graficacion.pdf#page=6",
+      "titulo": "Programa TecNM · Animación por computadora",
+      "autor": "TecNM · Tlajomulco",
+      "idioma": "es",
+      "tipo": "programa",
+      "unidad": "5",
+      "seccion": "Temario",
+      "acceso": "PDF público, sin registro",
+      "licencia": "Consultar condiciones del editor",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    }
+  ],
+  "herramienta": {
+    "titulo": "Cambiar el orden de transformaciones"
+  }
+}

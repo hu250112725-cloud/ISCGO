@@ -14,3 +14,6 @@ Siguiente orden después de integrar y revisar este lote: ACF-0903 Álgebra Line
 
 ## Lote 03
 ACF-0903 Álgebra Lineal, ACF-0904 Cálculo Vectorial, SCC-1005 Cultura Empresarial y ACD-0908 Desarrollo Sustentable: 20 unidades en borrador, con cuatro herramientas originales. Alternativas de programa comprobadas: se usa Tepic para Cálculo Vectorial y Desarrollo Sustentable por problemas en las referencias iniciales; Álgebra Lineal conserva la edición institucional consultada, sin afirmar que sea la última. Pendientes: contrastar versiones y recursos externos todavía marcados para comprobar; revisión cruzada. Siguiente lote: ACF-0905, SCD-1027, SCD-1022 y SCC-1010.
+
+## Lote 04
+ACF-0905 Ecuaciones Diferenciales, SCD-1027 Tópicos Avanzados de Programación, SCD-1022 Simulación y SCC-1010 Graficación: 20 unidades en borrador, con cuatro prácticas funcionales (Euler, traza de eventos, cola reproducible y transformaciones gráficas). Se identifican erratas de numeración y claves en los programas sin mezclarlas con versiones de otras fechas. Los recursos de terceros deben revisarse antes de marcar las fichas como revisadas; para SimPy se señala que el ejemplo está en inglés y no reproduce nuestro mismo modelo. Siguiente lote: AEC-1061, SCC-1007, SCD-1015 y SCA-1026.
