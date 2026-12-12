@@ -1,0 +1,858 @@
+{
+  "clave": "SCC-1014",
+  "nombre": "Lenguajes de Interfaz",
+  "semestre": 6,
+  "creditos": 4,
+  "satca": "2-2-4",
+  "estado": "borrador",
+  "competencias": [
+    "[Oficial] Desarrollar software para establecer la interfaz hombre-máquina y máquina-máquina (§4, p. 4).",
+    "Unidad 1: conoce la arquitectura y organización de un procesador y la estructura de un programa en ensamblador e identifica la relación entre ambos (§7, p. 5).",
+    "Unidad 2: conoce y aplica instrucciones del lenguaje ensamblador para programar aplicaciones de interfaz (§7, pp. 5–6).",
+    "Unidad 3: aplica macros y procedimientos en el desarrollo de aplicaciones de software orientado a interfaz en lenguaje ensamblador (§7, p. 6).",
+    "Unidad 4: programar interfaces de software y hardware para la manipulación de puertos y dispositivos de computadora (§7, p. 7)."
+  ],
+  "previos": [
+    "Reconoce diferentes modelos de arquitecturas y recomienda aplicaciones para resolver problemas de su entorno profesional (§5, p. 4).",
+    "Aplica algoritmos y lenguajes de programación para diseñar e implementar soluciones a problemas del entorno (§5, p. 4). El programa no nombra asignaturas prerrequisito; no se infieren de la posición [Propio]."
+  ],
+  "pendientes": [
+    "Revisión cruzada de Dot; ninguna unidad revisada.",
+    "Referencia inicial de Iztapalapa redirige a portada el 2026-12-12; contrastar si republica el PDF.",
+    "Sin programa localizado en tsj.mx ni en dominios TecMM; sin versión posterior a mayo 2016 localizada.",
+    "Revalidar enlaces antes del PR y publicar el comentario en cola cuando Juan despierte y apruebe.",
+    "Carencias de recursos: curso completo en español de las cuatro unidades no localizado (apuntes UV parciales); libro abierto en español no localizado (PGUB y Carter en inglés); práctica interactiva verificada por lectura pero no probada en vivo; serial/paralelo/USB sin recurso oficial en español localizado y la página ITCJ de USB contiene errores; licencias UV, Useotools, NASM e ITCJ por cerrar; minuto: null sin minutos verificados."
+  ],
+  "fuentes": [
+    {
+      "id": "programa-tepic",
+      "url": "https://st03.tepic.tecnm.mx/files/asignaturas/SCC-1014_Lenguajes_de_Interfaz.pdf",
+      "institucion": "TecNM — programa nacional alojado por el Instituto Tecnológico de Tepic (índice ISIC-2010-224, fila 36)",
+      "version": "©TecNM mayo 2016",
+      "paginas": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "paginasTexto": "9 pp.; datos §1 y presentación §2 p. 1, participantes §3 pp. 2–4, competencia §4 y previas §5 p. 4, temario §6 pp. 4–5, actividades §7 pp. 5–7, prácticas §8 p. 7, proyecto §9 y evaluación §10 p. 8, fuentes §11 p. 9",
+      "consulta": "2026-12-12",
+      "tipo": "programa oficial",
+      "estadoVerificacion": "verificado dentro del PDF: SCC-1014, Lenguajes de Interfaz, SATCA 2-2-4 (4 créditos), ISC; semestre 6 según MALLA/índice de Tepic (HT 2, HP 2, 4 créd., sem. 6)"
+    },
+    {
+      "id": "extracto-zongolica",
+      "url": "https://zongolica.tecnm.mx/wordpress/wp-content/uploads/2024/01/SCC-1014-Lenguajes-de-Interfaz.pdf",
+      "institucion": "TecNM — Instituto Tecnológico Superior de Zongolica",
+      "version": "sin versión visible en el extracto",
+      "paginas": [
+        3
+      ],
+      "paginasTexto": "extracto de 3 pp.: datos, competencia, previas y temario completo",
+      "consulta": "2026-12-12",
+      "tipo": "programa oficial (corroboración)",
+      "estadoVerificacion": "corrobora clave, SATCA 2-2-4, carrera, competencia, previas y los 32 subtemas; no sustituye al programa completo de Tepic"
+    },
+    {
+      "id": "variante-zamora",
+      "url": "https://www.teczamora.mx/documentos/carreras/isc/2010/semestre6/li.pdf",
+      "institucion": "Instituto Tecnológico de Estudios Superiores de Zamora",
+      "version": "formato 2009–2010 (historia del programa oct 2009–feb 2010)",
+      "paginas": [
+        7
+      ],
+      "paginasTexto": "datos, competencias, historia, objetivo, previas y temario §7",
+      "consulta": "2026-12-12",
+      "tipo": "variante anterior",
+      "estadoVerificacion": "mismo temario de 4 unidades/32 subtemas y SATCA 2-2-4; previas redactadas distinto y competencias genéricas extensas; se sigue la versión ©TecNM mayo 2016 de Tepic"
+    },
+    {
+      "id": "referencia-iztapalapa",
+      "url": "https://www.iztapalapa.tecnm.mx/Carreras/ISC/PDFS-ISC/SCC-1014-Lenguajes%20de%20Interfaz.pdf",
+      "institucion": "TecNM — Instituto Tecnológico de Iztapalapa",
+      "version": "no verificada",
+      "paginas": [],
+      "paginasTexto": "sin páginas: redirige a la portada",
+      "consulta": "2026-12-12",
+      "tipo": "referencia inicial de MALLA.md",
+      "estadoVerificacion": "no utilizable el 2026-12-12: redirige a la portada del campus, no al programa; no se afirma su contenido"
+    }
+  ],
+  "unidades": [
+    {
+      "id": "1",
+      "titulo": "Introducción al lenguaje ensamblador",
+      "objetivo": "[Oficial] Conoce la arquitectura y organización de un procesador y la estructura de un programa en ensamblador e identifica la relación entre ambos (§7, p. 5).",
+      "resumen": "[Propio] El ensamblador es la representación legible del lenguaje máquina de una arquitectura concreta: cada mnemónico se traduce a una instrucción del procesador, sin la portabilidad de un lenguaje de alto nivel. El estado visible para programar son los registros (AX, BX, CX, DX, SP, BP, SI, DI e IP en el modelo 8086 de referencia), las banderas y la memoria RAM direccionable por bytes. Una interrupción transfiere el control a una rutina de servicio (BIOS o sistema operativo) guardando el contexto para regresar; una llamada a servicio es su uso deliberado con parámetros en registros. El modo de direccionamiento dice dónde está el operando: inmediato, registro, directo a memoria o indirecto mediante un registro. Ensamblar traduce el fuente a código objeto y ligar resuelve referencias y produce el ejecutable; son pasos distintos y sus errores se diagnostican distinto.",
+      "estado": "borrador",
+      "fuenteId": "programa-tepic",
+      "paginas": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "paginasTexto": "§6 p. 4; §7 p. 5",
+      "subtemas": [
+        {
+          "id": "1.1",
+          "titulo": "Importancia de la programación en lenguaje ensamblador"
+        },
+        {
+          "id": "1.2",
+          "titulo": "El procesador y sus registros internos"
+        },
+        {
+          "id": "1.3",
+          "titulo": "La memoria principal (RAM)"
+        },
+        {
+          "id": "1.4",
+          "titulo": "El concepto de interrupciones"
+        },
+        {
+          "id": "1.5",
+          "titulo": "Llamadas a servicios del sistema"
+        },
+        {
+          "id": "1.6",
+          "titulo": "Modos de direccionamiento"
+        },
+        {
+          "id": "1.7",
+          "titulo": "Proceso de ensamblado y ligado"
+        },
+        {
+          "id": "1.8",
+          "titulo": "Desplegado de mensajes en el monitor"
+        }
+      ],
+      "aplicacion": "[Propio] En un controlador o en el arranque de un sistema, el primer código que corre no tiene biblioteca ni sistema operativo debajo: inicializa registros, pila y dispositivos directamente. Entender direccionamiento e interrupciones permite leer ese código y depurar fallas que en alto nivel serían invisibles.",
+      "ejemplo": {
+        "titulo": "Direccionamiento directo e indirecto y dirección física segmentada",
+        "etiqueta": "propio",
+        "enunciado": "Modelo abstracto tipo 8086 (palabras de 16 bits, memoria por palabras en el rastreador): memoria[0x0100]=40. Programa: MOV AX,[0x0100] / MOV BX,AX / ADD BX,5 / MOV [0x0102],BX / HLT. Además, con DS=0x1000, ¿cuál es la dirección física del desplazamiento 0x0100 en modo real segmentado?",
+        "pasos": [
+          "MOV AX,[0x0100] es direccionamiento directo: AX ← contenido de memoria, AX=40 (no la dirección 0x0100).",
+          "MOV BX,AX es registro a registro: BX=40. ADD BX,5 usa un inmediato: BX=45 y ZF=0, SF=0, CF=0.",
+          "MOV [0x0102],BX guarda la palabra: memoria[0x0102]=45. HLT detiene el rastreador.",
+          "Dirección física segmentada = DS×16 + desplazamiento = 0x1000×0x10 + 0x0100 = 0x10000 + 0x0100 = 0x10100. El segmento se desplaza 4 bits, no se concatena como texto."
+        ],
+        "pruebaEscritorio": [
+          "Ejecutado en el modelo local de validar-scc-1014.py: AX=40, BX=45, memoria[0x0102]=45, ZF=SF=CF=0; dirección física recomputada 0x10100. Arquitectura de referencia declarada: subconjunto abstracto tipo 8086; no se afirma equivalencia con x86-64 ni con ARM."
+        ]
+      },
+      "ejercicios": [
+        {
+          "id": "u1e1",
+          "titulo": "Inmediato contra directo",
+          "enunciado": "Con memoria[0x0200]=7, predice AX y BX tras: MOV AX,0x0200 / MOV BX,[0x0200].",
+          "pista": "Los corchetes cambian el significado: dirección contra contenido.",
+          "solucion": "AX=0x0200=512 (inmediato: el valor es la dirección misma) y BX=7 (directo: contenido guardado en esa dirección). Confundirlos es el error clásico al leer listados."
+        },
+        {
+          "id": "u1e2",
+          "titulo": "Dirección física",
+          "enunciado": "Calcula la dirección física con DS=0x0B80 y desplazamiento 0x0040. ¿Y con DS=0x0B84 y desplazamiento 0x0000?",
+          "pista": "Multiplica el segmento por 16 y suma; busca alias.",
+          "solucion": "0x0B80×16+0x40 = 0xB800+0x40 = 0xB840. Con DS=0x0B84: 0xB840+0 = 0xB840. Es la misma celda física con dos pares segmento:desplazamiento distintos (alias), propio del modo real segmentado."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "u1p1",
+          "enunciado": "¿Qué hace MOV AX,[0x0100] en sintaxis Intel?",
+          "opciones": [
+            {
+              "texto": "Carga en AX la dirección 0x0100",
+              "correcta": false,
+              "retroalimentacion": "Eso sería el inmediato sin corchetes."
+            },
+            {
+              "texto": "Carga en AX el contenido de memoria en 0x0100",
+              "correcta": true,
+              "retroalimentacion": "Los corchetes indican acceso a memoria (direccionamiento directo)."
+            },
+            {
+              "texto": "Salta a la dirección 0x0100",
+              "correcta": false,
+              "retroalimentacion": "Saltar es tarea de JMP/CALL, no de MOV."
+            }
+          ]
+        },
+        {
+          "id": "u1p2",
+          "enunciado": "¿Para qué sirve una interrupción de servicio?",
+          "opciones": [
+            {
+              "texto": "Para pedir una operación al BIOS o al sistema operativo con parámetros en registros",
+              "correcta": true,
+              "retroalimentacion": "La rutina de servicio hace el trabajo y regresa el control."
+            },
+            {
+              "texto": "Para apagar el procesador",
+              "correcta": false,
+              "retroalimentacion": "Detener es HLT o el fin del programa, no el propósito del servicio."
+            },
+            {
+              "texto": "Para convertir el fuente a objeto",
+              "correcta": false,
+              "retroalimentacion": "Eso lo hace el ensamblador en tiempo de traducción."
+            }
+          ]
+        },
+        {
+          "id": "u1p3",
+          "enunciado": "Ensamblar y ligar son…",
+          "opciones": [
+            {
+              "texto": "Lo mismo con dos nombres",
+              "correcta": false,
+              "retroalimentacion": "Producen salidas distintas y fallan por causas distintas."
+            },
+            {
+              "texto": "Ensamblar traduce a objeto; ligar resuelve referencias y forma el ejecutable",
+              "correcta": true,
+              "retroalimentacion": "Por eso un símbolo no definido suele aparecer al ligar, no al ensamblar."
+            },
+            {
+              "texto": "Ligar traduce y ensamblar ejecuta",
+              "correcta": false,
+              "retroalimentacion": "Ninguno de los dos ejecuta el programa."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "uv-nasm",
+        "pgub",
+        "carter",
+        "oracle-ia32"
+      ]
+    },
+    {
+      "id": "2",
+      "titulo": "Programación básica",
+      "objetivo": "[Oficial] Conoce y aplica instrucciones del lenguaje ensamblador, para programar aplicaciones de interfaz (§7, pp. 5–6).",
+      "resumen": "[Propio] Programar en ensamblador es construir con piezas mínimas: mover datos, operar (aritmética y lógica), comparar y saltar según banderas, repetir con contador o condición, y usar la pila para guardar y recuperar valores en orden LIFO. CMP y TEST no guardan resultado: solo ajustan banderas para el salto siguiente. Convertir un número a cadena decimal o hexadecimal es dividir entre la base y mapear residuos a caracteres ASCII, acumulando dígitos en orden inverso (la pila ayuda a invertirlos). Capturar cadenas y operar archivos dependen del servicio del sistema elegido; el contrato de registros de ese servicio manda, no la intuición.",
+      "estado": "borrador",
+      "fuenteId": "programa-tepic",
+      "paginas": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "paginasTexto": "§6 pp. 4–5; §7 pp. 5–6",
+      "subtemas": [
+        {
+          "id": "2.1",
+          "titulo": "Ensamblador (y ligador) a utilizar"
+        },
+        {
+          "id": "2.2",
+          "titulo": "Ciclos numéricos"
+        },
+        {
+          "id": "2.3",
+          "titulo": "Captura básica de cadenas"
+        },
+        {
+          "id": "2.4",
+          "titulo": "Comparación y prueba"
+        },
+        {
+          "id": "2.5",
+          "titulo": "Saltos"
+        },
+        {
+          "id": "2.6",
+          "titulo": "Ciclos condicionales"
+        },
+        {
+          "id": "2.7",
+          "titulo": "Incremento y decremento"
+        },
+        {
+          "id": "2.8",
+          "titulo": "Captura de cadenas con formato"
+        },
+        {
+          "id": "2.9",
+          "titulo": "Instrucciones aritméticas"
+        },
+        {
+          "id": "2.10",
+          "titulo": "Manipulación de la pila"
+        },
+        {
+          "id": "2.11",
+          "titulo": "Obtención de cadena con representación decimal"
+        },
+        {
+          "id": "2.12",
+          "titulo": "Instrucciones lógicas"
+        },
+        {
+          "id": "2.13",
+          "titulo": "Desplazamiento y rotación"
+        },
+        {
+          "id": "2.14",
+          "titulo": "Obtención de una cadena con la representación hexadecimal"
+        },
+        {
+          "id": "2.15",
+          "titulo": "Captura y almacenamiento de datos numéricos"
+        },
+        {
+          "id": "2.16",
+          "titulo": "Operaciones básicas sobre archivos de disco"
+        }
+      ],
+      "aplicacion": "[Propio] Un lector de sensores que acumula muestras, compara contra un umbral y formatea el resultado para mostrarlo hace exactamente esto: ciclo, comparación, pila y conversión a texto, aunque hoy se escriba en C sobre el mismo procesador.",
+      "ejemplo": {
+        "titulo": "Suma 1..5 con ciclo, banderas y pila",
+        "etiqueta": "propio",
+        "enunciado": "Modelo abstracto tipo 8086: MOV AX,0 / MOV CX,5 / ciclo: ADD AX,CX / DEC CX / JNZ ciclo / PUSH AX / POP BX / HLT. Predice AX, BX, CX y ZF al final.",
+        "pasos": [
+          "Iteraciones: AX=0+5=5, CX=4; AX=9, CX=3; AX=12, CX=2; AX=14, CX=1; AX=15, CX=0.",
+          "DEC CX deja CX=0 y pone ZF=1, así que JNZ ya no salta y el ciclo termina tras 5 vueltas.",
+          "PUSH AX guarda 15 en la pila (SP baja una palabra en el modelo); POP BX recupera BX=15 y la pila queda vacía.",
+          "Resultado: AX=15, BX=15, CX=0, ZF=1. La suma 5+4+3+2+1=15 coincide con n(n+1)/2=15."
+        ],
+        "pruebaEscritorio": [
+          "Ejecutado en el modelo local: AX=15, BX=15, CX=0, ZF=1, pila vacía, 5 iteraciones contadas. Arquitectura de referencia: subconjunto abstracto tipo 8086 declarado."
+        ]
+      },
+      "ejercicios": [
+        {
+          "id": "u2e1",
+          "titulo": "Desplazamiento y máscara",
+          "enunciado": "Con AX=0x00F0, calcula AX tras SHL AX,2 y luego AND AX,0x00FF. ¿Qué banderas importan?",
+          "pista": "Desplazar a la izquierda multiplica por 2 cada vez; la máscara conserva el byte bajo.",
+          "solucion": "0x00F0<<2 = 0x03C0; AND 0x00FF deja 0x00C0=192. El bit que sale por la izquierda en el último desplazamiento alimenta CF en el modelo; ZF=0 porque el resultado no es cero."
+        },
+        {
+          "id": "u2e2",
+          "titulo": "Decimal a cadena con pila",
+          "enunciado": "Convierte 407 a cadena usando divisiones entre 10 y la pila. ¿En qué orden salen los dígitos al desapilar?",
+          "pista": "Los residuos nacen del menos significativo al más significativo.",
+          "solucion": "407÷10=40 resto 7; 40÷10=4 resto 0; 4÷10=0 resto 4. Se apilan 7,0,4 y al desapilar salen 4,0,7: «407». Sumar '0' (0x30) a cada dígito da su ASCII: 0x34,0x30,0x37."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "u2p1",
+          "enunciado": "¿Qué hace CMP AX,BX?",
+          "opciones": [
+            {
+              "texto": "Guarda AX−BX en AX",
+              "correcta": false,
+              "retroalimentacion": "Eso sería SUB; CMP descarta el resultado."
+            },
+            {
+              "texto": "Calcula AX−BX solo para ajustar banderas",
+              "correcta": true,
+              "retroalimentacion": "El salto condicional siguiente lee ZF/SF/CF de esa resta."
+            },
+            {
+              "texto": "Compara y salta si son iguales",
+              "correcta": false,
+              "retroalimentacion": "El salto es una instrucción aparte (JE/JZ)."
+            }
+          ]
+        },
+        {
+          "id": "u2p2",
+          "enunciado": "PUSH AX seguido de POP BX…",
+          "opciones": [
+            {
+              "texto": "Copia AX en BX pasando por la pila y la deja como estaba",
+              "correcta": true,
+              "retroalimentacion": "LIFO: lo último apilado es lo primero recuperado."
+            },
+            {
+              "texto": "Borra AX",
+              "correcta": false,
+              "retroalimentacion": "PUSH no modifica el registro origen."
+            },
+            {
+              "texto": "Intercambia AX y BX",
+              "correcta": false,
+              "retroalimentacion": "Para intercambiar harían falta dos PUSH y dos POP en orden cruzado."
+            }
+          ]
+        },
+        {
+          "id": "u2p3",
+          "enunciado": "Un ciclo con DEC CX / JNZ termina cuando…",
+          "opciones": [
+            {
+              "texto": "CX vale 1",
+              "correcta": false,
+              "retroalimentacion": "Con CX=1, ZF=0 y JNZ todavía salta."
+            },
+            {
+              "texto": "DEC deja CX=0 y ZF=1",
+              "correcta": true,
+              "retroalimentacion": "JNZ salta solo si ZF=0; al llegar a cero se sale."
+            },
+            {
+              "texto": "Se acaba la memoria",
+              "correcta": false,
+              "retroalimentacion": "El contador manda, no la memoria."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "uv-nasm",
+        "pgub",
+        "carter",
+        "useotools"
+      ]
+    },
+    {
+      "id": "3",
+      "titulo": "Modularización",
+      "objetivo": "[Oficial] Aplica macros y procedimientos en el desarrollo de aplicaciones de software orientado a interfaz en lenguaje ensamblador (§7, p. 6).",
+      "resumen": "[Propio] Un procedimiento existe una sola vez en memoria: CALL apila la dirección de retorno y salta; RET la recupera. Una macro no existe en ejecución: el ensamblador expande su cuerpo en cada invocación, así que el código crece con cada uso pero no hay costo de llamada ni retorno. Los parámetros de un procedimiento se acuerdan por convención (registros, pila o memoria) y hay que declarar qué registros destruye; los de una macro son sustitución textual en tiempo de ensamblado, con riesgos de doble evaluación y etiquetas duplicadas si no se usan etiquetas locales. Elegir es un compromiso tamaño contra velocidad y claridad, no una regla fija.",
+      "estado": "borrador",
+      "fuenteId": "programa-tepic",
+      "paginas": [
+        5,
+        6,
+        7
+      ],
+      "paginasTexto": "§6 p. 5; §7 p. 6",
+      "subtemas": [
+        {
+          "id": "3.1",
+          "titulo": "Procedimientos"
+        },
+        {
+          "id": "3.2",
+          "titulo": "Macros"
+        }
+      ],
+      "aplicacion": "[Propio] En firmware, una rutina de espera o de envío de byte se llama desde decenas de sitios como procedimiento para no inflar la ROM; una secuencia corta de configuración de dos instrucciones puede ser macro sin pagar llamada.",
+      "ejemplo": {
+        "titulo": "Procedimiento que duplica contra macro que incrementa",
+        "etiqueta": "propio",
+        "enunciado": "Modelo abstracto: MOV AX,21 / CALL DUPLICA / HLT, con DUPLICA: ADD AX,AX / RET. Compáralo con invocar dos veces la macro INCREMENTA (cuerpo: INC AX) partiendo de AX=21.",
+        "pasos": [
+          "CALL apila la dirección de retorno (índice de la instrucción siguiente) y salta a DUPLICA con la pila con 1 elemento.",
+          "ADD AX,AX deja AX=42; RET desapila el retorno y continúa en HLT con la pila vacía.",
+          "La macro INCREMENTA invocada dos veces se expande a INC AX / INC AX en el fuente ensamblado: AX pasa 21→22→23 sin tocar la pila.",
+          "Contraste: el procedimiento ocupa un cuerpo y paga llamada/retorno; la macro ocupa dos copias y no paga llamada. Ninguna es «mejor» sin contexto."
+        ],
+        "pruebaEscritorio": [
+          "Ejecutado en el modelo local: procedimiento AX=42 con pila vacía al final y profundidad máxima 1; macro expandida AX=23 con pila siempre vacía. Expansión contada: 2 instrucciones generadas por 2 invocaciones."
+        ]
+      },
+      "ejercicios": [
+        {
+          "id": "u3e1",
+          "titulo": "Retorno y pila",
+          "enunciado": "Si un procedimiento hace PUSH BX y termina con RET sin POP, ¿qué pasa al regresar?",
+          "pista": "RET desapila lo que haya en la cima, sea lo que sea.",
+          "solucion": "RET tomará el valor de BX como dirección de retorno y saltará a una dirección basura: la pila debe quedar balanceada antes de RET. Es el fallo clásico de procedimientos que guardan registros y olvidan restaurarlos en orden inverso."
+        },
+        {
+          "id": "u3e2",
+          "titulo": "Tamaño macro contra procedimiento",
+          "enunciado": "Una secuencia de 6 instrucciones se usa 10 veces. Compara instrucciones en el programa como macro contra como procedimiento (CALL por uso + cuerpo + RET).",
+          "pista": "Macro: cuerpo por cada uso. Procedimiento: cuerpo una vez más llamadas.",
+          "solucion": "Macro: 6×10=60 instrucciones. Procedimiento: 6 del cuerpo + 1 RET + 10 CALL = 17 instrucciones, a cambio de 10 llamadas y retornos en ejecución y de acordar parámetros/registros destruidos."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "u3p1",
+          "enunciado": "La diferencia esencial entre macro y procedimiento es…",
+          "opciones": [
+            {
+              "texto": "La macro se expande al ensamblar; el procedimiento se llama al ejecutar",
+              "correcta": true,
+              "retroalimentacion": "Por eso la macro crece con cada uso y el procedimiento no."
+            },
+            {
+              "texto": "El procedimiento no puede recibir parámetros",
+              "correcta": false,
+              "retroalimentacion": "Sí puede, por registros o pila según la convención acordada."
+            },
+            {
+              "texto": "La macro usa la pila y el procedimiento no",
+              "correcta": false,
+              "retroalimentacion": "Es al revés: CALL/RET usan la pila; la macro no."
+            }
+          ]
+        },
+        {
+          "id": "u3p2",
+          "enunciado": "CALL guarda en la pila…",
+          "opciones": [
+            {
+              "texto": "Todos los registros",
+              "correcta": false,
+              "retroalimentacion": "Solo guarda el retorno; salvar registros es responsabilidad acordada."
+            },
+            {
+              "texto": "La dirección de la instrucción siguiente",
+              "correcta": true,
+              "retroalimentacion": "RET la recupera para continuar donde iba el llamador."
+            },
+            {
+              "texto": "El resultado del procedimiento",
+              "correcta": false,
+              "retroalimentacion": "El resultado va por registro o memoria según la convención."
+            }
+          ]
+        },
+        {
+          "id": "u3p3",
+          "enunciado": "Un riesgo típico de las macros es…",
+          "opciones": [
+            {
+              "texto": "Que el procesador las ejecute dos veces",
+              "correcta": false,
+              "retroalimentacion": "En ejecución solo existen las instrucciones expandidas."
+            },
+            {
+              "texto": "Etiquetas duplicadas o doble evaluación de argumentos al expandir",
+              "correcta": true,
+              "retroalimentacion": "La sustitución textual exige etiquetas locales y cuidado con argumentos con efectos."
+            },
+            {
+              "texto": "Que ocupen pila",
+              "correcta": false,
+              "retroalimentacion": "No hay llamada, así que no hay marco en la pila."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "nasm-macros",
+        "pgub",
+        "carter"
+      ]
+    },
+    {
+      "id": "4",
+      "titulo": "Programación de dispositivos",
+      "objetivo": "[Oficial] Programar interfaces de software y hardware para la manipulación de puertos y dispositivos de computadora (§7, p. 7).",
+      "resumen": "[Propio] Programar un dispositivo es escribir y leer registros con significado: el buffer de texto en modo texto clásico es memoria mapeada donde cada celda son 2 bytes (carácter y atributo) y la posición se calcula fila×80+columna; un puerto serial se configura con divisor de baudios y se atiende esperando banderas de estado antes de leer o escribir; el puerto paralelo clásico expone datos, estado y control en puertos de E/S consecutivos con IN/OUT; USB no se programa registro a registro desde una aplicación: lo media un controlador anfitrión y una pila de protocolos, por eso en la práctica se usa un puente USB-serial o una biblioteca. En sistemas modernos el acceso directo a puertos y a memoria de video está restringido por el sistema operativo: estos ejercicios son modelo histórico y de laboratorio, no una vía en un proceso normal actual.",
+      "estado": "borrador",
+      "fuenteId": "programa-tepic",
+      "paginas": [
+        5,
+        6,
+        7
+      ],
+      "paginasTexto": "§6 p. 5; §7 p. 7",
+      "subtemas": [
+        {
+          "id": "4.1",
+          "titulo": "El buffer de video en modo texto"
+        },
+        {
+          "id": "4.2",
+          "titulo": "Acceso a discos en lenguaje ensamblador"
+        },
+        {
+          "id": "4.3",
+          "titulo": "Programación del puerto serial"
+        },
+        {
+          "id": "4.4",
+          "titulo": "Programación del puerto paralelo"
+        },
+        {
+          "id": "4.5",
+          "titulo": "Programación híbrida"
+        },
+        {
+          "id": "4.6",
+          "titulo": "Programación de puerto usb"
+        }
+      ],
+      "aplicacion": "[Propio] Una terminal industrial, un lector de códigos por puerto serial virtual o una tarjeta de salidas digitales se controlan con la misma lógica: configurar, esperar estado, transferir, verificar. Cambia el medio (USB, red), no la disciplina de no escribir sin comprobar que el dispositivo está listo.",
+      "ejemplo": {
+        "titulo": "Celda del buffer de texto, divisor serial y salida por puerto",
+        "etiqueta": "propio",
+        "enunciado": "Modo texto clásico 80×25 con buffer en el segmento 0xB800: escribe 'A' (0x41) con atributo 0x1F en fila 2, columna 10. Calcula desplazamiento, palabra guardada y dirección física. Además, divisor para 9600 baudios con reloj base 115200, y valor a sacar por el puerto de datos paralelo clásico 0x378 para encender los bits 0 y 3.",
+        "pasos": [
+          "Desplazamiento = (fila×80 + columna)×2 = (2×80+10)×2 = 170×2 = 340 = 0x0154 bytes desde el inicio del buffer.",
+          "Palabra de celda = atributo<<8 | carácter = 0x1F00 | 0x41 = 0x1F41 (little-endian: en memoria queda 0x41 y luego 0x1F).",
+          "Dirección física = 0xB800×16 + 0x0154 = 0xB8000 + 0x0154 = 0xB8154.",
+          "Divisor serial = 115200 ÷ 9600 = 12. Bits 0 y 3 encendidos = 0b00001001 = 0x09 para OUT al puerto 0x378 en el modelo."
+        ],
+        "pruebaEscritorio": [
+          "Recomputado y ejecutado en el modelo local (memoria y puertos simulados): desplazamiento 340, palabra 0x1F41, física 0xB8154, divisor 12, puerto 0x378←0x09. Sin acceso real a hardware: es el modelo histórico declarado, restringido en sistemas operativos modernos."
+        ]
+      },
+      "ejercicios": [
+        {
+          "id": "u4e1",
+          "titulo": "Posición en el buffer",
+          "enunciado": "¿Qué desplazamiento tiene la celda fila 24, columna 79 en 80×25? ¿Cuántos bytes ocupa todo el buffer?",
+          "pista": "La última celda es la 1999; cada celda son 2 bytes.",
+          "solucion": "(24×80+79)×2 = 1999×2 = 3998 = 0x0F9E. Buffer completo: 80×25×2 = 4000 bytes. Escribir en 4000 ya es fuera de la pantalla visible de esa página."
+        },
+        {
+          "id": "u4e2",
+          "titulo": "Esperar estado serial",
+          "enunciado": "Un programa escribe bytes al puerto serial sin revisar la bandera de transmisor vacío y «pierde» caracteres a 115200 baudios pero no a 9600. Explica y corrige el patrón.",
+          "pista": "A mayor velocidad, el siguiente byte llega antes de que el anterior salga.",
+          "solucion": "Sin esperar estado, cada escritura pisa el registro de transmisión antes de que el byte anterior termine de salir; a 9600 el ciclo del programa alcanzaba a tardar lo suficiente por accidente. Corrección: sondear la bandera de transmisor vacío (o usar interrupciones) antes de cada escritura y verificar errores de recepción."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "u4p1",
+          "enunciado": "En el buffer de texto clásico, cada celda ocupa…",
+          "opciones": [
+            {
+              "texto": "1 byte: solo el carácter",
+              "correcta": false,
+              "retroalimentacion": "Falta el atributo de color/parpadeo."
+            },
+            {
+              "texto": "2 bytes: carácter y atributo",
+              "correcta": true,
+              "retroalimentacion": "Por eso el desplazamiento multiplica por 2."
+            },
+            {
+              "texto": "4 bytes: RGB y carácter",
+              "correcta": false,
+              "retroalimentacion": "Eso sería un modo gráfico, no el texto clásico."
+            }
+          ]
+        },
+        {
+          "id": "u4p2",
+          "enunciado": "Antes de escribir al transmisor serial conviene…",
+          "opciones": [
+            {
+              "texto": "Escribir dos veces por seguridad",
+              "correcta": false,
+              "retroalimentacion": "Duplicar no sustituye comprobar estado."
+            },
+            {
+              "texto": "Esperar la bandera de transmisor vacío o atender por interrupción",
+              "correcta": true,
+              "retroalimentacion": "Así no se pisa el byte que aún está saliendo."
+            },
+            {
+              "texto": "Subir los baudios al máximo",
+              "correcta": false,
+              "retroalimentacion": "Eso agrava la pérdida si no se espera."
+            }
+          ]
+        },
+        {
+          "id": "u4p3",
+          "enunciado": "Programar USB desde una aplicación moderna normalmente significa…",
+          "opciones": [
+            {
+              "texto": "Escribir registros del controlador anfitrión con OUT",
+              "correcta": false,
+              "retroalimentacion": "Eso está reservado al núcleo y a la pila USB."
+            },
+            {
+              "texto": "Usar la pila USB del sistema, un puente USB-serial o una biblioteca",
+              "correcta": true,
+              "retroalimentacion": "El protocolo USB lo media el controlador y su controlador de dispositivo."
+            },
+            {
+              "texto": "Tratarlo como puerto paralelo",
+              "correcta": false,
+              "retroalimentacion": "USB es un bus con enumeración y protocolos, no líneas de datos directas."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "useotools",
+        "intel-sdm",
+        "itcj-usb"
+      ]
+    }
+  ],
+  "recursos": [
+    {
+      "id": "uv-nasm",
+      "url": "https://www.uv.mx/rrojano/arquitectura_dos/intro-nasm.pdf",
+      "titulo": "Introducción al NASM (diapositivas de curso)",
+      "autor": "J. Rafael Rojano C.; Universidad Veracruzana (uv.mx)",
+      "idioma": "es",
+      "tipo": "curso/apuntes universitarios",
+      "unidadIds": [
+        "1",
+        "2"
+      ],
+      "seccion": "Esqueleto básico y secciones (p. 3), etiquetas y datos (pp. 5–10), compilación y ligado (pp. 14–19), ejemplos COM/EXE con INT 21h (pp. 16–17)",
+      "minuto": null,
+      "acceso": "lectura libre en el sitio de la universidad, sin registro",
+      "costo": "gratuito",
+      "licencia": "no constatada en el documento; enlazar, no redistribuir",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado por lectura web 2026-12-12; material antiguo con erratas menores (p. ej. «15h… 21 puesto que la h indica decimal»)"
+    },
+    {
+      "id": "pgub",
+      "url": "https://savannah.nongnu.org/projects/pgubook/",
+      "titulo": "Programming from the Ground Up",
+      "autor": "Jonathan Bartlett (ed. Dominick Bruno, Jr.)",
+      "idioma": "en",
+      "tipo": "libro abierto",
+      "unidadIds": [
+        "1",
+        "2",
+        "3"
+      ],
+      "seccion": "Cap. 2 Computer Architecture (memoria, CPU, métodos de acceso), cap. 3 Your First Programs (modos de direccionamiento), cap. 4 All About Functions, cap. 5 Dealing with Files, apéndice B instrucciones x86",
+      "minuto": null,
+      "acceso": "lectura/descarga libre desde espejo universitario, sin registro",
+      "costo": "gratuito",
+      "licencia": "GNU FDL 1.1 o posterior declarada en la obra; ejemplos de código de uso libre",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado por lectura web 2026-12-12; x86/Linux con sintaxis AT&T, no DOS/MASM: declarar la diferencia",
+      "urlOriginal": "http://mirror.cs.uwaterloo.ca/nongnu/pgubook/ProgrammingGroundUp-0-8.pdf"
+    },
+    {
+      "id": "carter",
+      "url": "https://read.seas.harvard.edu/~kohler/class/04f-aos/ref/carter03pc-2up.pdf",
+      "titulo": "PC Assembly Language",
+      "autor": "Paul A. Carter",
+      "idioma": "en",
+      "tipo": "libro/manual abierto",
+      "unidadIds": [
+        "1",
+        "2",
+        "3"
+      ],
+      "seccion": "Cap. 1 Introduction (registros 8086/80386, interrupciones, crear un programa), cap. 2 Basic Assembly Language, cap. 3 Bit Operations, cap. 4 Subprograms",
+      "minuto": null,
+      "acceso": "lectura libre desde servidor universitario (Harvard SEAS), sin registro",
+      "costo": "gratuito",
+      "licencia": "edición 2003: reproducción y distribución íntegra sin cargo permitida por el autor; enlazar la copia universitaria",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado por búsqueda/lectura web 2026-12-12; edición antigua (2003)"
+    },
+    {
+      "id": "oracle-ia32",
+      "url": "https://docs.oracle.com/cd/E19455-01/806-3773/assemblersyntax-20/index.html",
+      "titulo": "IA-32 Assembly Language Reference Manual — Instruction Description",
+      "autor": "Oracle (documentación oficial)",
+      "idioma": "en",
+      "tipo": "manual autorizado",
+      "unidadIds": [
+        "1"
+      ],
+      "seccion": "Addressing Modes: base, índice, escala 1/2/4/8 y desplazamiento, con ejemplos",
+      "minuto": null,
+      "acceso": "lectura libre en docs.oracle.com, sin registro",
+      "costo": "gratuito",
+      "licencia": "documentación propietaria de Oracle; enlazar, no copiar",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado por búsqueda web 2026-12-12; sintaxis AT&T/GAS, declarar la diferencia frente a Intel"
+    },
+    {
+      "id": "useotools",
+      "url": "https://useotools.com/es/assembly-simulator",
+      "titulo": "Simulador de lenguaje ensamblador (Asm86 en el navegador)",
+      "autor": "Useotools (Zulu)",
+      "idioma": "es",
+      "tipo": "práctica interactiva",
+      "unidadIds": [
+        "2",
+        "4"
+      ],
+      "seccion": "Modo 8086 16 bits estilo emu8086/MASM: INT 21h, pantalla de texto en B800h, registros, banderas y pila paso a paso",
+      "minuto": null,
+      "acceso": "uso libre en el navegador, sin registro según la página; corre localmente",
+      "costo": "gratuito",
+      "licencia": "no constatada; el emulador Asm86 se declara de código abierto en la página, sin licencia exacta verificada",
+      "consulta": "2026-12-12",
+      "estado": "pendiente",
+      "estadoVerificacion": "destino verificado por lectura web 2026-12-12; interacción en vivo no probada en esta sesión (página traducida automáticamente)"
+    },
+    {
+      "id": "nasm-macros",
+      "url": "https://www.nasm.us/xdoc/2.16.02/html/nasmdoc4.html",
+      "titulo": "NASM Manual, capítulo 4: The NASM Preprocessor",
+      "autor": "Proyecto NASM (documentación oficial)",
+      "idioma": "en",
+      "tipo": "manual autorizado",
+      "unidadIds": [
+        "3"
+      ],
+      "seccion": "§4.2 macros de una línea (%define), §4.5 macros multilínea (%macro) y etiquetas locales",
+      "minuto": null,
+      "acceso": "lectura libre en nasm.us, sin registro",
+      "costo": "gratuito",
+      "licencia": "documentación del proyecto NASM; licencia exacta no constatada en la página, enlazar",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado por lectura web 2026-12-12 (versión 2.16.02)"
+    },
+    {
+      "id": "intel-sdm",
+      "url": "https://cdrdv2-public.intel.com/843855/334569-sdm-vol-2d-dec-24.pdf",
+      "titulo": "Intel 64 and IA-32 Architectures Software Developer's Manual, Vol. 2D",
+      "autor": "Intel (manual oficial)",
+      "idioma": "en",
+      "tipo": "manual autorizado",
+      "unidadIds": [
+        "4",
+        "1"
+      ],
+      "seccion": "Referencia de instrucciones W–Z (incluye WAIT); para IN/OUT y registros consultar los volúmenes 1 y 2A del mismo manual",
+      "minuto": null,
+      "acceso": "descarga libre desde el CDN oficial de Intel, sin registro",
+      "costo": "gratuito",
+      "licencia": "manual propietario de Intel; enlazar, no redistribuir",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado por búsqueda web 2026-12-12 (edición diciembre 2024, orden 334569-086US); no se descargó la obra completa"
+    },
+    {
+      "id": "itcj-usb",
+      "url": "https://sites.google.com/itcj.edu.mx/u4programaciondedispositivos/4-6-programaci%C3%B3n-de-puerto-usb",
+      "titulo": "Lenguajes de Interfaz 4.6: Programación de puerto USB (página de estudiante)",
+      "autor": "Carlos Iván Hernández Sánchez; sitio de curso ITCJ (Google Sites)",
+      "idioma": "es",
+      "tipo": "apoyo estudiantil",
+      "unidadIds": [
+        "4"
+      ],
+      "seccion": "Generalidades USB y ejemplo con puente USB-serial y Arduino a 9600 baudios",
+      "minuto": null,
+      "acceso": "lectura libre, sin registro",
+      "costo": "gratuito",
+      "licencia": "no constatada; trabajo de estudiante, enlazar con cautela",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado por lectura web 2026-12-12; contiene errores (mAh por mA, USB descrito como half-duplex): apoyo de contexto, no autoridad"
+    }
+  ],
+  "herramienta": {
+    "titulo": "Rastreador de registros en una máquina abstracta tipo 8086",
+    "estado": "borrador",
+    "ejemploPrecargado": "Suma 1..5: MOV AX,0 / MOV CX,5 / ciclo: ADD AX,CX / DEC CX / JNZ ciclo / PUSH AX / POP BX / HLT; al final AX=15, BX=15, CX=0, ZF=1 y pila vacía, con registros, banderas, pila y memoria en tabla accesible además del diagrama.",
+    "estadoOriginal": "especificada"
+  }
+}
