@@ -42,3 +42,7 @@ ACF-0905 Ecuaciones Diferenciales, SCD-1027 Tópicos Avanzados de Programación,
 - AEB-1055 (5 unidades, §6 pp. 3–4): PDF mayo 2016 de Tlajomulco con clave, 1-4-5 y aplicabilidad a ISC y TIC. La referencia inicial de Chilpancingo respondió 503 desde la nube. El laboratorio admite un subconjunto de HTML y CSS sin JavaScript, enlaces, documentos remotos ni formularios; la previsualización usa un iframe aislado.
 - 9 unidades, 51 entradas numeradas, 18 ejercicios y 27 preguntas en este lote. Nueve complementos consultados sin sesión para las nuevas materias y tres refuerzos de UNAM para ética, administración y partida doble. Los dos materiales de Google Cloud en español que devolvieron 403 se sustituyeron por capítulos abiertos en inglés de Google SRE.
 - La [entrega de Dot](entrega-dot.md) enumera las 23 fichas, pruebas y pendientes. La actividad de revisión cruzada con Muse no se da por concluida.
+
+### Comprobación posterior de enlaces
+
+Los 11 elementos pendientes de ACA-0907, ACF-0903, AEC-1008 y SCH-1024 ahora apuntan a contenido legible sin iniciar sesión: diez destinos no comprobados o indirectos se sustituyeron por lecciones, capítulos o textos institucionales; se conservó el índice de Fundamentos de Administración y se abrió al menos un módulo. Se usan UNAM y UnADM, sin atribuir una matrícula, licencia de reproducción, recorrido completo, revisión curricular cruzada ni validez normativa actual a los documentos contables. No cambió el estado en borrador de las fichas.
