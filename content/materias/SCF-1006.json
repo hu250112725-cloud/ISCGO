@@ -22,9 +22,37 @@
     "[Pendiente] Revisión cruzada de Dot: ninguna unidad está «revisada».",
     "[Pendiente] Errata de portada del programa oficial: etiquetas y valores desplazados una fila (p. 1); la lectura SCF-1006 / SATCA 3-2-5 / ISC se corroboró con el índice de Tepic y el extracto de Zongolica, cuya descarga directa falló el 2026-12-12 y solo se conoce por texto indexado. Programa propio TSJ/TecMM y versión posterior a mayo 2016 no localizados; §10 de evaluación está vacía en el programa, así que cualquier rúbrica sería material propio.",
     "[Pendiente] Curso universitario en español que cubra las siete unidades no localizado (Khan cubre mecánica y termodinámica; electricidad, magnetismo y óptica quedan con OpenStax en español y PhET). Práctica interactiva en español verificada para electrodinámica y electromagnetismo no localizada en esta comprobación; controles de las simulaciones PhET por probar en navegador en vivo antes de indicar actividades concretas.",
-    "[Pendiente] Licencias por cerrar: Khan Academy en las páginas del curso, OpenStax volúmenes 2 y 3 en las páginas de sección abiertas, y condición comercial de PhET. Revalidar enlaces y acceso en sesión privada antes del PR; minutos de video no comprobados (minuto: null)."
+    "[Pendiente] Licencias por cerrar: Khan Academy en las páginas del curso, OpenStax volúmenes 2 y 3 en las páginas de sección abiertas, y condición comercial de PhET. Revalidar enlaces y acceso en sesión privada antes del PR; minutos de video no comprobados (minuto: null).",
+    "[Pendiente] El enlace de Tlajomulco no entregó el PDF al comprobarlo el 2026-12-12. Se conservó como referencia y se usa el programa de Tepic, con el mismo texto que la copia consultada de ITESCAM."
   ],
   "fuentes": [
+    {
+      "id": "programa-scf-1006-tepic",
+      "url": "https://st03.tepic.tecnm.mx/files/asignaturas/SCF-1006_Fisica_General.pdf",
+      "institucion": "Tecnológico Nacional de México, Instituto Tecnológico de Tepic (índice ISC ISIC-2010-224)",
+      "version": "©TecNM mayo 2016 (archivo idéntico al de Tlajomulco)",
+      "paginas": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "paginasTexto": "Programa completo, pp. 1–15; temario, pp. 6–7.",
+      "consulta": "2026-12-12",
+      "tipo": "programa-oficial",
+      "estadoVerificacion": "verificado-fuente-principal"
+    },
     {
       "id": "programa-scf-1006-tlajomulco",
       "url": "https://www.tlajomulco.tecnm.mx/doc-upload/Programas%20Sistemas%20ISIC-2010/F%C3%ADsica%20General.pdf",
@@ -49,35 +77,8 @@
       ],
       "paginasTexto": "programa completo pp. 1-15; temario pp. 6-7",
       "consulta": "2026-12-12",
-      "tipo": "programa-oficial",
-      "estadoVerificacion": "verificado-fuente-principal"
-    },
-    {
-      "id": "programa-scf-1006-tepic",
-      "url": "https://st03.tepic.tecnm.mx/files/asignaturas/SCF-1006_Fisica_General.pdf",
-      "institucion": "Tecnológico Nacional de México, Instituto Tecnológico de Tepic (índice ISC ISIC-2010-224)",
-      "version": "©TecNM mayo 2016 (archivo idéntico al de Tlajomulco)",
-      "paginas": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13,
-        14,
-        15
-      ],
-      "paginasTexto": "programa completo pp. 1-15; tabla del índice: HT 3, HP 2, 5 créditos, semestre 3",
-      "consulta": "2026-12-12",
-      "tipo": "programa-oficial",
-      "estadoVerificacion": "verificado-corroboracion"
+      "tipo": "referencia-inicial-malla",
+      "estadoVerificacion": "pendiente-cotejar"
     },
     {
       "id": "programa-scf-1006-itescam",
@@ -114,7 +115,7 @@
       "objetivo": "[Oficial] Solucionar problemas de equilibrio de la partícula y utilizar momento de una fuerza y teorema de Varignon en la solución de problemas (competencias del tema 1, programa p. 8, resumen propio).",
       "resumen": "[Propio] Una fuerza es un vector: importa magnitud, dirección, sentido y punto de aplicación. Descomponerla en componentes rectangulares Fx=F·cosθ y Fy=F·senθ permite sumar por ejes; la resultante es la suma vectorial y la equilibrante es su opuesta. Una partícula está en equilibrio si ΣFx=0 y ΣFy=0 (primera ley de Newton). En un cuerpo rígido también debe anularse el momento neto: el momento de una fuerza respecto a un punto es M=F·d, con d la distancia perpendicular desde el punto a la línea de acción, y su signo indica el sentido de giro. El teorema de Varignon dice que el momento de la resultante iguala la suma de momentos de las componentes. El principio de transmisibilidad permite deslizar una fuerza sobre su línea de acción sin cambiar el efecto externo sobre el cuerpo rígido, pero no el efecto interno.",
       "estado": "borrador",
-      "fuenteId": "programa-scf-1006-tlajomulco",
+      "fuenteId": "programa-scf-1006-tepic",
       "paginas": [
         6,
         8
@@ -259,7 +260,7 @@
       "objetivo": "[Oficial] Solucionar problemas de movimiento de la partícula y aplicar la segunda ley de Newton (competencias del tema 2, programa p. 9, resumen propio).",
       "resumen": "[Propio] La cinemática describe el movimiento: posición x(t), velocidad como rapidez de cambio de la posición (pendiente de la gráfica x-t) y aceleración como cambio de la velocidad (pendiente de v-t); el desplazamiento es el área bajo v-t. En el movimiento rectilíneo uniforme la velocidad es constante y x=x₀+v·t. Con aceleración constante: v=v₀+a·t y x=x₀+v₀·t+½a·t². La cinética explica la causa: la segunda ley de Newton, ΣF=m·a, relaciona la fuerza neta con la aceleración. La fricción cinética se opone al deslizamiento con magnitud aproximada μk·N, donde N es la normal; la fricción estática se ajusta hasta un máximo μs·N. Supuestos típicos que hay que declarar: g=9.81 m/s², superficie horizontal y sin resistencia del aire.",
       "estado": "borrador",
-      "fuenteId": "programa-scf-1006-tlajomulco",
+      "fuenteId": "programa-scf-1006-tepic",
       "paginas": [
         6,
         9
@@ -409,7 +410,7 @@
       "objetivo": "[Oficial] Solucionar problemas sencillos de reflexión, refracción y difracción de la luz y comprender la óptica geométrica en lentes y espejos (competencias del tema 3, programa p. 9, resumen propio; la difracción aparece en competencias/actividades, no como subtema numerado).",
       "resumen": "[Propio] La óptica geométrica trata la luz como rayos que viajan en línea recta en un medio homogéneo, con c≈3.00×10⁸ m/s en el vacío. Al reflejarse, el ángulo de incidencia iguala al de reflexión, medidos desde la normal. Al refractarse rige la ley de Snell, n₁·senθ₁=n₂·senθ₂, donde n=c/v es el índice de refracción; si la luz pasa a un medio de menor n puede haber reflexión interna total desde el ángulo crítico, principio de la fibra óptica. Espejos y lentes delgadas forman imágenes con 1/f=1/do+1/di y aumento m=−di/do, cuidando la convención de signos declarada. El telescopio combina objetivo y ocular para aumentar el tamaño angular. El láser emite luz coherente y direccional, útil en comunicaciones y medición; su uso seguro exige no mirar el haz ni apuntarlo a personas.",
       "estado": "borrador",
-      "fuenteId": "programa-scf-1006-tlajomulco",
+      "fuenteId": "programa-scf-1006-tepic",
       "paginas": [
         6,
         9
@@ -560,7 +561,7 @@
       "objetivo": "[Oficial] Conocer el equilibrio termodinámico, las leyes de la termodinámica y la entropía, e identificar las escalas de temperatura (competencias del tema 4, programa p. 10, resumen propio; entropía y ley cero aparecen en competencias/actividades).",
       "resumen": "[Propio] Un sistema termodinámico se describe por variables de estado como presión, volumen y temperatura; hay equilibrio térmico cuando no fluye calor neto entre cuerpos en contacto (ley cero, que fundamenta el termómetro). Las escalas se relacionan con T(K)=t(°C)+273.15 y t(°F)=1.8·t(°C)+32; el kelvin es la escala absoluta. Calentar sin cambio de fase requiere Q=m·c·ΔT, con c el calor específico del material (capacidad calorífica por unidad de masa); el valor usado debe declararse. La primera ley es conservación de energía: ΔEint=Q−W con la convención de signos declarada (aquí W es trabajo realizado por el sistema). La segunda ley limita la conversión de calor en trabajo y define el aumento de entropía en procesos reales; ninguna máquina térmica convierte todo el calor en trabajo.",
       "estado": "borrador",
-      "fuenteId": "programa-scf-1006-tlajomulco",
+      "fuenteId": "programa-scf-1006-tepic",
       "paginas": [
         6,
         10
@@ -691,7 +692,7 @@
       "objetivo": "[Oficial] Conocer carga, campo eléctrico, potencial eléctrico y capacitancia; calcular el potencial en diferentes configuraciones y la capacitancia y energía asociada (competencias del tema 5, programa pp. 10-11, resumen propio).",
       "resumen": "[Propio] La carga eléctrica se conserva y está cuantizada en múltiplos de e≈1.602×10⁻¹⁹ C; cargas del mismo signo se repelen y de signo opuesto se atraen. La ley de Coulomb da la fuerza entre cargas puntuales: F=k·|q₁q₂|/r², con k≈8.988×10⁹ N·m²/C² en el vacío, a lo largo de la línea que las une. El campo eléctrico E=F/q₀ describe la fuerza por unidad de carga de prueba y el potencial V la energía potencial por unidad de carga; para una carga puntual, E=k·|q|/r² y V=k·q/r (con V=0 en el infinito, convención declarada). Un capacitor almacena carga Q=C·V y energía U=½C·V²; un dieléctrico aumenta C. En paralelo las capacitancias se suman; en serie se suman los inversos. En el SI: coulomb, newton por coulomb (o volt por metro), volt y farad.",
       "estado": "borrador",
-      "fuenteId": "programa-scf-1006-tlajomulco",
+      "fuenteId": "programa-scf-1006-tepic",
       "paginas": [
         6,
         7,
@@ -844,7 +845,7 @@
       "objetivo": "[Oficial] Conocer los conceptos principales de la electrodinámica para utilizarlos en principios eléctricos y aplicaciones electrónicas (competencia del tema 6, programa p. 12, resumen propio).",
       "resumen": "[Propio] La corriente I es carga por unidad de tiempo (ampere = coulomb/segundo) y la densidad de corriente J=I/A cuando es uniforme. En un conductor óhmico, V=I·R (ley de Ohm), con R=ρ·L/A según resistividad ρ del material, longitud y sección; la conductividad es σ=1/ρ. La potencia eléctrica disipada o entregada es P=V·I=I²R=V²/R, y se convierte en calor en una resistencia. Las leyes de Kirchhoff ordenan cualquier circuito: en un nodo, la suma de corrientes que entran iguala la que sale (conservación de carga); en una malla cerrada, la suma algebraica de voltajes es cero (conservación de energía), cuidando signos según el sentido de recorrido declarado. Resistencias en serie se suman; en paralelo se suman los inversos y comparten voltaje.",
       "estado": "borrador",
-      "fuenteId": "programa-scf-1006-tlajomulco",
+      "fuenteId": "programa-scf-1006-tepic",
       "paginas": [
         7,
         12
@@ -974,7 +975,7 @@
       "objetivo": "[Oficial] Conocer los conceptos principales del electromagnetismo y la inductancia magnética para utilizarlos en principios eléctricos y aplicaciones electrónicas (competencia del tema 7, programa p. 13, resumen propio).",
       "resumen": "[Propio] Una carga en movimiento en un campo magnético B sufre la fuerza F=q·v·B·senθ, perpendicular a v y a B; por eso no cambia la rapidez, solo la dirección, y con B uniforme y v perpendicular la trayectoria es circular de radio r=m·v/(|q|·B). Un conductor recto con corriente I y longitud L en un campo uniforme recibe F=I·L·B·senθ, base de motores y de la atracción/repulsión entre corrientes paralelas. La ley de Ampère relaciona la circulación de B con la corriente encerrada; para un alambre recto largo, B=μ₀I/(2πr). El campo terrestre orienta brújulas y varía con el lugar. Un inductor se opone a cambios de corriente con fem inducida −L·dI/dt y almacena energía U=½L·I²; la densidad de energía magnética en el vacío es u=B²/(2μ₀). Aplicaciones: motores, generadores, transformadores, discos y sensores magnéticos.",
       "estado": "borrador",
-      "fuenteId": "programa-scf-1006-tlajomulco",
+      "fuenteId": "programa-scf-1006-tepic",
       "paginas": [
         7,
         13

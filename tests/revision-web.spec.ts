@@ -20,3 +20,14 @@ test('el índice institucional conserva su fila sin presentarla como página PDF
   await expect(fila).toBeVisible();
   await expect(page.getByText('pp. 0, 4, 8, 43, 910',{exact:false})).toHaveCount(0);
 });
+
+test('Investigación de Operaciones abre la página del programa individual', async ({page}) => {
+  await page.goto('/#/materia/SCC-1013/unidad/1');
+  const cita=page.getByRole('link',{name:'Fuente, p. 6'}).first();
+  await expect(cita).toHaveAttribute('href','https://st03.tepic.tecnm.mx/files/asignaturas/SCC-1013_Investigacion_de_operaciones.pdf#page=6');
+});
+
+test('Física General enlaza el programa oficial de Tepic desde la unidad', async ({page}) => {
+  await page.goto('/#/materia/SCF-1006/unidad/1');
+  await expect(page.getByRole('link',{name:'Fuente, p. 6'}).first()).toHaveAttribute('href','https://st03.tepic.tecnm.mx/files/asignaturas/SCF-1006_Fisica_General.pdf#page=6');
+});

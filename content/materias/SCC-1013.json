@@ -18,15 +18,15 @@
   ],
   "pendientes": [
     "[Pendiente] Revisión cruzada de Dot: ninguna unidad está «revisada».",
-    "[Pendiente] La referencia inicial de Tlalnepantla redirige a HTML de la carrera (2026-12-12); programa TSJ/TecMM y versión posterior a mayo 2016 no localizados; índice de Tepic consultado como pista sin localizar SCC-1013 en búsqueda.",
+    "[Pendiente] Confirmar si existe una versión posterior a mayo de 2016 publicada por TSJ/TecMM. El programa individual de Tepic y el compendio oficial del Sur de Yucatán permiten cotejar la versión de 2016.",
     "[Pendiente] Curso completo en español que cubra las cinco unidades no localizado (MIT 15.053 en inglés cubre U1–U3; inventarios y colas con material universitario en español por unidad). Práctica interactiva de transporte/asignación/PERT en español no localizada; GeoGebra cubre el método gráfico.",
     "[Pendiente] Licencias por cerrar: versión CC exacta de MIT OCW y del libro UdeA, material GeoGebra, UVQ, LibreTexts por sección, UPCT, UPC y Bookdown. Revalidar enlaces y acceso en sesión privada antes del PR; minutos de video no comprobados (minuto: null)."
   ],
   "fuentes": [
     {
-      "id": "programa-scc-1013-suryucatan",
-      "url": "https://suryucatan.tecnm.mx/wp-content/uploads/2020/06/Temario-3er-Semestre.pdf",
-      "institucion": "Tecnológico Nacional de México (paquete de temarios del Instituto Tecnológico Superior del Sur del Estado de Yucatán, ISIC-2010-224)",
+      "id": "programa-scc-1013-tepic",
+      "url": "https://st03.tepic.tecnm.mx/files/asignaturas/SCC-1013_Investigacion_de_operaciones.pdf",
+      "institucion": "Instituto Tecnológico de Tepic (Tecnológico Nacional de México)",
       "version": "©TecNM mayo 2016",
       "paginas": [
         1,
@@ -40,13 +40,36 @@
         9,
         10,
         11,
-        12,
-        1013
+        12
       ],
-      "paginasTexto": "programa SCC-1013 pp. 1–12 dentro del paquete",
+      "paginasTexto": "Programa individual, pp. 1–12; temario, p. 6",
       "consulta": "2026-12-12",
       "tipo": "programa-oficial",
-      "estadoVerificacion": "verificado-fuente-principal",
+      "estadoVerificacion": "verificado-fuente-principal"
+    },
+    {
+      "id": "programa-scc-1013-suryucatan",
+      "url": "https://suryucatan.tecnm.mx/wp-content/uploads/2020/06/Temario-3er-Semestre.pdf#page=38",
+      "institucion": "Tecnológico Nacional de México (paquete de temarios del Instituto Tecnológico Superior del Sur del Estado de Yucatán, ISIC-2010-224)",
+      "version": "©TecNM mayo 2016",
+      "paginas": [
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "paginasTexto": "En el PDF del compendio: pp. 38–49; corresponden a las pp. 1–12 impresas del programa.",
+      "consulta": "2026-12-12",
+      "tipo": "programa-oficial",
+      "estadoVerificacion": "verificado-corroboracion",
       "urlOriginal": "http://suryucatan.tecnm.mx/wp-content/uploads/2020/06/Temario-3er-Semestre.pdf"
     },
     {
@@ -93,7 +116,7 @@
       "objetivo": "[Oficial] Resolver problemas de programación lineal para generar la solución óptima aplicando conceptos, técnicas y algoritmos del método simplex (competencia del tema 1, programa p. 7, resumen propio).",
       "resumen": "[Propio] Un modelo de programación lineal (PL) decide cantidades x₁,…,xₙ para maximizar o minimizar una función objetivo lineal, sujeto a restricciones lineales y, por lo general, no negatividad. Formular es traducir: variables con unidades, objetivo con sentido (max/min) y cada recurso o requisito como desigualdad. Un punto es factible si cumple todas las restricciones; la región factible de dos variables se dibuja como intersección de semiplanos y, si el óptimo existe, se alcanza en un vértice o en toda una arista (óptimos múltiples). El método gráfico evalúa los vértices; el simplex hace lo mismo algebraicamente recorriendo soluciones básicas factibles vecinas, y por eso escala a muchas variables. Antes de declarar un óptimo hay que verificar factibilidad y descartar región vacía (infactible) o mejora sin cota (no acotado).",
       "estado": "borrador",
-      "fuenteId": "programa-scc-1013-suryucatan",
+      "fuenteId": "programa-scc-1013-tepic",
       "paginas": [
         6,
         7,
@@ -240,7 +263,7 @@
       "objetivo": "[Oficial] Aplicar los métodos de solución de problemas de redes para tomar la mejor decisión con los modelos de transporte y asignación, y aplicar métodos de administración de proyectos con PERT-CPM y camino crítico (competencias del tema 2, programa p. 8, resumen propio).",
       "resumen": "[Propio] Una red modela nodos y arcos con costos, capacidades o duraciones. El problema de transporte envía unidades de orígenes con oferta a destinos con demanda minimizando costo total; si oferta y demanda totales no coinciden, se balancea con un origen o destino ficticio de costo cero y se interpreta qué significa. La asignación es el caso uno a uno: cada tarea a una persona, con variables binarias. La ruta más corta busca el camino de costo mínimo entre dos nodos (Dijkstra exige pesos no negativos). En PERT-CPM cada actividad tiene duración y precedencias: la ruta crítica es la cadena más larga, marca la duración mínima del proyecto y sus actividades tienen holgura cero; retrasar una crítica retrasa el proyecto, retrasar una no crítica solo consume su holgura.",
       "estado": "borrador",
-      "fuenteId": "programa-scc-1013-suryucatan",
+      "fuenteId": "programa-scc-1013-tepic",
       "paginas": [
         6,
         7,
@@ -384,7 +407,7 @@
       "objetivo": "[Oficial] Resolver problemas propuestos para encontrar máximos y mínimos de los problemas no lineales restringidos (competencia del tema 3, programa pp. 8–9, resumen propio).",
       "resumen": "[Propio] En programación no lineal la función objetivo o alguna restricción es no lineal: curvas de nivel curvas, óptimos que pueden estar en el interior y no solo en vértices. La optimización clásica busca puntos críticos donde el gradiente se anula (en una variable, f′=0) y clasifica con la segunda derivada o la matriz hessiana: definida positiva sugiere mínimo local, definida negativa máximo local, indefinida punto silla. Un punto de inflexión es donde la concavidad cambia de signo, no necesariamente un extremo. Con restricciones, el óptimo puede caer en la frontera aunque el punto crítico interior sea mejor pero infactible; ahí mandan las condiciones de optimalidad con multiplicadores (Lagrange/KKT) y la comparación con la frontera. Si el problema es convexo (minimizar convexa sobre región convexa), todo mínimo local es global; sin convexidad hay que comparar candidatos.",
       "estado": "borrador",
-      "fuenteId": "programa-scc-1013-suryucatan",
+      "fuenteId": "programa-scc-1013-tepic",
       "paginas": [
         6,
         7,
@@ -532,7 +555,7 @@
       "objetivo": "[Oficial] Resolver problemas de manejo de inventarios para equilibrar los costos de conservación, preparación y déficit empleando los modelos determinísticos (competencia del tema 4, programa p. 9, resumen propio).",
       "resumen": "[Propio] Un sistema de inventarios decide cuánto pedir y cuándo. En el modelo determinístico básico (EOQ sin déficit) la demanda D por año es constante y conocida, cada pedido cuesta K fijo, conservar una unidad un año cuesta h y no se permiten faltantes. Pedir lotes grandes baja el costo anual de pedidos (K·D/Q) pero sube el de conservación (h·Q/2, con inventario promedio Q/2). Igualando ambos se obtiene Q* = √(2KD/h), donde costo de pedir y de conservar anuales coinciden. Con déficit permitido y costo de faltante p por unidad-año, conviene pedir más y aceptar faltantes planeados: Q* crece por el factor √((h+p)/p). En lote de producción el inventario se repone a tasa finita P mientras se consume a tasa D, así que el inventario máximo es Q(1−D/P) y Q* = √(2KD/(h(1−D/P))), válido si P>D. Todos suponen demanda constante: con demanda variable hacen falta modelos probabilísticos y stock de seguridad, fuera de este temario determinístico.",
       "estado": "borrador",
-      "fuenteId": "programa-scc-1013-suryucatan",
+      "fuenteId": "programa-scc-1013-tepic",
       "paginas": [
         6,
         7,
@@ -675,7 +698,7 @@
       "objetivo": "[Oficial] Utilizar los modelos de líneas de espera para identificar, representar y analizar tipos de modelos y los costos asociados (competencia del tema 5, programa pp. 9–10, resumen propio).",
       "resumen": "[Propio] Una línea de espera se describe con tasa de llegadas λ, tasa de servicio μ por servidor, número de servidores y disciplina (p. ej. FIFO); la notación de Kendall M/M/1 indica llegadas Poisson, servicio exponencial y un servidor. El proceso de nacimiento-muerte cuenta clientes en el sistema: nacen al llegar y mueren al salir servidos. En M/M/1 con utilización ρ=λ/μ<1 hay estado estacionario: probabilidad de sistema vacío P₀=1−ρ, clientes promedio en el sistema L=λ/(μ−λ), en cola Lq=ρ²/(1−ρ), y por la ley de Little W=L/λ y Wq=Lq/λ. Si ρ≥1 la cola crece sin cota y las fórmulas estacionarias no aplican. Con varios servidores (M/M/s) la espera cae mucho, pero cada servidor cuesta; el análisis de costos compara costo de servicio contra costo de espera para elegir s. Todo supone llegadas Poisson, servicio exponencial, capacidad y población infinitas salvo que se declare otra cosa.",
       "estado": "borrador",
-      "fuenteId": "programa-scc-1013-suryucatan",
+      "fuenteId": "programa-scc-1013-tepic",
       "paginas": [
         6,
         7,
