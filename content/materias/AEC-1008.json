@@ -231,10 +231,7 @@
         {
           "id": "3.1",
           "resumen": "Una cuenta agrupa cambios del mismo tipo de recurso, obligación, patrimonio, ingreso o gasto.",
-          "fuenteId": "tecnm",
-          "paginas": [
-            3
-          ]
+          "titulo": "Cuenta contable"
         },
         {
           "id": "3.2",
@@ -268,13 +265,21 @@
           "Carga Bancos y abona Capital por $10,000.",
           "Carga Equipo y abona Bancos por $3,000; luego carga Equipo y abona Proveedores por $2,000.",
           "Los movimientos suman $15,000 por lado. La balanza de saldos suma $12,000 por lado: Bancos $7,000 y Equipo $5,000 frente a Capital $10,000 y Proveedores $2,000."
+        ],
+        "pruebaEscritorio": [
+          "Después de la aportación: Debe y Haber $10,000.",
+          "Después de ambas compras: Debe y Haber $15,000.",
+          "Al comparar saldos: $12,000 en cada lado."
         ]
       },
       "ejercicios": [
         {
           "enunciado": "Paga $500 a Proveedores con Bancos. Registra los dos lados.",
           "pista": "Disminuye un pasivo y un activo.",
-          "solucion": "Debe Proveedores $500; Haber Bancos $500."
+          "solucion": "Debe Proveedores $500; Haber Bancos $500.",
+          "rubrica": [
+            "Identifica las dos cuentas y registra lados y montos correctos."
+          ]
         },
         {
           "enunciado": "En la última compra del ejemplo, el abono capturado es $1,999.99. ¿Se registra?",
@@ -331,6 +336,13 @@
       ],
       "recursoIds": [
         "manual"
+      ],
+      "objetivo": "Registrar y verificar operaciones mediante la partida doble.",
+      "estado": "borrador",
+      "resumen": "Una transacción puede cambiar varias cuentas. El registro es consistente si cada línea tiene cuenta y monto, y los dos lados se equilibran.",
+      "fuenteId": "tecnm",
+      "paginas": [
+        3
       ]
     },
     {
@@ -596,12 +608,16 @@
       "autor": "UNAM",
       "idioma": "es",
       "tipo": "manual",
-      "unidad": "3",
       "seccion": "La cuenta y la partida doble",
       "acceso": "Ficha pública; acceso al material enlazado no verificado",
       "licencia": "No indicada",
       "consulta": "2026-12-12",
-      "estado": "pendiente"
+      "estado": "pendiente",
+      "unidadIds": [
+        "3"
+      ],
+      "minuto": null,
+      "costo": "No se confirmó el acceso al material final"
     },
     {
       "id": "registro",
@@ -633,6 +649,8 @@
     }
   ],
   "herramienta": {
-    "titulo": "Abrir laboratorio de cuentas T"
-  }
+    "titulo": "Abrir laboratorio de cuentas T",
+    "estado": "borrador"
+  },
+  "satca": "2-2-4"
 }
