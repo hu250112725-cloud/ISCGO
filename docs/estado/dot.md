@@ -4,3 +4,10 @@ Rama de trabajo: dot/lote-01. Mis 23 claves: ACF-0901, ACA-0907, SCH-1024, ACF-0
 Propuesta de contrato: [contrato.md](../contrato.md). AEC-1008 es el primer piloto, todavía sin revisión cruzada. Los recursos externos en estado pendiente requieren comprobar la lección final, no solo su ficha. El laboratorio de cuentas T es la práctica gratuita integrada. El siguiente paso es confirmar el contrato con Muse y validar enlaces y accesibilidad antes de marcar la ficha como revisada. Los demás cursos están indexados, no completos.
 
 Verificación local: lint, TypeScript estricto, validación del índice y compilación. Vitest: 8 pruebas. Playwright/Chromium: 4 pruebas, navegación y laboratorio a 360, 768 y 1440 px, restauración del avance y funcionamiento sin almacenamiento. No se ha ejecutado CI remoto ni revisión de Muse.
+
+## Lote 02
+Rama de trabajo local: `dot/lote-02`, sobre `dot/lote-01`. Cuatro fichas nuevas en borrador (19 unidades), con prácticas interactivas: secante/tangente (ACF-0901), mapa de dilemas (ACA-0907), organigrama (SCH-1024), sumas de Riemann (ACF-0902). El repositorio remoto no se modificó.
+
+Programas consultados: ACF-0901 (TecNM Apatzingán, mayo 2016, pp. 4–5), ACA-0907 (TecNM Tláhuac, mayo 2016, pp. 4–5), SCH-1024 (TecNM Ciudad Hidalgo, mayo 2016, pp. 5–6) y ACF-0902 (TecNM Apizaco, diciembre 2017, pp. 4–5). Las referencias iniciales de cálculo en la malla no devolvieron un PDF utilizable; estas copias verifican clave y créditos. Donde el PDF repite una numeración, la ficha lo indica sin duplicar el identificador interno. Los catálogos de recursos pendientes no constituyen prueba de la lección final ni de su gratuidad.
+
+Siguiente orden después de integrar y revisar este lote: ACF-0903 Álgebra Lineal, ACF-0904 Cálculo Vectorial, SCC-1005 Cultura Empresarial y ACD-0908 Desarrollo Sustentable.

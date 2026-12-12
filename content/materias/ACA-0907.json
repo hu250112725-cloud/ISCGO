@@ -1,0 +1,691 @@
+{
+  "clave": "ACA-0907",
+  "nombre": "Taller de Ética",
+  "semestre": 1,
+  "creditos": 4,
+  "estado": "borrador",
+  "fuentes": [
+    {
+      "id": "programa",
+      "url": "https://tlahuac.tecnm.mx/PDFs/sistemascompetencias/1_ACA-0907.pdf",
+      "institucion": "TecNM · Tláhuac",
+      "version": "Mayo de 2016 · SATCA 0-4-4",
+      "paginas": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "consulta": "2026-12-12"
+    }
+  ],
+  "competencias": [
+    "Argumentar decisiones éticas en contextos sociales, científicos, tecnológicos, profesionales y organizacionales."
+  ],
+  "previos": [],
+  "practicas": [
+    "Organizar debates para contrastar razones y derechos; practicar valores mediante actividades y campañas de sensibilización."
+  ],
+  "unidades": [
+    {
+      "id": "1",
+      "titulo": "El sentido de aprender ética",
+      "subtemas": [
+        {
+          "id": "1.1",
+          "paginas": [
+            4
+          ],
+          "resumen": "La ética examina críticamente las razones con las que evaluamos conductas.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "1.1.1",
+          "paginas": [
+            4
+          ],
+          "resumen": "Entender el contexto sociocultural ayuda a explicar normas sin justificar automáticamente cualquier práctica.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "1.1.2",
+          "paginas": [
+            4
+          ],
+          "resumen": "Distingue aplicar una regla moral aceptada de evaluar críticamente la razón de esa regla.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "1.1.3",
+          "paginas": [
+            4
+          ],
+          "resumen": "Considera verdad, responsabilidad, justicia y libertad al justificar una decisión.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "1.1.4",
+          "paginas": [
+            4
+          ],
+          "resumen": "Los derechos humanos orientan el respeto de la dignidad y ponen límites al trato de las personas.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "1.2",
+          "paginas": [
+            4
+          ],
+          "resumen": "El comportamiento ético se aprecia en decisiones y en sus efectos sobre otros.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "1.2.1",
+          "paginas": [
+            4
+          ],
+          "resumen": "En la vida personal y social, considera compromiso, consentimiento y consecuencias.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "1.2.2",
+          "paginas": [
+            4
+          ],
+          "resumen": "En la academia, reconoce la autoría, reporta resultados honestos y respeta reglas justas.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "1.2.3",
+          "paginas": [
+            4
+          ],
+          "resumen": "En ciudadanía, explica cómo participar respetando derechos. El PDF imprime aquí «1.1.3» por segunda vez; 1.2.3 es el identificador editorial.",
+          "fuenteId": "programa"
+        }
+      ],
+      "aplicacion": "En un equipo de programación conviene distinguir quién escribió, quién revisó y qué se reutilizó con permiso.",
+      "ejemplo": {
+        "enunciado": "Un equipo quiere entregar como propio un fragmento de código ajeno.",
+        "pasos": [
+          "Identifica autoría y licencia.",
+          "Compara atribuir y usar con permiso, reescribir o hablar con el docente.",
+          "Propón una opción compatible con las reglas y documenta lo que se reutilizó."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "Compara dos maneras de corregir un error de autoría ya entregado.",
+          "pista": "Piensa en transparencia y efectos.",
+          "solucion": "Una justificación robusta especifica a quién informar, qué se corrige y cómo prevenir otra omisión."
+        },
+        {
+          "enunciado": "Describe un desacuerdo entre honrar una promesa y evitar perjuicio.",
+          "pista": "Identifica valores y alternativas.",
+          "solucion": "Argumenta actores, tensión, alternativa y seguimiento; no basta nombrar un valor."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Qué mejora una justificación?",
+          "opciones": [
+            {
+              "texto": "Invocar una costumbre sin examinarla",
+              "correcta": false,
+              "retroalimentacion": "Una costumbre sola no justifica."
+            },
+            {
+              "texto": "Explicar a quién afecta y por qué",
+              "correcta": true,
+              "retroalimentacion": "Vuelve revisable el razonamiento."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué distingue una revisión ética?",
+          "opciones": [
+            {
+              "texto": "Evalúa razones y efectos",
+              "correcta": true,
+              "retroalimentacion": "Va más allá de repetir la regla."
+            },
+            {
+              "texto": "Sigue siempre la mayoría",
+              "correcta": false,
+              "retroalimentacion": "La mayoría no garantiza justicia."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Cómo manejas autoría ajena?",
+          "opciones": [
+            {
+              "texto": "Borra el nombre",
+              "correcta": false,
+              "retroalimentacion": "Oculta la procedencia."
+            },
+            {
+              "texto": "Verifica permiso y atribuye",
+              "correcta": true,
+              "retroalimentacion": "Reconoce origen y condiciones."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "oficial-1"
+      ]
+    },
+    {
+      "id": "2",
+      "titulo": "Ética en ciencia y tecnología",
+      "subtemas": [
+        {
+          "id": "2.1",
+          "paginas": [
+            4
+          ],
+          "resumen": "La investigación exige ponderar riesgos, consentimiento y calidad de la evidencia.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "2.1.1",
+          "paginas": [
+            4
+          ],
+          "resumen": "Las preguntas de investigación no autorizan cualquier método de obtención de datos.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "2.1.2",
+          "paginas": [
+            4
+          ],
+          "resumen": "Documenta alternativas y pide revisión cuando los intereses o riesgos entran en tensión.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "2.1.3",
+          "paginas": [
+            4
+          ],
+          "resumen": "Reporta métodos, límites y resultados con honestidad; no fabriques ni ocultes evidencia.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "2.1.4",
+          "paginas": [
+            4
+          ],
+          "resumen": "Reconoce motivaciones e incentivos que podrían sesgar decisiones.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "2.2",
+          "paginas": [
+            4
+          ],
+          "resumen": "Evalúa efectos previsibles de una tecnología desde el diseño hasta su uso.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "2.2.1",
+          "paginas": [
+            4
+          ],
+          "resumen": "La tecnoética examina decisiones sobre tecnología; la bioética se ocupa de dilemas relacionados con vida y salud.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "2.2.2",
+          "paginas": [
+            4
+          ],
+          "resumen": "Un tecnólogo debe considerar seguridad, equidad, privacidad y mecanismos de corrección.",
+          "fuenteId": "programa"
+        }
+      ],
+      "aplicacion": "Antes de instrumentar analítica, especifica qué datos son necesarios y cuándo se eliminan.",
+      "ejemplo": {
+        "enunciado": "Una app pide ubicación precisa para pasar lista.",
+        "pasos": [
+          "Identifica el objetivo: verificar presencia, no guardar rutas.",
+          "Compara ubicación precisa con un código temporal y una alternativa accesible.",
+          "Propón recolectar lo mínimo y medir si la opción funciona, sin usar ubicaciones reales."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "Un estudio excluyó sin avisar mediciones que contradecían la hipótesis. ¿Qué pedirías?",
+          "pista": "Distingue corrección metodológica y selección por conveniencia.",
+          "solucion": "Pide criterios previos o transparentes, resultados completos y revisión de sesgos."
+        },
+        {
+          "enunciado": "Propón una condición para detener una prueba con usuarios.",
+          "pista": "Piensa en señales observables.",
+          "solucion": "Por ejemplo, detener ante exposición inesperada y revisar consentimiento y medidas antes de reanudar."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Qué autoriza la curiosidad científica por sí sola?",
+          "opciones": [
+            {
+              "texto": "No autoriza recopilar cualquier dato",
+              "correcta": true,
+              "retroalimentacion": "Exige una justificación y medidas."
+            },
+            {
+              "texto": "Cualquier recolección",
+              "correcta": false,
+              "retroalimentacion": "Ignora consentimiento y riesgo."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué haces con un resultado adverso?",
+          "opciones": [
+            {
+              "texto": "Lo ocultas para no confundir",
+              "correcta": false,
+              "retroalimentacion": "Introduce sesgo."
+            },
+            {
+              "texto": "Lo reportas con el método y sus límites",
+              "correcta": true,
+              "retroalimentacion": "Permite evaluar la evidencia."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Cuándo revisar impactos?",
+          "opciones": [
+            {
+              "texto": "Antes y durante el uso",
+              "correcta": true,
+              "retroalimentacion": "Los efectos cambian."
+            },
+            {
+              "texto": "Solo al final",
+              "correcta": false,
+              "retroalimentacion": "Llegaría tarde para prevenir."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "oficial-2",
+        "bioetica"
+      ]
+    },
+    {
+      "id": "3",
+      "titulo": "Ética en la práctica profesional",
+      "subtemas": [
+        {
+          "id": "3.1",
+          "paginas": [
+            4
+          ],
+          "resumen": "La ética profesional guía decisiones cuando los intereses del cliente y el público no coinciden.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "3.1.1",
+          "paginas": [
+            4
+          ],
+          "resumen": "Examina competencia técnica, deber de cuidado y consecuencias del trabajo.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "3.1.2",
+          "paginas": [
+            4
+          ],
+          "resumen": "El liderazgo responsable crea condiciones para discutir y corregir problemas.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "3.1.3",
+          "paginas": [
+            4
+          ],
+          "resumen": "Un dilema enfrenta deberes o valores difíciles de conciliar; compara opciones.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "3.2",
+          "paginas": [
+            4
+          ],
+          "resumen": "Los códigos ofrecen criterios compartidos para orientar la conducta y decidir con responsabilidad.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "3.2.1",
+          "paginas": [
+            4
+          ],
+          "resumen": "Un código se interpreta frente a hechos concretos; no sustituye deliberación ni documentación.",
+          "fuenteId": "programa"
+        }
+      ],
+      "aplicacion": "Cuando un reporte de calidad descubre pérdida de datos, conviene registrar evidencia y un umbral para detener la entrega.",
+      "ejemplo": {
+        "enunciado": "Un lanzamiento anunciado falla en restaurar respaldos.",
+        "pasos": [
+          "Confirma la falla y alcance sin usar datos reales.",
+          "Compara posponer, reducir funciones o lanzar con riesgo; considera usuarios y equipo.",
+          "Documenta la recomendación y acuerda pruebas de restauración para liberar."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "Delimita qué información darías al anunciar un retraso.",
+          "pista": "Distingue impacto para usuarios y detalles internos innecesarios.",
+          "solucion": "Describe alcance, mitigación, plazo de revisión y un canal de contacto sin exponer datos sensibles."
+        },
+        {
+          "enunciado": "Un jefe desestima un riesgo documentado. Propón un escalamiento razonado.",
+          "pista": "Incluye hechos, responsables y posibilidad de corregir.",
+          "solucion": "Expón evidencia, registra el desacuerdo y usa el canal correspondiente proporcional al impacto."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Un código agota la decisión?",
+          "opciones": [
+            {
+              "texto": "Sí",
+              "correcta": false,
+              "retroalimentacion": "Puede haber valores en tensión."
+            },
+            {
+              "texto": "No",
+              "correcta": true,
+              "retroalimentacion": "Se aplica a hechos y contextos concretos."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué ayuda a liderar una revisión?",
+          "opciones": [
+            {
+              "texto": "Invitar evidencia en contra",
+              "correcta": true,
+              "retroalimentacion": "Mejora la decisión y el cuidado."
+            },
+            {
+              "texto": "Silenciar dudas",
+              "correcta": false,
+              "retroalimentacion": "Reduce detección de problemas."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué conviene registrar al escalar?",
+          "opciones": [
+            {
+              "texto": "Solo opiniones anónimas",
+              "correcta": false,
+              "retroalimentacion": "Podrían no permitir verificar el problema."
+            },
+            {
+              "texto": "Evidencia y alcance",
+              "correcta": true,
+              "retroalimentacion": "Evita acusaciones vagas."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "oficial-3"
+      ]
+    },
+    {
+      "id": "4",
+      "titulo": "Ética en instituciones y organizaciones",
+      "subtemas": [
+        {
+          "id": "4.1",
+          "paginas": [
+            4
+          ],
+          "resumen": "Las instituciones deben traducir valores declarados en mecanismos de decisión y rendición de cuentas.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "4.1.1",
+          "paginas": [
+            4
+          ],
+          "resumen": "Un código institucional define criterios de conducta y canales para actuar.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "4.1.2",
+          "paginas": [
+            4
+          ],
+          "resumen": "Los casos muestran cómo una regla se aplica o falla en circunstancias concretas.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "4.2",
+          "paginas": [
+            4
+          ],
+          "resumen": "La responsabilidad social examina efectos de una organización más allá de sus resultados inmediatos.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "4.2.1",
+          "paginas": [
+            5
+          ],
+          "resumen": "Integra responsabilidades hacia personas, comunidad y entorno en decisiones verificables.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "4.2.2",
+          "paginas": [
+            5
+          ],
+          "resumen": "Evalúa el contexto actual con evidencia y evita confundir publicidad con impacto.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "4.3",
+          "paginas": [
+            5
+          ],
+          "resumen": "Los derechos humanos laborales ofrecen criterios para valorar condiciones dignas en el trabajo.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "4.3.1",
+          "paginas": [
+            5
+          ],
+          "resumen": "Reconoce nociones como no discriminación, dignidad y seguridad.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "4.3.2",
+          "paginas": [
+            5
+          ],
+          "resumen": "Observa el cumplimiento en prácticas reales y mecanismos de reporte, no solo en políticas escritas.",
+          "fuenteId": "programa"
+        }
+      ],
+      "aplicacion": "Un sistema de asignación de turnos debe permitir revisar reglas y excepciones sin exponer a los empleados.",
+      "ejemplo": {
+        "enunciado": "Un tablero muestra el nombre de cada persona que reporta un problema.",
+        "pasos": [
+          "Identifica riesgo de represalias y acceso innecesario.",
+          "Compara reportes agregados, acceso restringido o anonimato cuando proceda.",
+          "Define cómo revisar que las denuncias se atiendan sin revelar identidades públicamente."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "Propón un indicador de cumplimiento para un canal de incidencias.",
+          "pista": "Evita publicar datos personales.",
+          "solucion": "Porcentaje de casos atendidos en plazo, acompañado de revisión agregada de consecuencias."
+        },
+        {
+          "enunciado": "Distingue un compromiso social de un mensaje publicitario.",
+          "pista": "Pide resultados que puedan examinarse.",
+          "solucion": "Compara objetivo, indicador, periodo y evidencia, no solo la declaración."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Qué prueba mejor la aplicación de un código?",
+          "opciones": [
+            {
+              "texto": "Evidencia de acciones y resultados",
+              "correcta": true,
+              "retroalimentacion": "La implementación importa."
+            },
+            {
+              "texto": "Tenerlo impreso",
+              "correcta": false,
+              "retroalimentacion": "No demuestra uso."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué hace verificable un compromiso?",
+          "opciones": [
+            {
+              "texto": "Solo un eslogan",
+              "correcta": false,
+              "retroalimentacion": "No permite revisar resultados."
+            },
+            {
+              "texto": "Indicador y periodo con evidencia",
+              "correcta": true,
+              "retroalimentacion": "Permite contrastar la promesa."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Cómo reduces represalias en un reporte?",
+          "opciones": [
+            {
+              "texto": "Restringes datos innecesarios",
+              "correcta": true,
+              "retroalimentacion": "Disminuye exposición."
+            },
+            {
+              "texto": "Publicas todos los nombres",
+              "correcta": false,
+              "retroalimentacion": "Aumenta el riesgo."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "oficial-4",
+        "codigo"
+      ]
+    }
+  ],
+  "recursos": [
+    {
+      "id": "codigo",
+      "url": "https://www.unamenlinea.unam.mx/recurso/82885-codigo-de-etica-de-la-unam",
+      "titulo": "Código de ética de la UNAM",
+      "autor": "UNAM",
+      "idioma": "es",
+      "tipo": "código institucional",
+      "unidad": "4",
+      "seccion": "Código de ética",
+      "acceso": "Ficha pública; acceso al material no comprobado",
+      "licencia": "No indicada",
+      "consulta": "2026-12-12",
+      "estado": "pendiente"
+    },
+    {
+      "id": "bioetica",
+      "url": "https://www.bioetica.unam.mx/cursos-autogestivos/",
+      "titulo": "Cursos autogestivos de bioética",
+      "autor": "UNAM",
+      "idioma": "es",
+      "tipo": "cursos",
+      "unidad": "2",
+      "seccion": "Catálogo; verificar requisitos del curso seleccionado",
+      "acceso": "Ficha pública; acceso al material no comprobado",
+      "licencia": "No indicada",
+      "consulta": "2026-12-12",
+      "estado": "pendiente"
+    },
+    {
+      "id": "oficial-1",
+      "url": "https://tlahuac.tecnm.mx/PDFs/sistemascompetencias/1_ACA-0907.pdf#page=4",
+      "titulo": "Programa oficial · Unidad 1",
+      "autor": "TecNM · Tláhuac",
+      "idioma": "es",
+      "tipo": "programa",
+      "unidad": "1",
+      "seccion": "Temario de la unidad",
+      "acceso": "Consulta pública sin cuenta",
+      "licencia": "No indicada",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "oficial-2",
+      "url": "https://tlahuac.tecnm.mx/PDFs/sistemascompetencias/1_ACA-0907.pdf#page=4",
+      "titulo": "Programa oficial · Unidad 2",
+      "autor": "TecNM · Tláhuac",
+      "idioma": "es",
+      "tipo": "programa",
+      "unidad": "2",
+      "seccion": "Temario de la unidad",
+      "acceso": "Consulta pública sin cuenta",
+      "licencia": "No indicada",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "oficial-3",
+      "url": "https://tlahuac.tecnm.mx/PDFs/sistemascompetencias/1_ACA-0907.pdf#page=4",
+      "titulo": "Programa oficial · Unidad 3",
+      "autor": "TecNM · Tláhuac",
+      "idioma": "es",
+      "tipo": "programa",
+      "unidad": "3",
+      "seccion": "Temario de la unidad",
+      "acceso": "Consulta pública sin cuenta",
+      "licencia": "No indicada",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "oficial-4",
+      "url": "https://tlahuac.tecnm.mx/PDFs/sistemascompetencias/1_ACA-0907.pdf#page=4",
+      "titulo": "Programa oficial · Unidad 4",
+      "autor": "TecNM · Tláhuac",
+      "idioma": "es",
+      "tipo": "programa",
+      "unidad": "4",
+      "seccion": "Temario de la unidad",
+      "acceso": "Consulta pública sin cuenta",
+      "licencia": "No indicada",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    }
+  ],
+  "herramienta": {
+    "titulo": "Construir mapa de un dilema ético"
+  }
+}

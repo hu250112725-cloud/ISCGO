@@ -1,0 +1,964 @@
+{
+  "clave": "SCH-1024",
+  "nombre": "Taller de Administración",
+  "semestre": 1,
+  "creditos": 4,
+  "estado": "borrador",
+  "fuentes": [
+    {
+      "id": "programa",
+      "url": "https://www.cdhidalgo.tecnm.mx/storage/carreras_planes_estudio/Ingenier%C3%ADa%20en%20Sistemas%20Computacionales/tron_comun/SCH-1024-Taller%20de%20Administraci%C3%B3n.pdf",
+      "institucion": "TecNM · Ciudad Hidalgo",
+      "version": "Mayo de 2016 · SATCA 1-3-4",
+      "paginas": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "consulta": "2026-12-12"
+    }
+  ],
+  "competencias": [
+    "Aplicar principios administrativos a la estructura, planeación y toma de decisiones de organizaciones con proyectos tecnológicos."
+  ],
+  "previos": [
+    "Compromiso ético; comprensión y redacción; trabajo en equipo."
+  ],
+  "practicas": [
+    "Simular reclutamiento; definir y comparar perfiles y puestos de ingeniería e informática.",
+    "Aplicar el proceso administrativo a una empresa regional; clasificar empresas, desarrollar un FODA y preparar un cronograma.",
+    "Investigar controles para sistemas computacionales y practicar planeación, organización, dirección y control."
+  ],
+  "unidades": [
+    {
+      "id": "1",
+      "titulo": "Introducción a la administración",
+      "subtemas": [
+        {
+          "id": "1.1",
+          "paginas": [
+            5
+          ],
+          "resumen": "Administrar coordina recursos para lograr objetivos con efectividad y buen uso de medios.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "1.2",
+          "paginas": [
+            5
+          ],
+          "resumen": "Una empresa organiza recursos y puede clasificarse por sector, tamaño, propiedad y propósito.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "1.3",
+          "paginas": [
+            5
+          ],
+          "resumen": "Operación, finanzas, personas y comercialización son funciones frecuentes que deben colaborar.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "1.4",
+          "paginas": [
+            5
+          ],
+          "resumen": "Planear, organizar, dirigir y controlar articula el uso de recursos.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "1.5",
+          "paginas": [
+            5
+          ],
+          "resumen": "El desempeño combina logro de resultados y calidad del uso de recursos.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "1.6",
+          "paginas": [
+            5
+          ],
+          "resumen": "Los niveles directivos, intermedios y de primera línea suelen tomar decisiones de distinto alcance.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "1.7",
+          "paginas": [
+            5
+          ],
+          "resumen": "La gerencia combina destrezas técnicas, humanas y conceptuales.",
+          "fuenteId": "programa"
+        }
+      ],
+      "aplicacion": "Una mesa de ayuda puede medir resolución y tiempo, en vez de contar solo casos cerrados.",
+      "ejemplo": {
+        "enunciado": "Un equipo quiere atender reportes críticos en menos de dos horas.",
+        "pasos": [
+          "Define el resultado y cómo medirlo.",
+          "Asigna cobertura, herramientas y responsables.",
+          "Revisa los tiempos reales y ajusta turnos si persiste la demora."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "Clasifica una empresa privada de soporte remoto por sector.",
+          "pista": "Su producto principal no es un bien físico.",
+          "solucion": "Servicios; documenta por separado tamaño y propiedad."
+        },
+        {
+          "enunciado": "Distingue eficiencia y eficacia al desplegar una versión.",
+          "pista": "Compara recursos consumidos y resultado.",
+          "solucion": "Cumplir la meta es eficacia; hacerlo con menos recursos sin sacrificarla es eficiencia."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Qué representa organizar?",
+          "opciones": [
+            {
+              "texto": "Medir solamente el resultado",
+              "correcta": false,
+              "retroalimentacion": "Eso es control."
+            },
+            {
+              "texto": "Distribuir tareas y recursos",
+              "correcta": true,
+              "retroalimentacion": "Alinea responsabilidades."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Quién suele coordinar turnos diarios?",
+          "opciones": [
+            {
+              "texto": "Primera línea",
+              "correcta": true,
+              "retroalimentacion": "Es gestión operativa."
+            },
+            {
+              "texto": "Solo dirección general",
+              "correcta": false,
+              "retroalimentacion": "Suele conducir la estrategia."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué distingue eficacia?",
+          "opciones": [
+            {
+              "texto": "Gastar lo mínimo siempre",
+              "correcta": false,
+              "retroalimentacion": "No asegura cumplir el objetivo."
+            },
+            {
+              "texto": "Lograr el objetivo",
+              "correcta": true,
+              "retroalimentacion": "Evalúa el resultado."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "oficial-1",
+        "curso"
+      ]
+    },
+    {
+      "id": "2",
+      "titulo": "Administración y entorno",
+      "subtemas": [
+        {
+          "id": "2.1",
+          "paginas": [
+            5
+          ],
+          "resumen": "Analiza una empresa junto con las condiciones que influyen en sus decisiones.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "2.2",
+          "paginas": [
+            5
+          ],
+          "resumen": "Un sistema abierto transforma entradas en salidas e incorpora retroalimentación del entorno.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "2.3",
+          "paginas": [
+            5
+          ],
+          "resumen": "El exterior incluye clientes, competencia, regulación, tecnología y economía.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "2.4",
+          "paginas": [
+            5
+          ],
+          "resumen": "El interior incluye recursos, estructura, capacidades y procesos.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "2.5",
+          "paginas": [
+            5
+          ],
+          "resumen": "La cultura se expresa en hábitos e incentivos, no solo en valores escritos.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "2.6",
+          "paginas": [
+            5
+          ],
+          "resumen": "La globalización amplía mercados y dependencias; compara contextos antes de generalizar.",
+          "fuenteId": "programa"
+        }
+      ],
+      "aplicacion": "Una plataforma depende de proveedores, conectividad y capacidades internas; mapea cada variable y sus señales.",
+      "ejemplo": {
+        "enunciado": "Un equipo quiere abrir soporte en otro país.",
+        "pasos": [
+          "Identifica requisitos del mercado y huso horario como variables externas.",
+          "Revisa idiomas y cobertura interna.",
+          "Prueba con un horario acotado y usa la respuesta para ajustar el plan."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "Ubica un corte de un proveedor de nube en el análisis.",
+          "pista": "¿Lo controla directamente el equipo?",
+          "solucion": "Factor externo; la capacidad de migrar es interna."
+        },
+        {
+          "enunciado": "Identifica una señal de cultura de aprendizaje.",
+          "pista": "Observa comportamiento habitual.",
+          "solucion": "Se revisan fallas sin culpar y se prueban mejoras medibles."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Qué necesita un sistema abierto?",
+          "opciones": [
+            {
+              "texto": "Intercambio con su entorno",
+              "correcta": true,
+              "retroalimentacion": "Recibe y entrega información o recursos."
+            },
+            {
+              "texto": "Aislarse completamente",
+              "correcta": false,
+              "retroalimentacion": "Eso no caracteriza un sistema abierto."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Dónde ubicas habilidades del equipo?",
+          "opciones": [
+            {
+              "texto": "Entorno externo",
+              "correcta": false,
+              "retroalimentacion": "No son una condición del mercado."
+            },
+            {
+              "texto": "Entorno interno",
+              "correcta": true,
+              "retroalimentacion": "Son capacidades propias."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué revela la cultura?",
+          "opciones": [
+            {
+              "texto": "Hábitos e incentivos",
+              "correcta": true,
+              "retroalimentacion": "Muestran cómo se decide."
+            },
+            {
+              "texto": "Solo el lema",
+              "correcta": false,
+              "retroalimentacion": "No prueba la práctica."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "oficial-2",
+        "manual"
+      ]
+    },
+    {
+      "id": "3",
+      "titulo": "Toma de decisiones",
+      "subtemas": [
+        {
+          "id": "3.1",
+          "paginas": [
+            5
+          ],
+          "resumen": "Compara modelos racionales con enfoques que reconocen información y tiempo limitados.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "3.2",
+          "paginas": [
+            5
+          ],
+          "resumen": "Distingue decisiones estratégicas, tácticas y operativas por alcance y horizonte.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "3.3",
+          "paginas": [
+            5
+          ],
+          "resumen": "Los estilos de decisión varían en participación, rapidez y forma de usar evidencia.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "3.4",
+          "paginas": [
+            5
+          ],
+          "resumen": "Identifica si conoces resultados, probabilidades o ninguno de los dos.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "3.5",
+          "paginas": [
+            5
+          ],
+          "resumen": "Define el problema, opciones y criterios; elige, ejecuta y evalúa.",
+          "fuenteId": "programa"
+        }
+      ],
+      "aplicacion": "Para elegir una base de datos, documenta qué necesidades pesan más y qué supuestos podrían cambiar la decisión.",
+      "ejemplo": {
+        "enunciado": "Compara tres proveedores de correo para un centro de soporte.",
+        "pasos": [
+          "Fija criterios: recuperabilidad, costo y compatibilidad.",
+          "Descarta los que no cumplen el mínimo de recuperación; compara el resto.",
+          "Prueba una opción en pequeño y revisa su resultado contra los criterios."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "Clasifica elegir el proveedor global para cinco años.",
+          "pista": "Observa el horizonte y alcance.",
+          "solucion": "Estratégica."
+        },
+        {
+          "enunciado": "Describe qué harías si desconoces la probabilidad de una falla grave.",
+          "pista": "Evita fingir una precisión inexistente.",
+          "solucion": "Prueba escenarios, define condiciones de seguridad y recopila datos antes de comprometerte."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Qué debes hacer antes de puntuar alternativas?",
+          "opciones": [
+            {
+              "texto": "Elegir la favorita",
+              "correcta": false,
+              "retroalimentacion": "Sesga la evaluación."
+            },
+            {
+              "texto": "Definir problema y criterios",
+              "correcta": true,
+              "retroalimentacion": "Sin esto no hay comparación estable."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué indica riesgo cuantificable?",
+          "opciones": [
+            {
+              "texto": "Resultados y probabilidades estimables",
+              "correcta": true,
+              "retroalimentacion": "Permite ponderar escenarios."
+            },
+            {
+              "texto": "Conocer solo el nombre de la opción",
+              "correcta": false,
+              "retroalimentacion": "No basta para cuantificar riesgo."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Cuál es un paso posterior a ejecutar?",
+          "opciones": [
+            {
+              "texto": "Borrar criterios",
+              "correcta": false,
+              "retroalimentacion": "Impediría la comparación."
+            },
+            {
+              "texto": "Evaluar resultados",
+              "correcta": true,
+              "retroalimentacion": "Comprueba si la decisión funcionó."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "oficial-3"
+      ]
+    },
+    {
+      "id": "4",
+      "titulo": "Planeación y organización",
+      "subtemas": [
+        {
+          "id": "4.1",
+          "paginas": [
+            5
+          ],
+          "resumen": "Planear fija anticipadamente objetivos y cursos de acción.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "4.1.1",
+          "paginas": [
+            5
+          ],
+          "resumen": "Un plan vincula metas, recursos, plazos y criterios de revisión.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "4.1.2",
+          "paginas": [
+            5
+          ],
+          "resumen": "La estrategia elige prioridades y renuncias para orientar esfuerzos.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "4.1.3",
+          "paginas": [
+            5
+          ],
+          "resumen": "Combina técnicas numéricas y cualitativas según los datos disponibles.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "4.1.4",
+          "paginas": [
+            5
+          ],
+          "resumen": "La planeación estratégica marca rumbo; la táctica lo traduce por área y la operativa define acciones.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "4.1.5",
+          "paginas": [
+            5
+          ],
+          "resumen": "FODA distingue fortalezas y debilidades internas de oportunidades y amenazas externas.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "4.2",
+          "paginas": [
+            5
+          ],
+          "resumen": "Organizar asigna trabajo, autoridad y coordinación.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "4.2.1",
+          "paginas": [
+            5
+          ],
+          "resumen": "Una estructura clara ayuda a saber quién ejecuta, decide y responde.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "4.2.2",
+          "paginas": [
+            5
+          ],
+          "resumen": "Analiza tipos de estructura y usa organigramas y descripciones de funciones cuando sean útiles.",
+          "fuenteId": "programa"
+        }
+      ],
+      "aplicacion": "Antes de crear un repositorio compartido, acuerda quién revisa cambios y a quién se escala un conflicto.",
+      "ejemplo": {
+        "enunciado": "Diseña un organigrama para un proyecto con Desarrollo, Soporte y Pruebas.",
+        "pasos": [
+          "Define una Dirección como raíz.",
+          "Desarrollo y Soporte reportan a Dirección; Pruebas reporta a Desarrollo.",
+          "Comprueba que no hay ciclos y señala aparte cómo colabora Pruebas con Soporte."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "Clasifica una competencia que reduce precios en FODA.",
+          "pista": "Se origina fuera del equipo.",
+          "solucion": "Amenaza, si reduce el atractivo de la oferta propia."
+        },
+        {
+          "enunciado": "Describe dos planes para una migración: táctico y operativo.",
+          "pista": "Diferencia coordinación de área y pasos concretos.",
+          "solucion": "Táctico: asignar responsables y ventanas. Operativo: lista de pasos por servicio y horario."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Qué es una oportunidad en FODA?",
+          "opciones": [
+            {
+              "texto": "Una condición externa favorable",
+              "correcta": true,
+              "retroalimentacion": "No es una habilidad propia."
+            },
+            {
+              "texto": "Una destreza del equipo",
+              "correcta": false,
+              "retroalimentacion": "Eso es fortaleza."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué muestra un organigrama?",
+          "opciones": [
+            {
+              "texto": "Todos los intercambios informales",
+              "correcta": false,
+              "retroalimentacion": "Requieren otro mapa."
+            },
+            {
+              "texto": "Relaciones formales de reporte",
+              "correcta": true,
+              "retroalimentacion": "No agota la colaboración."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué nivel fija acciones del día?",
+          "opciones": [
+            {
+              "texto": "Operativo",
+              "correcta": true,
+              "retroalimentacion": "Vuelve ejecutable el plan."
+            },
+            {
+              "texto": "Estratégico",
+              "correcta": false,
+              "retroalimentacion": "Marca el rumbo general."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "oficial-4",
+        "plan"
+      ]
+    },
+    {
+      "id": "5",
+      "titulo": "Dirección y control",
+      "subtemas": [
+        {
+          "id": "5.1",
+          "paginas": [
+            5
+          ],
+          "resumen": "Dirigir coordina personas y acciones para ejecutar el plan.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "5.1.1",
+          "paginas": [
+            5
+          ],
+          "resumen": "Dirección incluye comunicación, liderazgo y alineación de esfuerzos.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "5.1.1-b",
+          "paginas": [
+            5
+          ],
+          "resumen": "Tomar decisiones sostiene la ejecución cuando surgen alternativas. El original repite 5.1.1.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "5.1.1-c",
+          "paginas": [
+            5
+          ],
+          "resumen": "El factor humano incluye motivación, capacidades y condiciones de trabajo. El original repite 5.1.1.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "5.1.1-d",
+          "paginas": [
+            5
+          ],
+          "resumen": "Se decide en cada fase del proceso administrativo y los resultados retroalimentan el plan. El original repite 5.1.1.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "5.2",
+          "paginas": [
+            5
+          ],
+          "resumen": "Controlar es comparar resultado con estándar y actuar ante desviaciones.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "5.2.1",
+          "paginas": [
+            5
+          ],
+          "resumen": "Define controles oportunos, comprensibles y proporcionales.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "5.2.2",
+          "paginas": [
+            6
+          ],
+          "resumen": "Fija estándar, mide, compara, corrige y vuelve a medir.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "5.2.3",
+          "paginas": [
+            6
+          ],
+          "resumen": "Usa métricas y evidencia cualitativa para interpretar la desviación.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "5.3",
+          "paginas": [
+            6
+          ],
+          "resumen": "Desglosa costos e identifica qué cambia con volumen o decisiones.",
+          "fuenteId": "programa"
+        }
+      ],
+      "aplicacion": "Combina alertas de latencia con relatos de usuarios para no optimizar una métrica aislada.",
+      "ejemplo": {
+        "enunciado": "Una mesa de ayuda fijó 90 % de resolución en un día, pero observó 75 %.",
+        "pasos": [
+          "Calcula la desviación: faltan 15 puntos porcentuales.",
+          "Segmenta por turno y tipo de problema para detectar cuellos de botella.",
+          "Aplica la corrección, mide otra vez y revisa si empeoró otra métrica."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "Separa el costo de un servidor mensual fijo de un cargo por ticket.",
+          "pista": "Pregunta si cambia con el volumen.",
+          "solucion": "Servidor: fijo en el rango contratado; cargo por ticket: variable."
+        },
+        {
+          "enunciado": "Sugiere evidencia cualitativa para un retraso habitual.",
+          "pista": "Busca cómo ocurre, no solo cuánto.",
+          "solucion": "Entrevistas o revisión de casos que describan el paso donde se acumula la espera."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Qué necesitas para identificar una desviación?",
+          "opciones": [
+            {
+              "texto": "Solo un número aislado",
+              "correcta": false,
+              "retroalimentacion": "No sabes contra qué medir."
+            },
+            {
+              "texto": "Estándar y medición comparable",
+              "correcta": true,
+              "retroalimentacion": "Permiten contrastar."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿90 % frente a 75 % son cuántos puntos?",
+          "opciones": [
+            {
+              "texto": "15 puntos porcentuales",
+              "correcta": true,
+              "retroalimentacion": "90−75=15."
+            },
+            {
+              "texto": "15 % de cambio relativo necesariamente",
+              "correcta": false,
+              "retroalimentacion": "Puntos y variación relativa son distintos."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué haces después de corregir?",
+          "opciones": [
+            {
+              "texto": "Eliminas el indicador",
+              "correcta": false,
+              "retroalimentacion": "Perderías evidencia."
+            },
+            {
+              "texto": "Mides de nuevo",
+              "correcta": true,
+              "retroalimentacion": "Comprueba el efecto."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "oficial-5"
+      ]
+    },
+    {
+      "id": "6",
+      "titulo": "Administración de proyectos",
+      "subtemas": [
+        {
+          "id": "6.1",
+          "paginas": [
+            6
+          ],
+          "resumen": "Analiza el entorno del proyecto y las restricciones que lo afectan.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "6.2",
+          "paginas": [
+            6
+          ],
+          "resumen": "Un proyecto entrega un resultado delimitado con recursos, tiempo y alcance definidos.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "6.3",
+          "paginas": [
+            6
+          ],
+          "resumen": "Distingue inicio, planificación, ejecución, seguimiento y cierre, aun si se iteran.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "6.4",
+          "paginas": [
+            6
+          ],
+          "resumen": "Elige una metodología que permita coordinar, aprender y revisar según la incertidumbre.",
+          "fuenteId": "programa"
+        }
+      ],
+      "aplicacion": "Para publicar una app de estudio, separa los hitos verificables de la lista abierta de mejoras.",
+      "ejemplo": {
+        "enunciado": "Planifica una entrega de buscador, ficha y exportación en tres semanas.",
+        "pasos": [
+          "Define un criterio observable por función.",
+          "Traza dependencias, responsables y una prueba por hito.",
+          "Revisa el alcance al final de cada semana y cierra documentando resultados."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "Identifica una dependencia entre búsqueda y fichas.",
+          "pista": "Distingue interfaz y datos.",
+          "solucion": "El buscador necesita un índice consistente aunque se diseñe antes de tener todo el contenido."
+        },
+        {
+          "enunciado": "Define una condición verificable para el cierre.",
+          "pista": "Evita expresiones como «quedó bien».",
+          "solucion": "Ejemplo: al buscar por clave se puede abrir la ficha y volver sin perder el filtro, en dos tamaños de pantalla."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Qué define un hito útil?",
+          "opciones": [
+            {
+              "texto": "Resultado observable",
+              "correcta": true,
+              "retroalimentacion": "Permite verificar avance."
+            },
+            {
+              "texto": "Una promesa sin criterio",
+              "correcta": false,
+              "retroalimentacion": "No muestra cuándo se alcanza."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué fase registra lo aprendido al concluir?",
+          "opciones": [
+            {
+              "texto": "Solo inicio",
+              "correcta": false,
+              "retroalimentacion": "Al inicio aún no se observan los resultados."
+            },
+            {
+              "texto": "Cierre",
+              "correcta": true,
+              "retroalimentacion": "Conserva decisiones y resultados."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué guía la elección de metodología?",
+          "opciones": [
+            {
+              "texto": "Contexto y grado de incertidumbre",
+              "correcta": true,
+              "retroalimentacion": "No hay una receta única."
+            },
+            {
+              "texto": "Copiar la más popular",
+              "correcta": false,
+              "retroalimentacion": "Podría no ajustar al proyecto."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "oficial-6"
+      ]
+    }
+  ],
+  "recursos": [
+    {
+      "id": "curso",
+      "url": "https://repositorio-uapa.cuaed.unam.mx/repositorio/moodle/course/view.php?id=13",
+      "titulo": "Fundamentos de Administración",
+      "autor": "UNAM",
+      "idioma": "es",
+      "tipo": "curso",
+      "unidad": "1",
+      "seccion": "Curso; confirmar acceso a sus módulos",
+      "acceso": "Ficha pública; acceso al material no comprobado",
+      "licencia": "No indicada",
+      "consulta": "2026-12-12",
+      "estado": "pendiente"
+    },
+    {
+      "id": "manual",
+      "url": "https://www.unamenlinea.unam.mx/recurso/81955-fundamentos-de-administracion",
+      "titulo": "Fundamentos de administración",
+      "autor": "UNAM",
+      "idioma": "es",
+      "tipo": "apuntes",
+      "unidad": "2",
+      "seccion": "Ficha de material",
+      "acceso": "Ficha pública; acceso al material no comprobado",
+      "licencia": "No indicada",
+      "consulta": "2026-12-12",
+      "estado": "pendiente"
+    },
+    {
+      "id": "plan",
+      "url": "https://uapa.cuaed.unam.mx/node/300",
+      "titulo": "Principios y clasificación de la planeación",
+      "autor": "UNAM",
+      "idioma": "es",
+      "tipo": "unidad abierta",
+      "unidad": "4",
+      "seccion": "Principios y tipos de planeación",
+      "acceso": "Ficha pública; acceso al material no comprobado",
+      "licencia": "No indicada",
+      "consulta": "2026-12-12",
+      "estado": "pendiente"
+    },
+    {
+      "id": "oficial-1",
+      "url": "https://www.cdhidalgo.tecnm.mx/storage/carreras_planes_estudio/Ingenier%C3%ADa%20en%20Sistemas%20Computacionales/tron_comun/SCH-1024-Taller%20de%20Administraci%C3%B3n.pdf#page=5",
+      "titulo": "Programa oficial · Unidad 1",
+      "autor": "TecNM · Ciudad Hidalgo",
+      "idioma": "es",
+      "tipo": "programa",
+      "unidad": "1",
+      "seccion": "Temario de la unidad",
+      "acceso": "Consulta pública sin cuenta",
+      "licencia": "No indicada",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "oficial-2",
+      "url": "https://www.cdhidalgo.tecnm.mx/storage/carreras_planes_estudio/Ingenier%C3%ADa%20en%20Sistemas%20Computacionales/tron_comun/SCH-1024-Taller%20de%20Administraci%C3%B3n.pdf#page=5",
+      "titulo": "Programa oficial · Unidad 2",
+      "autor": "TecNM · Ciudad Hidalgo",
+      "idioma": "es",
+      "tipo": "programa",
+      "unidad": "2",
+      "seccion": "Temario de la unidad",
+      "acceso": "Consulta pública sin cuenta",
+      "licencia": "No indicada",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "oficial-3",
+      "url": "https://www.cdhidalgo.tecnm.mx/storage/carreras_planes_estudio/Ingenier%C3%ADa%20en%20Sistemas%20Computacionales/tron_comun/SCH-1024-Taller%20de%20Administraci%C3%B3n.pdf#page=5",
+      "titulo": "Programa oficial · Unidad 3",
+      "autor": "TecNM · Ciudad Hidalgo",
+      "idioma": "es",
+      "tipo": "programa",
+      "unidad": "3",
+      "seccion": "Temario de la unidad",
+      "acceso": "Consulta pública sin cuenta",
+      "licencia": "No indicada",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "oficial-4",
+      "url": "https://www.cdhidalgo.tecnm.mx/storage/carreras_planes_estudio/Ingenier%C3%ADa%20en%20Sistemas%20Computacionales/tron_comun/SCH-1024-Taller%20de%20Administraci%C3%B3n.pdf#page=5",
+      "titulo": "Programa oficial · Unidad 4",
+      "autor": "TecNM · Ciudad Hidalgo",
+      "idioma": "es",
+      "tipo": "programa",
+      "unidad": "4",
+      "seccion": "Temario de la unidad",
+      "acceso": "Consulta pública sin cuenta",
+      "licencia": "No indicada",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "oficial-5",
+      "url": "https://www.cdhidalgo.tecnm.mx/storage/carreras_planes_estudio/Ingenier%C3%ADa%20en%20Sistemas%20Computacionales/tron_comun/SCH-1024-Taller%20de%20Administraci%C3%B3n.pdf#page=5",
+      "titulo": "Programa oficial · Unidad 5",
+      "autor": "TecNM · Ciudad Hidalgo",
+      "idioma": "es",
+      "tipo": "programa",
+      "unidad": "5",
+      "seccion": "Temario de la unidad",
+      "acceso": "Consulta pública sin cuenta",
+      "licencia": "No indicada",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "oficial-6",
+      "url": "https://www.cdhidalgo.tecnm.mx/storage/carreras_planes_estudio/Ingenier%C3%ADa%20en%20Sistemas%20Computacionales/tron_comun/SCH-1024-Taller%20de%20Administraci%C3%B3n.pdf#page=6",
+      "titulo": "Programa oficial · Unidad 6",
+      "autor": "TecNM · Ciudad Hidalgo",
+      "idioma": "es",
+      "tipo": "programa",
+      "unidad": "6",
+      "seccion": "Temario de la unidad",
+      "acceso": "Consulta pública sin cuenta",
+      "licencia": "No indicada",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    }
+  ],
+  "herramienta": {
+    "titulo": "Armar y validar un organigrama"
+  }
+}
