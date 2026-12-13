@@ -1,0 +1,17 @@
+import {expect,it} from 'vitest';
+import {euler} from '../herramientas/ACF-0905/euler';
+import {reproducir} from '../herramientas/SCD-1027/eventos';
+import {cola} from '../herramientas/SCD-1022/cola';
+import {transforma} from '../herramientas/SCC-1010/transforma';
+it('Euler reproduce dos pasos de decaimiento',()=>{const r=euler(-1,1,1,2);expect(r.filas.at(-1)!.y).toBe(.25);expect(r.filas.at(-1)!.exacta).toBeCloseTo(Math.exp(-1));});
+it('Euler conserva el estado en t=0',()=>expect(euler(5,3,0,200).filas.at(-1)!.y).toBe(3));
+it('Euler rechaza cero pasos y parámetros fuera de rango',()=>{expect(()=>euler(-1,1,1,0)).toThrow();expect(()=>euler(9,1,1,2)).toThrow();});
+it('la traza separa registro de respuesta',()=>expect(reproducir(['tarea','clic','lectura']).map(s=>s[0])).toEqual(['1','2','3','1','3']));
+it('una traza vacía es válida',()=>expect(reproducir([])).toEqual([]));
+it('la traza rechaza más de veinte entradas',()=>expect(()=>reproducir(Array(21).fill('clic'))).toThrow());
+it('cola FIFO reproducible, atención sin solapamiento',()=>{const r=cola(7,15,2,.4);expect(r).toEqual(cola(7,15,2,.4));expect(r.filas[0].espera).toBe(0);for(const [i,x] of r.filas.entries())if(i)expect(x.empieza).toBeGreaterThanOrEqual(r.filas[i-1].sale);});
+it('cola con mínimo de un cliente y semilla cero',()=>expect(cola(0,1,1,.4).media).toBe(0));
+it('cola rechaza servicio cero o tasa no representable',()=>{expect(()=>cola(0,1,0,.4)).toThrow();expect(()=>cola(0,1,1,1e-310)).toThrow();});
+it('rotar y trasladar no conmutan',()=>{expect(transforma([1,0],1,1,90,2,0,'RT')).toEqual([2,1]);const r=transforma([1,0],1,1,90,2,0,'TR');expect(r[0]).toBeCloseTo(0);expect(r[1]).toBe(3);});
+it('escala cero es válida y colapsa un eje',()=>expect(transforma([4,2],0,1,0,0,0,'RT')).toEqual([0,2]));
+it('transformación rechaza datos no finitos',()=>expect(()=>transforma([1,2],Infinity,1,0,0,0,'RT')).toThrow());

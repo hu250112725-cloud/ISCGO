@@ -12,7 +12,7 @@ for(const width of [360,768,1440]) test(`flujo de estudio a ${width}px`,async({p
  await page.getByRole('button',{name:'Marcar como completada'}).click();
  await page.reload();
  await expect(page.getByRole('button',{name:'Unidad completada: desmarcar'})).toBeVisible();
- await expect(page.getByRole('link',{name:'Apuntes de Contabilidad I'})).toHaveAttribute('href',/^https:\/\//);
+ await expect(page.getByRole('link',{name:'Introducción a la contabilidad: cuenta y partida doble'})).toHaveAttribute('href','https://dmd.unadmexico.mx/contenidos/DCSA/BLOQUE2/GAP/01/GICO/U2/descargables/ICO_U2_Contenido_2022-1.pdf#page=11');
  await page.getByRole('link',{name:'Contabilidad Financiera'}).click();
  await page.getByRole('link',{name:'Abrir laboratorio de cuentas T'}).click();
  await expect(page.getByRole('heading',{name:'Laboratorio de cuentas T'})).toBeVisible();
