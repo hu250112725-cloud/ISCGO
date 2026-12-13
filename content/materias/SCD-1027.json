@@ -1,0 +1,700 @@
+{
+  "clave": "SCD-1027",
+  "nombre": "Tópicos Avanzados de Programación",
+  "semestre": 4,
+  "creditos": 5,
+  "estado": "borrador",
+  "fuentes": [
+    {
+      "id": "programa",
+      "url": "https://moodle.smartin.tecnm.mx/ingenieriasistemas/pluginfile.php/460/mod_folder/content/0/SCD-1027%20T%C3%B3picos%20Avanzados%20de%20Programaci%C3%B3n..pdf?forcedownload=1",
+      "institucion": "TecNM · San Martín",
+      "version": "Mayo de 2016",
+      "paginas": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "consulta": "2026-12-12"
+    }
+  ],
+  "competencias": [
+    "Construir aplicaciones orientadas a objetos con interfaces, bibliotecas, concurrencia, acceso a datos y móvil."
+  ],
+  "previos": [
+    "Diseño y desarrollo con el paradigma orientado a objetos."
+  ],
+  "practicas": [
+    "Crear interfaces y manejadores; desarrollar componentes visuales y no visuales.",
+    "Practicar concurrencia, conexión y presentación de datos, y desarrollo móvil con requisitos explícitos."
+  ],
+  "unidades": [
+    {
+      "id": "1",
+      "titulo": "Interfaz gráfica de usuario",
+      "subtemas": [
+        {
+          "id": "1.1",
+          "resumen": "Diseña controles y retroalimentación según lo que la persona necesita hacer.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "1.2",
+          "resumen": "Distingue acciones de teclado, puntero, formularios y notificaciones del sistema.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "1.3",
+          "resumen": "Registra un manejador y mantén explícito el cambio de estado asociado.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "1.4",
+          "resumen": "Usa controles semánticos, etiquetas y un orden de foco predecible.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        }
+      ],
+      "aplicacion": "Una interfaz de soporte recibe acciones y debe explicar qué operación terminó o sigue en curso.",
+      "ejemplo": {
+        "enunciado": "Traza clic, tarea, lectura y clic con el modelo del laboratorio.",
+        "pasos": [
+          "Los cuatro manejadores se registran en orden.",
+          "Las tareas diferidas no se muestran como terminadas durante ese registro.",
+          "El modelo agrega luego la respuesta de la tarea y la lectura, según sus reglas."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "Agrega un botón accesible para guardar.",
+          "pista": "Usa control nativo y nombre de acción.",
+          "solucion": "Un botón con texto Guardar, activable por teclado."
+        },
+        {
+          "enunciado": "Explica por qué un spinner no indica éxito.",
+          "pista": "Distingue espera y resultado.",
+          "solucion": "El éxito requiere confirmación de terminación."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Qué recibe un listener?",
+          "opciones": [
+            {
+              "texto": "Solo el resultado final de toda la app",
+              "correcta": false,
+              "retroalimentacion": "Puede actuar antes."
+            },
+            {
+              "texto": "Un evento",
+              "correcta": true,
+              "retroalimentacion": "Se ejecuta al producirse el evento pertinente."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué ayuda a usar un formulario con teclado?",
+          "opciones": [
+            {
+              "texto": "Controles semánticos y foco visible",
+              "correcta": true,
+              "retroalimentacion": "Permiten navegar y activar acciones."
+            },
+            {
+              "texto": "Ocultar el foco",
+              "correcta": false,
+              "retroalimentacion": "Dificulta saber dónde estás."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿La traza didáctica replica todos los temporizadores?",
+          "opciones": [
+            {
+              "texto": "Sí",
+              "correcta": false,
+              "retroalimentacion": "El navegador real puede intercalar eventos."
+            },
+            {
+              "texto": "No",
+              "correcta": true,
+              "retroalimentacion": "Tiene reglas simplificadas y declaradas."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "programa-1",
+        "mdn"
+      ]
+    },
+    {
+      "id": "2",
+      "titulo": "Componentes y bibliotecas",
+      "subtemas": [
+        {
+          "id": "2.1",
+          "resumen": "Distingue piezas reutilizables, paquetes y bibliotecas como unidades con interfaz pública.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "2.2",
+          "resumen": "Aprovecha funciones estándar documentadas en el lenguaje.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "2.3",
+          "resumen": "Separa componentes de presentación de lógica sin interfaz.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "2.4",
+          "resumen": "Empaqueta APIs propias con documentación, dependencias y pruebas.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        }
+      ],
+      "aplicacion": "Un catálogo reutiliza su buscador y su filtro sin acoplar los datos a una pantalla única.",
+      "ejemplo": {
+        "enunciado": "Separa un contador de la vista que lo muestra.",
+        "pasos": [
+          "Define incremento como operación pura sobre un número.",
+          "Pasa el resultado a la vista mediante una interfaz explícita.",
+          "Prueba la operación sin montar botones y la interacción con una prueba distinta."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "Identifica una interfaz pública para un filtro.",
+          "pista": "Indica entrada y salida.",
+          "solucion": "Recibe lista y consulta; devuelve coincidencias sin mutar la lista."
+        },
+        {
+          "enunciado": "¿Qué documentar para reutilizar tu paquete?",
+          "pista": "Piensa en consumidor nuevo.",
+          "solucion": "Instalación, ejemplos, límites y versiones compatibles."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Qué es útil mantener estable?",
+          "opciones": [
+            {
+              "texto": "Interfaz pública",
+              "correcta": true,
+              "retroalimentacion": "Reduce roturas de consumidores."
+            },
+            {
+              "texto": "Implementación interna necesariamente",
+              "correcta": false,
+              "retroalimentacion": "Puede mejorar sin romper el contrato."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué prueba un componente no visual?",
+          "opciones": [
+            {
+              "texto": "Solo su color",
+              "correcta": false,
+              "retroalimentacion": "No presenta interfaz."
+            },
+            {
+              "texto": "Su resultado y condiciones de borde",
+              "correcta": true,
+              "retroalimentacion": "No necesita render por sí mismo."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué ventaja tiene separar vista y lógica?",
+          "opciones": [
+            {
+              "texto": "Pruebas y reutilización menos acopladas",
+              "correcta": true,
+              "retroalimentacion": "Cada parte tiene una responsabilidad."
+            },
+            {
+              "texto": "Impide todas las fallas",
+              "correcta": false,
+              "retroalimentacion": "Solo facilita detectarlas."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "programa-2"
+      ]
+    },
+    {
+      "id": "3",
+      "titulo": "Programación concurrente",
+      "subtemas": [
+        {
+          "id": "3.1",
+          "resumen": "Un hilo es un flujo de ejecución que puede coexistir con otros.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "3.2",
+          "resumen": "Un flujo único secuencia el trabajo; varios permiten separar tareas, con costo de coordinación.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "3.3",
+          "resumen": "Inicia, comunica y detén tareas respetando su ciclo de vida.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "3.4",
+          "resumen": "Sincroniza acceso compartido o evita compartir estado mediante mensajes.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        }
+      ],
+      "aplicacion": "Procesar una lista grande fuera del flujo de interfaz ayuda a preservar la respuesta a entradas.",
+      "ejemplo": {
+        "enunciado": "Una tarea calcula totales; otra permite cancelar.",
+        "pasos": [
+          "Inicia una tarea con un identificador.",
+          "Si hay cancelación, marca obsoleto ese identificador.",
+          "Al recibir el resultado, descártalo si no corresponde a la solicitud vigente."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "Distingue concurrencia y paralelismo.",
+          "pista": "Piensa en intercalado y simultaneidad.",
+          "solucion": "Concurrencia coordina avances; paralelismo ejecuta simultáneamente."
+        },
+        {
+          "enunciado": "Propón una mejora si dos tareas escriben el mismo saldo.",
+          "pista": "Evita actualización perdida.",
+          "solucion": "Usa actualización atómica o serializa en un único dueño."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Qué causa una carrera?",
+          "opciones": [
+            {
+              "texto": "Toda tarea pequeña",
+              "correcta": false,
+              "retroalimentacion": "El tamaño no la define."
+            },
+            {
+              "texto": "El resultado depende de un orden no controlado",
+              "correcta": true,
+              "retroalimentacion": "Aparece con acceso concurrente."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué limita un trabajador web respecto a la vista?",
+          "opciones": [
+            {
+              "texto": "No modifica el DOM directamente",
+              "correcta": true,
+              "retroalimentacion": "Se comunica por mensajes."
+            },
+            {
+              "texto": "No puede calcular",
+              "correcta": false,
+              "retroalimentacion": "Sí ejecuta lógica."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué evita una respuesta obsoleta?",
+          "opciones": [
+            {
+              "texto": "Tiempo fijo elegido al azar",
+              "correcta": false,
+              "retroalimentacion": "No garantiza el orden."
+            },
+            {
+              "texto": "Identificador vigente",
+              "correcta": true,
+              "retroalimentacion": "Vincula el resultado con su solicitud."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "programa-3",
+        "workers"
+      ]
+    },
+    {
+      "id": "4",
+      "titulo": "Acceso a datos",
+      "subtemas": [
+        {
+          "id": "4.1",
+          "resumen": "Separa persistencia, dominio y presentación.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "4.2",
+          "resumen": "Conecta a un origen autorizado y administra errores y ciclo de conexión.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "4.3",
+          "resumen": "Valida entradas y modifica datos con operaciones controladas y transacciones cuando corresponda.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "4.4",
+          "resumen": "Representa carga, ausencia de datos, errores y resultados con claridad.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        }
+      ],
+      "aplicacion": "Una lista de inventario debe mostrar si está desactualizada, sin inventar registros cuando falla la red.",
+      "ejemplo": {
+        "enunciado": "Diseña una consulta filtrada de inventario.",
+        "pasos": [
+          "Verifica permiso y valida el filtro.",
+          "Consulta mediante parámetros, no concatenando entrada ajena en una instrucción.",
+          "Presenta resultado, vacío o error con acciones distintas."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "¿Qué hacer si no hay coincidencias?",
+          "pista": "Distingue vacío de error.",
+          "solucion": "Informa que no hay resultados y permite limpiar filtros."
+        },
+        {
+          "enunciado": "Propón una prueba de transacción.",
+          "pista": "Considera una falla a medias.",
+          "solucion": "Comprueba que se revierte el conjunto, no solo una fila."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Qué evita concatenar parámetros en consultas?",
+          "opciones": [
+            {
+              "texto": "Que los datos se interpreten como instrucciones",
+              "correcta": true,
+              "retroalimentacion": "Conserva la separación."
+            },
+            {
+              "texto": "Que nunca haya redes caídas",
+              "correcta": false,
+              "retroalimentacion": "No resuelve disponibilidad."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Cero resultados implica error?",
+          "opciones": [
+            {
+              "texto": "Sí",
+              "correcta": false,
+              "retroalimentacion": "Vacío no es falla."
+            },
+            {
+              "texto": "No",
+              "correcta": true,
+              "retroalimentacion": "Una consulta válida puede no encontrar filas."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué aporta una transacción?",
+          "opciones": [
+            {
+              "texto": "Atomicidad cuando corresponde",
+              "correcta": true,
+              "retroalimentacion": "Reduce estados parciales."
+            },
+            {
+              "texto": "Una interfaz visual",
+              "correcta": false,
+              "retroalimentacion": "No es su función."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "programa-4"
+      ]
+    },
+    {
+      "id": "5",
+      "titulo": "Aplicaciones móviles",
+      "subtemas": [
+        {
+          "id": "5.1",
+          "resumen": "Compara plataformas, herramientas y restricciones de recursos.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "5.2",
+          "resumen": "Elige el dispositivo y sus capacidades según el caso de uso.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "5.3",
+          "resumen": "Diseña para ciclos de vida, interrupciones, conectividad y pantalla táctil.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "5.4",
+          "resumen": "Construye flujos y compruébalos en pantallas distintas, con y sin red.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "5.5",
+          "resumen": "Reduce permisos, protege datos y privilegia configuraciones seguras.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        }
+      ],
+      "aplicacion": "Un lector de apuntes móvil puede mantener un borrador cuando se suspende el proceso.",
+      "ejemplo": {
+        "enunciado": "Un formulario pierde su avance al rotar.",
+        "pasos": [
+          "Identifica el estado que debe sobrevivir.",
+          "Guarda solo lo necesario y restaura una versión válida.",
+          "Prueba rotación y retorno después de una interrupción."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "¿Qué permiso necesita un lector de texto local?",
+          "pista": "Pide solo lo necesario.",
+          "solucion": "No necesita ubicación precisa por defecto."
+        },
+        {
+          "enunciado": "Propón una prueba sin red.",
+          "pista": "Define comportamiento visible.",
+          "solucion": "Abre los datos guardados y muestra que no se sincronizaron cambios remotos."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Qué es mínimo privilegio?",
+          "opciones": [
+            {
+              "texto": "Pedir todos los permisos",
+              "correcta": false,
+              "retroalimentacion": "Aumenta exposición."
+            },
+            {
+              "texto": "Solo permisos necesarios",
+              "correcta": true,
+              "retroalimentacion": "Limita alcance si falla algo."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué debe sobrevivir a una interrupción?",
+          "opciones": [
+            {
+              "texto": "El estado relevante",
+              "correcta": true,
+              "retroalimentacion": "Conserva trabajo útil."
+            },
+            {
+              "texto": "Todo en cualquier circunstancia",
+              "correcta": false,
+              "retroalimentacion": "Depende de privacidad y necesidad."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Por qué probar con texto agrandado?",
+          "opciones": [
+            {
+              "texto": "Solo cambia color",
+              "correcta": false,
+              "retroalimentacion": "Afecta disposición."
+            },
+            {
+              "texto": "Detecta controles cortados",
+              "correcta": true,
+              "retroalimentacion": "La pantalla pequeña cambia el flujo."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "programa-5"
+      ]
+    }
+  ],
+  "recursos": [
+    {
+      "id": "mdn",
+      "url": "https://developer.mozilla.org/es/docs/Learn_web_development/Core/Scripting/Events",
+      "titulo": "Introducción a eventos",
+      "autor": "MDN",
+      "idioma": "es",
+      "tipo": "guía",
+      "unidad": "1",
+      "seccion": "Manejadores de eventos",
+      "acceso": "Página pública consultada; no se verificó el seguimiento de ejercicios",
+      "licencia": "Consultar condiciones del editor",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "workers",
+      "url": "https://developer.mozilla.org/es/docs/Web/API/Web_Workers_API/Using_web_workers",
+      "titulo": "Uso de Web Workers",
+      "autor": "MDN",
+      "idioma": "es",
+      "tipo": "manual",
+      "unidad": "3",
+      "seccion": "Mensajes entre el trabajador y la página",
+      "acceso": "Página pública consultada; no se verificó el seguimiento de ejercicios",
+      "licencia": "Consultar condiciones del editor",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "programa-1",
+      "url": "https://moodle.smartin.tecnm.mx/ingenieriasistemas/pluginfile.php/460/mod_folder/content/0/SCD-1027%20T%C3%B3picos%20Avanzados%20de%20Programaci%C3%B3n..pdf?forcedownload=1#page=5",
+      "titulo": "Programa TecNM · Interfaz gráfica de usuario",
+      "autor": "TecNM · San Martín",
+      "idioma": "es",
+      "tipo": "programa",
+      "unidad": "1",
+      "seccion": "Temario",
+      "acceso": "PDF público, sin registro",
+      "licencia": "Consultar condiciones del editor",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "programa-2",
+      "url": "https://moodle.smartin.tecnm.mx/ingenieriasistemas/pluginfile.php/460/mod_folder/content/0/SCD-1027%20T%C3%B3picos%20Avanzados%20de%20Programaci%C3%B3n..pdf?forcedownload=1#page=5",
+      "titulo": "Programa TecNM · Componentes y bibliotecas",
+      "autor": "TecNM · San Martín",
+      "idioma": "es",
+      "tipo": "programa",
+      "unidad": "2",
+      "seccion": "Temario",
+      "acceso": "PDF público, sin registro",
+      "licencia": "Consultar condiciones del editor",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "programa-3",
+      "url": "https://moodle.smartin.tecnm.mx/ingenieriasistemas/pluginfile.php/460/mod_folder/content/0/SCD-1027%20T%C3%B3picos%20Avanzados%20de%20Programaci%C3%B3n..pdf?forcedownload=1#page=5",
+      "titulo": "Programa TecNM · Programación concurrente",
+      "autor": "TecNM · San Martín",
+      "idioma": "es",
+      "tipo": "programa",
+      "unidad": "3",
+      "seccion": "Temario",
+      "acceso": "PDF público, sin registro",
+      "licencia": "Consultar condiciones del editor",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "programa-4",
+      "url": "https://moodle.smartin.tecnm.mx/ingenieriasistemas/pluginfile.php/460/mod_folder/content/0/SCD-1027%20T%C3%B3picos%20Avanzados%20de%20Programaci%C3%B3n..pdf?forcedownload=1#page=5",
+      "titulo": "Programa TecNM · Acceso a datos",
+      "autor": "TecNM · San Martín",
+      "idioma": "es",
+      "tipo": "programa",
+      "unidad": "4",
+      "seccion": "Temario",
+      "acceso": "PDF público, sin registro",
+      "licencia": "Consultar condiciones del editor",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "programa-5",
+      "url": "https://moodle.smartin.tecnm.mx/ingenieriasistemas/pluginfile.php/460/mod_folder/content/0/SCD-1027%20T%C3%B3picos%20Avanzados%20de%20Programaci%C3%B3n..pdf?forcedownload=1#page=5",
+      "titulo": "Programa TecNM · Aplicaciones móviles",
+      "autor": "TecNM · San Martín",
+      "idioma": "es",
+      "tipo": "programa",
+      "unidad": "5",
+      "seccion": "Temario",
+      "acceso": "PDF público, sin registro",
+      "licencia": "Consultar condiciones del editor",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    }
+  ],
+  "herramienta": {
+    "titulo": "Inspeccionar una traza de eventos"
+  }
+}

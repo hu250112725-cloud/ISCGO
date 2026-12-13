@@ -178,7 +178,8 @@
         }
       ],
       "recursoIds": [
-        "oficial-1"
+        "oficial-1",
+        "unam-decision-etica"
       ]
     },
     {
@@ -602,31 +603,31 @@
   "recursos": [
     {
       "id": "codigo",
-      "url": "https://www.unamenlinea.unam.mx/recurso/82885-codigo-de-etica-de-la-unam",
-      "titulo": "Código de ética de la UNAM",
-      "autor": "UNAM",
+      "url": "https://gaceta.cch.unam.mx/es/editorial/suplementos/codigo-de-etica-de-la-universidad-nacional-autonoma-de-mexico",
+      "titulo": "Código de Ética de la Universidad Nacional Autónoma de México",
+      "autor": "Gaceta del CCH · UNAM",
       "idioma": "es",
-      "tipo": "código institucional",
+      "tipo": "texto institucional",
       "unidad": "4",
-      "seccion": "Código de ética",
-      "acceso": "Ficha pública; acceso al material no comprobado",
-      "licencia": "No indicada",
+      "seccion": "Principios del código y alcance en la comunidad universitaria",
+      "acceso": "Lectura sin iniciar sesión en la URL indicada.",
+      "licencia": "Licencia específica de redistribución no constatada. Se enlaza a la institución.",
       "consulta": "2026-12-12",
-      "estado": "pendiente"
+      "estado": "verificado"
     },
     {
       "id": "bioetica",
-      "url": "https://www.bioetica.unam.mx/cursos-autogestivos/",
-      "titulo": "Cursos autogestivos de bioética",
-      "autor": "UNAM",
+      "url": "https://repositorio-uapa.cuaed.unam.mx/repositorio/moodle/pluginfile.php/2571/mod_resource/content/4/UAPA-Principios-Bioeticos-Profesionales-Salud/index.html",
+      "titulo": "Principios Bioéticos para Profesionales de la Salud",
+      "autor": "CUAIEED · UNAM",
       "idioma": "es",
-      "tipo": "cursos",
+      "tipo": "unidad de autoaprendizaje",
       "unidad": "2",
-      "seccion": "Catálogo; verificar requisitos del curso seleccionado",
-      "acceso": "Ficha pública; acceso al material no comprobado",
-      "licencia": "No indicada",
+      "seccion": "Secciones «Definición y campo» y «Modelos de los principios bioéticos», como lectura accesible en lugar del catálogo de cursos",
+      "acceso": "Lectura sin iniciar sesión en la URL indicada.",
+      "licencia": "Licencia específica de redistribución no constatada. Se enlaza a la institución.",
       "consulta": "2026-12-12",
-      "estado": "pendiente"
+      "estado": "verificado"
     },
     {
       "id": "oficial-1",
@@ -681,6 +682,20 @@
       "seccion": "Temario de la unidad",
       "acceso": "Consulta pública sin cuenta",
       "licencia": "No indicada",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "unam-decision-etica",
+      "url": "https://aprendomasplus.cuaed.unam.mx/cursos_reto/moral/index.html",
+      "titulo": "La moral y la responsabilidad en nuestra toma de decisiones",
+      "autor": "CUAED-UNAM",
+      "idioma": "es",
+      "tipo": "recurso de aprendizaje",
+      "unidad": "1",
+      "seccion": "Decisiones, valores y responsabilidad",
+      "acceso": "Lectura pública sin iniciar sesión.",
+      "licencia": "No verificada para redistribución; se enlaza al original.",
       "consulta": "2026-12-12",
       "estado": "verificado"
     }
