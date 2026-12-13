@@ -12,11 +12,11 @@ El índice conserva 46 materias y 210 créditos comunes, con los requisitos adic
 | Ficha | Unidades | Subtemas | Complementos comprobados | Vínculos pendientes | Herramienta |
 |---|---:|---:|---:|---:|---|
 | [`ACF-0901`](../../content/materias/ACF-0901.json) · Cálculo Diferencial | 5 | 45 | 4 | 0 | [Abrir herramienta](../../src/herramientas/ACF-0901/index.tsx) |
-| [`ACA-0907`](../../content/materias/ACA-0907.json) · Taller de Ética | 4 | 32 | 1 | 2 | [Abrir herramienta](../../src/herramientas/ACA-0907/index.tsx) |
-| [`SCH-1024`](../../content/materias/SCH-1024.json) · Taller de Administración | 6 | 41 | 1 | 3 | [Abrir herramienta](../../src/herramientas/SCH-1024/index.tsx) |
+| [`ACA-0907`](../../content/materias/ACA-0907.json) · Taller de Ética | 4 | 32 | 3 | 0 | [Abrir herramienta](../../src/herramientas/ACA-0907/index.tsx) |
+| [`SCH-1024`](../../content/materias/SCH-1024.json) · Taller de Administración | 6 | 41 | 4 | 0 | [Abrir herramienta](../../src/herramientas/SCH-1024/index.tsx) |
 | [`ACF-0902`](../../content/materias/ACF-0902.json) · Cálculo Integral | 4 | 36 | 3 | 0 | [Abrir herramienta](../../src/herramientas/ACF-0902/index.tsx) |
-| [`AEC-1008`](../../content/materias/AEC-1008.json) · Contabilidad Financiera | 5 | 18 | 1 | 4 | [Abrir herramienta](../../src/herramientas/AEC-1008/index.tsx) |
-| [`ACF-0903`](../../content/materias/ACF-0903.json) · Álgebra Lineal | 5 | 30 | 1 | 2 | [Abrir herramienta](../../src/herramientas/ACF-0903/index.tsx) |
+| [`AEC-1008`](../../content/materias/AEC-1008.json) · Contabilidad Financiera | 5 | 18 | 5 | 0 | [Abrir herramienta](../../src/herramientas/AEC-1008/index.tsx) |
+| [`ACF-0903`](../../content/materias/ACF-0903.json) · Álgebra Lineal | 5 | 30 | 3 | 0 | [Abrir herramienta](../../src/herramientas/ACF-0903/index.tsx) |
 | [`ACF-0904`](../../content/materias/ACF-0904.json) · Cálculo Vectorial | 5 | 39 | 3 | 0 | [Abrir herramienta](../../src/herramientas/ACF-0904/index.tsx) |
 | [`SCC-1005`](../../content/materias/SCC-1005.json) · Cultura Empresarial | 5 | 82 | 1 | 0 | [Abrir herramienta](../../src/herramientas/SCC-1005/index.tsx) |
 | [`ACD-0908`](../../content/materias/ACD-0908.json) · Desarrollo Sustentable | 5 | 51 | 1 | 0 | [Abrir herramienta](../../src/herramientas/ACD-0908/index.tsx) |
@@ -34,7 +34,7 @@ El índice conserva 46 materias y 210 créditos comunes, con los requisitos adic
 | [`SCC-1023`](../../content/materias/SCC-1023.json) · Sistemas Programables | 6 | 62 | 3 | 0 | [Abrir herramienta](../../src/herramientas/SCC-1023/index.tsx) |
 | [`SCA-1002`](../../content/materias/SCA-1002.json) · Administración de Redes | 4 | 24 | 4 | 0 | [Abrir herramienta](../../src/herramientas/SCA-1002/index.tsx) |
 | [`AEB-1055`](../../content/materias/AEB-1055.json) · Programación Web | 5 | 27 | 5 | 0 | [Abrir herramienta](../../src/herramientas/AEB-1055/index.tsx) |
-| **Total: 23 fichas** | **111** | **877** | **49** | **11** | 23 módulos |
+| **Total: 23 fichas** | **111** | **877** | **60** | **0** | 23 módulos |
 
 
 ## Entrega y revisión conjunta

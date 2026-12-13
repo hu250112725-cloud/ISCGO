@@ -670,31 +670,31 @@
   "recursos": [
     {
       "id": "sistemas",
-      "url": "https://recursoseducativos.unam.mx/handle/123456789/27046",
-      "titulo": "Sistema de ecuaciones lineales",
-      "autor": "UNAM",
+      "url": "https://portalacademico.cch.unam.mx/materiales/prof/matdidac/sitpro/mate/mate/mate3/matemaIII/7U1El_metodo_de_Gauss_en_la_resolucion_de_sistemas_de__ecuaciones_lineales.pdf#page=2",
+      "titulo": "El método de Gauss en sistemas lineales 2 × 2",
+      "autor": "Portal Académico CCH · UNAM",
       "idioma": "es",
-      "tipo": "lectura",
+      "tipo": "guía de ejercicios",
       "unidad": "3",
-      "seccion": "Métodos y aplicaciones",
-      "acceso": "Ficha pública; acceso al material no comprobado",
-      "licencia": "Consulta los términos del proveedor",
+      "seccion": "Sistemas equivalentes y reducción triangular",
+      "acceso": "Lectura sin iniciar sesión en la URL indicada.",
+      "licencia": "Licencia específica de redistribución no constatada. Se enlaza a la institución.",
       "consulta": "2026-12-12",
-      "estado": "pendiente"
+      "estado": "verificado"
     },
     {
       "id": "algebra",
-      "url": "https://www.unamenlinea.unam.mx/recurso/81825-Algebra-lineal",
-      "titulo": "Álgebra lineal",
-      "autor": "UNAM",
+      "url": "https://prometeo.matem.unam.mx/recursos/VariosNiveles/iCartesiLibri/recursos/Algebra_Lineal_Interactiva/index.html#c21",
+      "titulo": "Álgebra Lineal Interactiva",
+      "autor": "Instituto de Matemáticas · UNAM",
       "idioma": "es",
-      "tipo": "apuntes",
+      "tipo": "libro interactivo",
       "unidad": "2",
-      "seccion": "Material de referencia",
-      "acceso": "Ficha pública; acceso al material no comprobado",
-      "licencia": "Consulta los términos del proveedor",
+      "seccion": "Sección Matrices, operaciones, matriz identidad e inversa",
+      "acceso": "Lectura sin iniciar sesión en la URL indicada.",
+      "licencia": "Licencia específica de redistribución no constatada. Se enlaza a la institución.",
       "consulta": "2026-12-12",
-      "estado": "pendiente"
+      "estado": "verificado"
     },
     {
       "id": "oficial-1",
