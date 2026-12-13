@@ -1,0 +1,466 @@
+[
+  {
+    "semestre": 1,
+    "clave": "ACF-0901",
+    "nombre": "Cálculo Diferencial",
+    "creditos": 5,
+    "responsable": "Dot",
+    "herramienta": "Graficar recta tangente y comparar con secantes",
+    "referencia": "https://zongolica.tecnm.mx/wordpress/wp-content/uploads/2024/01/ACF-0901-Calculo-Diferencial.pdf",
+    "alias": []
+  },
+  {
+    "semestre": 1,
+    "clave": "AED-1285",
+    "nombre": "Fundamentos de Programación",
+    "creditos": 5,
+    "responsable": "Muse",
+    "herramienta": "Ejecutar pseudocódigo paso a paso con tabla de variables",
+    "referencia": "https://ed.sjuanrio.tecnm.mx/pluginfile.php/281335/mod_resource/content/1/AED-1285-Fundamentos%20de%20programacion.pdf",
+    "alias": [
+      "SCD-1008"
+    ]
+  },
+  {
+    "semestre": 1,
+    "clave": "ACA-0907",
+    "nombre": "Taller de Ética",
+    "creditos": 4,
+    "responsable": "Dot",
+    "herramienta": "Resolver dilemas con mapa de afectados y consecuencias",
+    "referencia": "https://tlahuac.tecnm.mx/PDFs/sistemascompetencias/1_ACA-0907.pdf",
+    "alias": []
+  },
+  {
+    "semestre": 1,
+    "clave": "AEF-1041",
+    "nombre": "Matemáticas Discretas",
+    "creditos": 5,
+    "responsable": "Muse",
+    "herramienta": "Generar tablas de verdad y detectar equivalencias",
+    "referencia": "https://zongolica.tecnm.mx/wordpress/wp-content/uploads/2024/01/AEF-1041-Matematicas-Discretas.pdf",
+    "alias": []
+  },
+  {
+    "semestre": 1,
+    "clave": "SCH-1024",
+    "nombre": "Taller de Administración",
+    "creditos": 4,
+    "responsable": "Dot",
+    "herramienta": "Armar organigrama y detectar ciclos de mando",
+    "referencia": "https://www.cdhidalgo.tecnm.mx/storage/carreras_planes_estudio/Ingenier%C3%ADa%20en%20Sistemas%20Computacionales/tron_comun/SCH-1024-Taller%20de%20Administraci%C3%B3n.pdf",
+    "alias": []
+  },
+  {
+    "semestre": 1,
+    "clave": "ACC-0906",
+    "nombre": "Fundamentos de Investigación",
+    "creditos": 4,
+    "responsable": "Muse",
+    "herramienta": "Convertir una pregunta en matriz de fuentes y evidencias",
+    "referencia": "https://st03.tepic.tecnm.mx/files/asignaturas/ACC-0906_Fundamentos_de_Investigacion.pdf",
+    "alias": []
+  },
+  {
+    "semestre": 2,
+    "clave": "ACF-0902",
+    "nombre": "Cálculo Integral",
+    "creditos": 5,
+    "responsable": "Dot",
+    "herramienta": "Comparar sumas de Riemann con el área calculada",
+    "referencia": "https://www.iztapalapa.tecnm.mx/Carreras/IGE/PDFS-IGE/ACF-0902-Calculo%20Integral.pdf",
+    "alias": []
+  },
+  {
+    "semestre": 2,
+    "clave": "AED-1286",
+    "nombre": "Programación Orientada a Objetos",
+    "creditos": 5,
+    "responsable": "Muse",
+    "herramienta": "Crear clases y visualizar cambios de estado de instancias",
+    "referencia": "https://www.iztapalapa.tecnm.mx/Carreras/ISC/PDFS-ISC/AED-1286-Programacion%20orientada%20a%20objetos.pdf",
+    "alias": [
+      "SCD-1020"
+    ]
+  },
+  {
+    "semestre": 2,
+    "clave": "AEC-1008",
+    "nombre": "Contabilidad Financiera",
+    "creditos": 4,
+    "responsable": "Dot",
+    "herramienta": "Registrar asientos y generar cuentas T y balanza",
+    "referencia": "https://www.tlajomulco.tecnm.mx/doc-upload/Asignaturas%20Equivalentes/AE008%20Contabilidad%20Financiera.pdf",
+    "alias": []
+  },
+  {
+    "semestre": 2,
+    "clave": "AEC-1058",
+    "nombre": "Química",
+    "creditos": 4,
+    "responsable": "Muse",
+    "herramienta": "Balancear ecuaciones por conservación de átomos",
+    "referencia": "https://zongolica.tecnm.mx/wordpress/wp-content/uploads/2024/01/AEC-1058-Quimica.pdf",
+    "alias": []
+  },
+  {
+    "semestre": 2,
+    "clave": "ACF-0903",
+    "nombre": "Álgebra Lineal",
+    "creditos": 5,
+    "responsable": "Dot",
+    "herramienta": "Resolver sistemas con operaciones elementales visibles",
+    "referencia": "https://www.lerdo.tecnm.mx/images/descargas/reticulas/IEME-2010-210/ACF-0903-algebra_lineal.pdf",
+    "alias": []
+  },
+  {
+    "semestre": 2,
+    "clave": "AEF-1052",
+    "nombre": "Probabilidad y Estadística",
+    "creditos": 5,
+    "responsable": "Muse",
+    "herramienta": "Construir histogramas y comparar varianza poblacional y muestral",
+    "referencia": "https://zongolica.tecnm.mx/wordpress/wp-content/uploads/2024/01/AEF-1052-Probabilidad-y-estadistica.pdf",
+    "alias": []
+  },
+  {
+    "semestre": 3,
+    "clave": "ACF-0904",
+    "nombre": "Cálculo Vectorial",
+    "creditos": 5,
+    "responsable": "Dot",
+    "herramienta": "Explorar vectores y visualizar productos punto y cruz",
+    "referencia": "https://zongolica.tecnm.mx/wordpress/wp-content/uploads/2024/01/ACF-0904-Calculo-Vectorial.pdf",
+    "alias": []
+  },
+  {
+    "semestre": 3,
+    "clave": "AED-1026",
+    "nombre": "Estructura de Datos",
+    "creditos": 5,
+    "responsable": "Muse",
+    "herramienta": "Animar inserciones y extracciones en pilas y colas",
+    "referencia": "https://zongolica.tecnm.mx/wordpress/wp-content/uploads/2024/01/AED-1026-Estructura-de-datos.pdf",
+    "alias": []
+  },
+  {
+    "semestre": 3,
+    "clave": "SCC-1005",
+    "nombre": "Cultura Empresarial",
+    "creditos": 4,
+    "responsable": "Dot",
+    "herramienta": "Diseñar una propuesta de valor y contrastarla con entrevistas",
+    "referencia": "https://tlahuac.tecnm.mx/PDFs/sistemascompetencias/3_SCC-1005.pdf",
+    "alias": []
+  },
+  {
+    "semestre": 3,
+    "clave": "SCC-1013",
+    "nombre": "Investigación de Operaciones",
+    "creditos": 4,
+    "responsable": "Muse",
+    "herramienta": "Dibujar la región factible y evaluar vértices",
+    "referencia": "https://www.tlalnepantla.tecnm.mx/archivo/carreras/ISC/temarios/SCC-1013.pdf",
+    "alias": []
+  },
+  {
+    "semestre": 3,
+    "clave": "ACD-0908",
+    "nombre": "Desarrollo Sustentable",
+    "creditos": 5,
+    "responsable": "Dot",
+    "herramienta": "Comparar consumo de agua en dos escenarios con unidades",
+    "referencia": "https://hermosillo.tecnm.mx/documentos/reticulas/informatica/Semestre%202/ACD-0908-Desarrollo%20Sustentable.pdf",
+    "alias": []
+  },
+  {
+    "semestre": 3,
+    "clave": "SCF-1006",
+    "nombre": "Física General",
+    "creditos": 5,
+    "responsable": "Muse",
+    "herramienta": "Simular movimiento y relacionar posición y velocidad",
+    "referencia": "https://www.tlajomulco.tecnm.mx/doc-upload/Programas%20Sistemas%20ISIC-2010/F%C3%ADsica%20General.pdf",
+    "alias": []
+  },
+  {
+    "semestre": 4,
+    "clave": "ACF-0905",
+    "nombre": "Ecuaciones Diferenciales",
+    "creditos": 5,
+    "responsable": "Dot",
+    "herramienta": "Comparar soluciones de Euler con una solución conocida",
+    "referencia": "https://www.cdhidalgo.tecnm.mx/storage/carreras_planes_estudio/Ingenier%C3%ADa%20Bioqu%C3%ADmica/tron_comun/ACF-0905-Ecuaciones%20Diferenciales.pdf",
+    "alias": []
+  },
+  {
+    "semestre": 4,
+    "clave": "SCC-1017",
+    "nombre": "Métodos Numéricos",
+    "creditos": 4,
+    "responsable": "Muse",
+    "herramienta": "Recorrer bisección mostrando intervalo y error",
+    "referencia": "https://chilpancingo.tecnm.mx/PDF/temarios/Sistemas_Computacionales/Programas%20ISIC-2010-224/Cuarto_Semestre/O%20ISIC-2010-224%20Metodos%20Numericos.pdf",
+    "alias": []
+  },
+  {
+    "semestre": 4,
+    "clave": "SCD-1027",
+    "nombre": "Tópicos Avanzados de Programación",
+    "creditos": 5,
+    "responsable": "Dot",
+    "herramienta": "Inspeccionar orden de eventos en una interfaz",
+    "referencia": "https://www.tlalnepantla.tecnm.mx/archivo/carreras/ISC/temarios/SCD-1027.pdf",
+    "alias": []
+  },
+  {
+    "semestre": 4,
+    "clave": "AEF-1031",
+    "nombre": "Fundamentos de Base de Datos",
+    "creditos": 5,
+    "responsable": "Muse",
+    "herramienta": "Convertir relaciones y cardinalidades a tablas con claves",
+    "referencia": "https://www.merida.tecnm.mx/wp-content/uploads/2023/01/AE-31-Fundamentos-de-Bases-de-Datos.pdf",
+    "alias": []
+  },
+  {
+    "semestre": 4,
+    "clave": "SCD-1022",
+    "nombre": "Simulación",
+    "creditos": 5,
+    "responsable": "Dot",
+    "herramienta": "Simular filas con semilla reproducible y medir espera",
+    "referencia": "https://tlahuac.tecnm.mx/PDFs/sistemascompetencias/4_SCD-1022.pdf",
+    "alias": []
+  },
+  {
+    "semestre": 4,
+    "clave": "SCD-1018",
+    "nombre": "Principios Eléctricos y Aplicaciones Digitales",
+    "creditos": 5,
+    "responsable": "Muse",
+    "herramienta": "Conectar compuertas virtuales y probar entradas",
+    "referencia": "https://iguala.tecnm.mx/pdf/sistemas/semestre4/principios.pdf",
+    "alias": []
+  },
+  {
+    "semestre": 5,
+    "clave": "SCC-1010",
+    "nombre": "Graficación",
+    "creditos": 4,
+    "responsable": "Dot",
+    "herramienta": "Aplicar matrices a un polígono y cambiar el orden",
+    "referencia": "https://chilpancingo.tecnm.mx/PDF/temarios/Sistemas_Computacionales/Programas%20ISIC-2010-224/Sexto_Semestre/O%20ISIC-2010-224%20Graficacion.pdf",
+    "alias": []
+  },
+  {
+    "semestre": 5,
+    "clave": "AEC-1034",
+    "nombre": "Fundamentos de Telecomunicaciones",
+    "creditos": 4,
+    "responsable": "Muse",
+    "herramienta": "Comparar ondas con distinta amplitud y frecuencia",
+    "referencia": "https://www.gamadero.tecnm.mx/assets/pdf/temarios/ifer/5to/AEC-1034%20Fundamentos%20de%20Telecomunicaciones.pdf",
+    "alias": []
+  },
+  {
+    "semestre": 5,
+    "clave": "AEC-1061",
+    "nombre": "Sistemas Operativos",
+    "creditos": 4,
+    "responsable": "Dot",
+    "herramienta": "Comparar planificación FCFS y Round Robin con tiempos de espera",
+    "referencia": "https://tlahuac.tecnm.mx/PDFs/sistemascompetencias/Sistemas%20Operativos.pdf",
+    "alias": []
+  },
+  {
+    "semestre": 5,
+    "clave": "SCA-1025",
+    "nombre": "Taller de Base de Datos",
+    "creditos": 4,
+    "responsable": "Muse",
+    "herramienta": "Practicar consultas SQL en datos locales desechables",
+    "referencia": "https://www.cancun.tecnm.mx/instituto/academico/licenciatura/Ing-Sistemas/TallerdeBasesdeDatos.pdf",
+    "alias": []
+  },
+  {
+    "semestre": 5,
+    "clave": "SCC-1007",
+    "nombre": "Fundamentos de Ingeniería de Software",
+    "creditos": 4,
+    "responsable": "Dot",
+    "herramienta": "Clasificar requisitos y redactar criterios comprobables",
+    "referencia": "https://www.lerdo.tecnm.mx/images/descargas/reticulas/ISIC-2010-224/SCC-1007_fundamentos_de_ingenieria_de_software.pdf",
+    "alias": []
+  },
+  {
+    "semestre": 5,
+    "clave": "SCD-1003",
+    "nombre": "Arquitectura de Computadoras",
+    "creditos": 5,
+    "responsable": "Muse",
+    "herramienta": "Recorrer el ciclo de instrucción en un procesador didáctico",
+    "referencia": "https://tlahuac.tecnm.mx/PDFs/sistemascompetencias/5_SCD-1003.pdf",
+    "alias": []
+  },
+  {
+    "semestre": 6,
+    "clave": "SCD-1015",
+    "nombre": "Lenguajes y Autómatas I",
+    "creditos": 5,
+    "responsable": "Dot",
+    "herramienta": "Dibujar un autómata finito y seguir una cadena",
+    "referencia": "https://tlahuac.tecnm.mx/PDFs/sistemascompetencias/6_SCD-1015.pdf",
+    "alias": []
+  },
+  {
+    "semestre": 6,
+    "clave": "SCD-1021",
+    "nombre": "Redes de Computadoras",
+    "creditos": 5,
+    "responsable": "Muse",
+    "herramienta": "Practicar direccionamiento IPv4 en redes ficticias",
+    "referencia": "https://chilpancingo.tecnm.mx/PDF/temarios/Sistemas_Computacionales/Programas%20ISIC-2010-224/Sexto_Semestre/O%20ISIC-2010-224%20Redes%20de%20Computadoras.pdf",
+    "alias": []
+  },
+  {
+    "semestre": 6,
+    "clave": "SCA-1026",
+    "nombre": "Taller de Sistemas Operativos",
+    "creditos": 4,
+    "responsable": "Dot",
+    "herramienta": "Practicar permisos en un árbol virtual de archivos",
+    "referencia": "https://tlahuac.tecnm.mx/PDFs/sistemascompetencias/6_SCA-1026.pdf",
+    "alias": []
+  },
+  {
+    "semestre": 6,
+    "clave": "SCB-1001",
+    "nombre": "Administración de Base de Datos",
+    "creditos": 5,
+    "responsable": "Muse",
+    "herramienta": "Simular respaldo y restauración con registros ficticios",
+    "referencia": "https://www.iztapalapa.tecnm.mx/Carreras/ISC/PDFS-ISC/SCB-1001-Administracion%20de%20Base%20de%20Datos.pdf",
+    "alias": []
+  },
+  {
+    "semestre": 6,
+    "clave": "SCD-1011",
+    "nombre": "Ingeniería de Software",
+    "creditos": 5,
+    "responsable": "Dot",
+    "herramienta": "Construir diagramas de secuencia desde historias",
+    "referencia": "https://www.tlalnepantla.tecnm.mx/archivo/carreras/ISC/temarios/SCD-1011.pdf",
+    "alias": []
+  },
+  {
+    "semestre": 6,
+    "clave": "SCC-1014",
+    "nombre": "Lenguajes de Interfaz",
+    "creditos": 4,
+    "responsable": "Muse",
+    "herramienta": "Rastrear registros en una máquina abstracta",
+    "referencia": "https://www.iztapalapa.tecnm.mx/Carreras/ISC/PDFS-ISC/SCC-1014-Lenguajes%20de%20Interfaz.pdf",
+    "alias": []
+  },
+  {
+    "semestre": 7,
+    "clave": "SCD-1016",
+    "nombre": "Lenguajes y Autómatas II",
+    "creditos": 5,
+    "responsable": "Dot",
+    "herramienta": "Construir árbol sintáctico y código intermedio",
+    "referencia": "https://zongolica.tecnm.mx/wordpress/wp-content/uploads/2024/01/SCD-1016-Lenguajes-y-Automatas-II.pdf",
+    "alias": []
+  },
+  {
+    "semestre": 7,
+    "clave": "SCD-1004",
+    "nombre": "Conmutación y Enrutamiento en Redes de Datos",
+    "creditos": 5,
+    "responsable": "Muse",
+    "herramienta": "Visualizar recorrido de paquetes en topología simulada",
+    "referencia": "https://www.cancun.tecnm.mx/instituto/academico/licenciatura/Ing-Sistemas/ConmutacionyEnrutamientoenRedesdeDatos.pdf",
+    "alias": []
+  },
+  {
+    "semestre": 7,
+    "clave": "ACA-0909",
+    "nombre": "Taller de Investigación I",
+    "creditos": 4,
+    "responsable": "Dot",
+    "herramienta": "Comprobar coherencia entre objetivos, variables y método",
+    "referencia": "https://moodle3.smartin.tecnm.mx/gestionempresarial/pluginfile.php/1228/mod_folder/content/0/ACA0909%20Taller%20de%20investigacion%20I.pdf",
+    "alias": []
+  },
+  {
+    "semestre": 7,
+    "clave": "SCG-1009",
+    "nombre": "Gestión de Proyectos de Software",
+    "creditos": 6,
+    "responsable": "Muse",
+    "herramienta": "Calcular ruta crítica y holguras de un proyecto",
+    "referencia": "https://www.lerdo.tecnm.mx/images/descargas/reticulas/ISIC-2010-224/SCG-1009_gestion_de_proyectos_de_software.pdf",
+    "alias": []
+  },
+  {
+    "semestre": 7,
+    "clave": "SCC-1023",
+    "nombre": "Sistemas Programables",
+    "creditos": 4,
+    "responsable": "Dot",
+    "herramienta": "Simular lectura de sensores y control de un LED",
+    "referencia": "https://tlahuac.tecnm.mx/PDFs/sistemascompetencias/7_SCC-1023.pdf",
+    "alias": []
+  },
+  {
+    "semestre": 8,
+    "clave": "SCC-1019",
+    "nombre": "Programación Lógica y Funcional",
+    "creditos": 4,
+    "responsable": "Muse",
+    "herramienta": "Seguir evaluación de funciones recursivas sobre listas",
+    "referencia": "https://www.iztapalapa.tecnm.mx/Carreras/ISC/PDFS-ISC/SCC-1019-Programacion%20Logica%20y%20funcional.pdf",
+    "alias": []
+  },
+  {
+    "semestre": 8,
+    "clave": "SCA-1002",
+    "nombre": "Administración de Redes",
+    "creditos": 4,
+    "responsable": "Dot",
+    "herramienta": "Interpretar métricas de disponibilidad en datos simulados",
+    "referencia": "https://zongolica.tecnm.mx/wordpress/wp-content/uploads/2024/01/SCA-1002-Administracion-de-redes.pdf",
+    "alias": []
+  },
+  {
+    "semestre": 8,
+    "clave": "ACA-0910",
+    "nombre": "Taller de Investigación II",
+    "creditos": 4,
+    "responsable": "Muse",
+    "herramienta": "Vincular resultados con objetivos y preparar defensa",
+    "referencia": "https://www.lerdo.tecnm.mx/images/descargas/reticulas/ISIC-2010-224/ACA-0910_taller_de_investigacion_ii.pdf",
+    "alias": []
+  },
+  {
+    "semestre": 8,
+    "clave": "AEB-1055",
+    "nombre": "Programación Web",
+    "creditos": 5,
+    "responsable": "Dot",
+    "herramienta": "Previsualizar HTML y CSS en entorno aislado",
+    "referencia": "https://chilpancingo.tecnm.mx/PDF/temarios/Sistemas_Computacionales/Programas%20ISIC-2010-224/Octavo_Semestre/AE-55%20Programacion%20Web.pdf",
+    "alias": []
+  },
+  {
+    "semestre": 9,
+    "clave": "SCC-1012",
+    "nombre": "Inteligencia Artificial",
+    "creditos": 4,
+    "responsable": "Muse",
+    "herramienta": "Comparar recorridos de búsqueda en un laberinto",
+    "referencia": "https://www.iztapalapa.tecnm.mx/Carreras/ISC/PDFS-ISC/SCC-1012-Inteligencia%20Artificial.pdf",
+    "alias": []
+  }
+]

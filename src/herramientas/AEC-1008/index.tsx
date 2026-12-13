@@ -1,0 +1,42 @@
+import {useEffect,useState} from 'react';
+import {guardarArchivo} from '../../core/progreso';
+import {balanza,celdaCsv,centavos,cuentasIniciales,dinero,ejemplo,tipos,validar} from './ledger';
+import type {Asiento,Borrador,Cuenta,Linea} from './ledger';
+const clave='apuntes-isc:aec1008:v1';
+const nuevaLinea=(lado:Linea['lado']):Linea=>({cuenta:'',lado,monto:''});
+const nuevo=():Borrador=>({fecha:'',concepto:'',lineas:[nuevaLinea('Debe'),nuevaLinea('Haber')]});
+type Libro={cuentas:Cuenta[];asientos:Asiento[]};
+function cargar():Libro&{borrador:Borrador;edicion:string}{
+ try{const v=JSON.parse(localStorage.getItem(clave)??'null');if(v&&Array.isArray(v.cuentas)&&Array.isArray(v.asientos)&&Array.isArray(v.borrador?.lineas)){
+ if(!v.cuentas.every((c:Cuenta)=>typeof c.id==='string'&&typeof c.nombre==='string'&&tipos.includes(c.tipo)))throw Error();
+ v.asientos.forEach((a:Asiento)=>validar(a,v.cuentas));return v;}}catch{/* Start a clean workspace when data is malformed. */}
+ return {cuentas:cuentasIniciales,asientos:ejemplo,borrador:nuevo(),edicion:''};
+}
+export default function Laboratorio(){
+ const [inicial]=useState(cargar);
+ const [libro,setLibro]=useState<Libro>({cuentas:inicial.cuentas,asientos:inicial.asientos}),[anterior,setAnterior]=useState<Libro>();
+ const [b,setB]=useState(inicial.borrador),[edicion,setEdicion]=useState(inicial.edicion),[nombre,setNombre]=useState(''),[tipo,setTipo]=useState<Cuenta['tipo']>('Activo');
+ const [mensaje,setMensaje]=useState(''),[aviso,setAviso]=useState(''),[pistas,setPistas]=useState(0),[guiado,setGuiado]=useState(false);
+ useEffect(()=>{try{localStorage.setItem(clave,JSON.stringify({...libro,borrador:b,edicion}));setAviso('');}catch{setAviso('El navegador no permite guardar. Exporta el diario si quieres conservarlo.');}},[libro,b,edicion]);
+ const aplicar=(next:Libro)=>{setAnterior(libro);setLibro(next);};
+ const modificar=(i:number,v:Partial<Linea>)=>setB({...b,lineas:b.lineas.map((l,j)=>i===j?{...l,...v}:l)});
+ const filas=balanza(libro.asientos,libro.cuentas);
+ const columnas=['debe','haber','deudor','acreedor'] as const;
+ const totales=columnas.map(k=>filas.reduce((s,f)=>s+f[k],0));
+ function guardar(){try{validar(b,libro.cuentas);const a={fecha:b.fecha,concepto:b.concepto.trim(),lineas:b.lineas,id:edicion||crypto.randomUUID()};aplicar({...libro,asientos:edicion?libro.asientos.map(x=>x.id===edicion?a:x):[...libro.asientos,a]});setEdicion('');setB(nuevo());setMensaje('Asiento registrado.');}catch(e){setMensaje((e as Error).message);}}
+ return <><h1>Laboratorio de cuentas T</h1><p>Simulador didáctico en pesos mexicanos, sin impuestos. El borrador no modifica los saldos.</p>
+ <div className="fila no-imprimir"><button onClick={()=>{setGuiado(!guiado);setPistas(0)}}>{guiado?'Modo libre':'Modo guiado'}</button><button disabled={!anterior} onClick={()=>{if(anterior){setLibro(anterior);setAnterior(undefined);setEdicion('');setB(nuevo());setMensaje('Último cambio deshecho.');}}}>Deshacer cambio</button><button onClick={()=>{if(confirm('¿Reemplazar tu libro y borrador por el ejemplo inicial?')){aplicar({cuentas:cuentasIniciales,asientos:ejemplo});setEdicion('');setB(nuevo());setMensaje('Ejemplo restaurado.')}}}>Reiniciar ejemplo</button></div>
+ {guiado&&<section><h2>Reto guiado</h2><p>Registra una compra a crédito de equipo por $750.</p><button onClick={()=>setPistas(Math.min(pistas+1,3))}>Mostrar pista</button><ol>{['Identifica qué activo aumenta.','La deuda con proveedores también aumenta.','Carga $750 a Equipo y abona $750 a Proveedores.'].slice(0,pistas).map(t=><li key={t}>{t}</li>)}</ol></section>}
+ {aviso&&<p role="alert">{aviso}</p>}
+ <form onSubmit={e=>{e.preventDefault();const n=nombre.trim();if(!n||libro.cuentas.some(c=>c.nombre.toLowerCase()===n.toLowerCase())){setMensaje('Escribe un nombre de cuenta distinto.');return;}aplicar({...libro,cuentas:[...libro.cuentas,{id:crypto.randomUUID(),nombre:n,tipo}]});setNombre('');setMensaje('Cuenta agregada.');}}>
+ <h2>Crear cuenta</h2><div className="fila"><label>Nombre de cuenta<input value={nombre} maxLength={80} onChange={e=>setNombre(e.target.value)}/></label><label>Tipo de cuenta<select value={tipo} onChange={e=>setTipo(e.target.value as Cuenta['tipo'])}>{tipos.map(t=><option key={t}>{t}</option>)}</select></label><button>Agregar cuenta</button></div></form>
+ <form onSubmit={e=>{e.preventDefault();guardar()}}><h2>{edicion?'Editar asiento':'Nuevo asiento'}</h2><div className="fila"><label>Fecha<input type="date" value={b.fecha} onChange={e=>setB({...b,fecha:e.target.value})}/></label><label>Concepto<input value={b.concepto} maxLength={160} onChange={e=>setB({...b,concepto:e.target.value})}/></label></div>
+ {b.lineas.map((l,i)=><fieldset key={i}><legend>Línea {i+1}</legend><div className="fila"><label>Cuenta<select value={l.cuenta} onChange={e=>modificar(i,{cuenta:e.target.value})}><option value="">Selecciona</option>{libro.cuentas.map(c=><option value={c.id} key={c.id}>{c.nombre} ({c.tipo})</option>)}</select></label><label>Lado<select value={l.lado} onChange={e=>modificar(i,{lado:e.target.value as Linea['lado']})}><option>Debe</option><option>Haber</option></select></label><label>Monto en MXN<input inputMode="decimal" value={l.monto} onChange={e=>modificar(i,{monto:e.target.value})}/></label>{b.lineas.length>2&&<button type="button" onClick={()=>setB({...b,lineas:b.lineas.filter((_,j)=>j!==i)})}>Quitar línea {i+1}</button>}</div></fieldset>)}
+ <div className="fila"><button type="button" onClick={()=>setB({...b,lineas:[...b.lineas,nuevaLinea('Debe')]})}>Agregar línea</button><button>Registrar asiento</button>{edicion&&<button type="button" onClick={()=>{setB(nuevo());setEdicion('')}}>Cancelar edición</button>}</div></form>
+ <p role="status" aria-live="polite">{mensaje}</p>
+ <h2>Diario</h2>{!libro.asientos.length&&<p>No hay asientos registrados.</p>}
+ {libro.asientos.map(a=><section className="panel" id={'asiento-'+a.id} key={a.id}><h3>{a.concepto}</h3><p>{a.fecha}</p><ul>{a.lineas.map((l,i)=><li key={i}>{libro.cuentas.find(c=>c.id===l.cuenta)?.nombre} · {l.lado} · {dinero(centavos(l.monto))}</li>)}</ul><div className="fila no-imprimir"><button onClick={()=>{setB(a);setEdicion(a.id);setMensaje('Asiento cargado en el formulario.');document.querySelector('input[type=date]')?.scrollIntoView();}}>Editar {a.concepto}</button><button onClick={()=>{if(confirm('¿Eliminar este asiento?')){aplicar({...libro,asientos:libro.asientos.filter(x=>x.id!==a.id)});if(edicion===a.id){setB(nuevo());setEdicion('');}setMensaje('Asiento eliminado.');}}}>Eliminar {a.concepto}</button></div></section>)}
+ <h2>Mayor en cuentas T</h2>{filas.map(c=><details key={c.id}><summary>{c.nombre}: {c.deudor?'saldo deudor '+dinero(c.deudor):c.acreedor?'saldo acreedor '+dinero(c.acreedor):'saldo cero'}</summary><div className="tabla"><table><caption>{c.nombre}: movimientos</caption><thead><tr><th scope="col">Debe</th><th scope="col">Haber</th></tr></thead><tbody>{c.mov.map((m,i)=><tr key={i}>{(['Debe','Haber'] as const).map(lado=><td key={lado}>{m.lado===lado?<a href={'#asiento-'+m.id} onClick={e=>{e.preventDefault();document.getElementById('asiento-'+m.id)?.scrollIntoView();}}>{m.concepto} · {dinero(centavos(m.monto))}</a>:'—'}</td>)}</tr>)}</tbody></table></div></details>)}
+ <h2>Balanza de comprobación</h2><p>Que cuadren los cargos y los abonos no significa que se hayan elegido las cuentas correctas.</p><div className="tabla"><table><caption>Movimientos y saldos por cuenta</caption><thead><tr>{['Cuenta','Debe','Haber','Saldo deudor','Saldo acreedor'].map(c=><th scope="col" key={c}>{c}</th>)}</tr></thead><tbody>{filas.map(c=><tr key={c.id}><th scope="row">{c.nombre}</th>{columnas.map(k=><td key={k}>{dinero(c[k])}</td>)}</tr>)}</tbody><tfoot><tr><th scope="row">Totales</th>{totales.map((x,i)=><td key={i}>{dinero(x)}</td>)}</tr></tfoot></table></div>
+ <div className="fila no-imprimir"><button onClick={()=>{const datos=[['Fecha','Concepto','Cuenta','Debe (MXN)','Haber (MXN)'],...libro.asientos.flatMap(a=>a.lineas.map(l=>[a.fecha,a.concepto,libro.cuentas.find(c=>c.id===l.cuenta)?.nombre??'',l.lado==='Debe'?(centavos(l.monto)/100).toFixed(2):'',l.lado==='Haber'?(centavos(l.monto)/100).toFixed(2):'']))];guardarArchivo('diario-contable.csv','\uFEFF'+datos.map(x=>x.map(celdaCsv).join(',')).join('\r\n'),'text/csv;charset=utf-8')}}>Exportar diario CSV</button><button onClick={()=>window.print()}>Imprimir libro</button></div></>;
+}

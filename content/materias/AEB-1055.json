@@ -1,0 +1,874 @@
+{
+  "clave": "AEB-1055",
+  "nombre": "Programación Web",
+  "semestre": 8,
+  "creditos": 5,
+  "estado": "borrador",
+  "fuentes": [
+    {
+      "id": "programa",
+      "url": "https://www.tlajomulco.tecnm.mx/doc-upload/Asignaturas%20Equivalentes/AE055%20Programacion%20Web.pdf",
+      "institucion": "TecNM · Tlajomulco",
+      "version": "Mayo de 2016",
+      "paginas": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "consulta": "2026-12-12"
+    }
+  ],
+  "competencias": [
+    "Construir aplicaciones web con estructura, presentación, reglas de servidor, datos y servicios."
+  ],
+  "previos": [
+    "Ingeniería de software, orientación a objetos y diseño de esquemas de bases de datos."
+  ],
+  "practicas": [
+    "Programa TecNM, §8: Preparar servidor local, almacenamiento y lenguaje de prueba.",
+    "Programa TecNM, §8: Comparar formas de organizar estilos CSS.",
+    "Programa TecNM, §8: Cambiar propiedades de controles en un ejemplo.",
+    "Programa TecNM, §8: Pasar datos entre páginas según un contrato.",
+    "Programa TecNM, §8: Manipular controles desde el navegador.",
+    "Programa TecNM, §8: Verificar entradas en cliente y servidor.",
+    "Programa TecNM, §8: Proteger el acceso a datos mediante permisos y validación.",
+    "Programa TecNM, §8: Implementar actualización asíncrona de una vista.",
+    "Programa TecNM, §8: Comparar bibliotecas citadas por el programa con alternativas vigentes.",
+    "Programa TecNM, §8: Consumir un servicio web autorizado de ejemplo.",
+    "Programa TecNM, §8: Modelar integración de mapas con ubicaciones ficticias.",
+    "Programa TecNM, §8: Describir el despliegue en nube y sus verificaciones; la publicación real necesita autorización."
+  ],
+  "unidades": [
+    {
+      "id": "1",
+      "titulo": "Arquitectura y planificación de aplicaciones web",
+      "subtemas": [
+        {
+          "id": "1.1",
+          "resumen": "La web evolucionó de documentos enlazados a aplicaciones que procesan datos y mantienen estado.",
+          "fuenteId": "programa",
+          "paginas": [
+            3
+          ]
+        },
+        {
+          "id": "1.2",
+          "resumen": "Separa responsabilidades de navegador, servidor y almacenamiento.",
+          "fuenteId": "programa",
+          "paginas": [
+            3
+          ]
+        },
+        {
+          "id": "1.3",
+          "resumen": "HTML estructura, CSS presenta, JavaScript puede interactuar y el servidor controla datos y reglas.",
+          "fuenteId": "programa",
+          "paginas": [
+            3
+          ]
+        },
+        {
+          "id": "1.4",
+          "resumen": "Planifica objetivos, rutas, accesibilidad, estados de error y pruebas de un recorrido mínimo.",
+          "fuenteId": "programa",
+          "paginas": [
+            3
+          ]
+        }
+      ],
+      "aplicacion": "Rastrear cómo un catálogo escolar ficticio muestra una guía en un navegador.",
+      "ejemplo": {
+        "enunciado": "Una persona abre un enlace a una guía.",
+        "pasos": [
+          "El navegador solicita una URL y el servidor responde con estado, encabezados y representación.",
+          "Si no existe, el sistema devuelve un estado de ausencia y muestra una ruta para seguir.",
+          "Prueba enlace directo y recarga en una pantalla estrecha."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "Clasifica tres decisiones: campo obligatorio, tamaño visual y persistencia final.",
+          "pista": "Considera dónde se debe aplicar la regla.",
+          "solucion": "El navegador da información y estilo; el servidor valida la regla y la persistencia conserva el dato permitido."
+        },
+        {
+          "enunciado": "¿Qué debería suceder si una guía no existe?",
+          "pista": "Diferencia fallo inesperado de recurso ausente.",
+          "solucion": "Respuesta de ausencia coherente y una pantalla útil que no simule éxito."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Qué parte interpreta HTML y CSS para presentar el documento?",
+          "opciones": [
+            {
+              "texto": "La base de datos.",
+              "correcta": false,
+              "retroalimentacion": "Almacena información."
+            },
+            {
+              "texto": "La dirección URL.",
+              "correcta": false,
+              "retroalimentacion": "Identifica un recurso, no lo renderiza."
+            },
+            {
+              "texto": "El navegador.",
+              "correcta": true,
+              "retroalimentacion": "El servidor puede generarlos pero no los muestra en el dispositivo."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué conviene probar en el primer incremento?",
+          "opciones": [
+            {
+              "texto": "Todas las funciones imaginables de golpe.",
+              "correcta": false,
+              "retroalimentacion": "Aumenta la incertidumbre y reduce foco."
+            },
+            {
+              "texto": "Un flujo útil de entrada, acción, resultado y error.",
+              "correcta": true,
+              "retroalimentacion": "Da evidencia más fuerte que una pantalla aislada."
+            },
+            {
+              "texto": "Solo tipografías.",
+              "correcta": false,
+              "retroalimentacion": "No verifica el flujo."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué comunica un estado de respuesta HTTP?",
+          "opciones": [
+            {
+              "texto": "Un resultado de protocolo para la petición.",
+              "correcta": true,
+              "retroalimentacion": "Ayuda a decidir manejo de errores y continuidad."
+            },
+            {
+              "texto": "La posición de cada elemento en CSS.",
+              "correcta": false,
+              "retroalimentacion": "Eso pertenece a presentación."
+            },
+            {
+              "texto": "El contenido total de la base de datos.",
+              "correcta": false,
+              "retroalimentacion": "No es el papel del código de estado."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "programa-1",
+        "mdn-http"
+      ]
+    },
+    {
+      "id": "2",
+      "titulo": "Estructura, marcado y presentación",
+      "subtemas": [
+        {
+          "id": "2.1",
+          "resumen": "HTML estructura documentos, XML describe árboles con sintaxis estricta y CSS expresa presentación.",
+          "fuenteId": "programa",
+          "paginas": [
+            3
+          ]
+        },
+        {
+          "id": "2.2",
+          "resumen": "Los metadatos y el contenido visible cumplen papeles diferentes.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "2.3",
+          "resumen": "Emplea texto, vínculos, listas, tablas e imágenes según significado y alternativas.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "2.4",
+          "resumen": "Los controles requieren etiquetas, restricciones claras y mensajes útiles.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "2.5",
+          "resumen": "El estilo debe conservar sentido, orden de lectura y claridad al cambiar de pantalla.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "2.6",
+          "resumen": "Los selectores determinan qué elementos reciben declaraciones.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "2.7",
+          "resumen": "La caja suma contenido, relleno, borde y márgenes; box-sizing determina qué incluye el ancho declarado.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        }
+      ],
+      "aplicacion": "Construir una tarjeta de actividad legible sin depender de un diseño fijo.",
+      "ejemplo": {
+        "enunciado": "Una tarjeta tiene ancho declarado de 200 px en content-box, padding de 12 px y borde de 1 px.",
+        "pasos": [
+          "El ancho exterior del borde es 200+24+2=226 px antes de los márgenes.",
+          "Con border-box el borde y padding se incluyen en los 200 px declarados.",
+          "Usa el laboratorio y comprueba la diferencia; después verifica legibilidad con texto largo."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "¿Por qué no usar un marcador temporal como única etiqueta de un control?",
+          "pista": "Piensa qué pasa al escribir y con tecnologías de asistencia.",
+          "solucion": "Una etiqueta persistente identifica el campo incluso cuando tiene valor."
+        },
+        {
+          "enunciado": "Calcula el ancho de la caja hasta el borde si el contenido mide 180 px, el padding lateral 8 px por lado y el borde 2 px por lado.",
+          "pista": "Suma ambos lados.",
+          "solucion": "200 px con content-box; el margen sería adicional."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Qué representa un encabezado semántico?",
+          "opciones": [
+            {
+              "texto": "La dirección del servidor.",
+              "correcta": false,
+              "retroalimentacion": "No representa una URL."
+            },
+            {
+              "texto": "La jerarquía del contenido.",
+              "correcta": true,
+              "retroalimentacion": "También sirve a herramientas de navegación."
+            },
+            {
+              "texto": "Solo letras grandes.",
+              "correcta": false,
+              "retroalimentacion": "Eso se puede cambiar con estilo."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué diferencia padding de margin?",
+          "opciones": [
+            {
+              "texto": "Padding separa contenido y borde; margin crea espacio fuera del borde.",
+              "correcta": true,
+              "retroalimentacion": "Forman capas diferentes de caja."
+            },
+            {
+              "texto": "Son sinónimos siempre.",
+              "correcta": false,
+              "retroalimentacion": "Tienen efectos distintos."
+            },
+            {
+              "texto": "Margin reemplaza etiquetas de control.",
+              "correcta": false,
+              "retroalimentacion": "No influye en semántica."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué obtiene un selector de clase?",
+          "opciones": [
+            {
+              "texto": "Todos los elementos obligatoriamente.",
+              "correcta": false,
+              "retroalimentacion": "Solo coinciden los de esa clase."
+            },
+            {
+              "texto": "Un archivo del servidor.",
+              "correcta": false,
+              "retroalimentacion": "El selector se aplica al documento."
+            },
+            {
+              "texto": "Elementos con esa clase.",
+              "correcta": true,
+              "retroalimentacion": "No depende del nombre de la etiqueta."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "programa-2",
+        "mdn-caja"
+      ]
+    },
+    {
+      "id": "3",
+      "titulo": "Interacción en el navegador",
+      "subtemas": [
+        {
+          "id": "3.1",
+          "resumen": "El lenguaje de cliente responde a eventos y cambia estado o presentación.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "3.2",
+          "resumen": "Un framework facilita componentes y actualización de vistas, con costo de complejidad y tamaño.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "3.3",
+          "resumen": "Condiciones, bucles y funciones organizan decisiones y transformaciones.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "3.4",
+          "resumen": "Actúa sobre el documento mediante interfaces DOM y texto, no insertando entrada externa como código.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        }
+      ],
+      "aplicacion": "Construir un filtro que conserva su búsqueda al cambiar la cantidad de resultados.",
+      "ejemplo": {
+        "enunciado": "Un grupo tiene cinco actividades con título y estado.",
+        "pasos": [
+          "Guarda búsqueda y estado como datos separados.",
+          "Calcula resultados a partir de los dos valores y anuncia el total.",
+          "Si no coincide ninguno, muestra una alternativa de restablecer filtros."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "¿Qué estado guardas si «red» sigue escrito y cambia el filtro de unidad?",
+          "pista": "Distingue búsqueda de unidad seleccionada.",
+          "solucion": "Conserva ambos por separado y recalcula el conjunto filtrado."
+        },
+        {
+          "enunciado": "Propón una prueba para una vista que falla cuando la lista va de uno a cero resultados.",
+          "pista": "Usa una búsqueda que no coincida.",
+          "solucion": "Verifica el mensaje de vacío, que no queden filas obsoletas y que se pueda borrar el filtro."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Qué inicia normalmente una actualización por clic?",
+          "opciones": [
+            {
+              "texto": "Un evento de interacción.",
+              "correcta": true,
+              "retroalimentacion": "Un controlador lo traduce en una decisión de estado."
+            },
+            {
+              "texto": "Toda lectura de CSS.",
+              "correcta": false,
+              "retroalimentacion": "No equivale a un clic."
+            },
+            {
+              "texto": "Un cálculo de base de datos siempre.",
+              "correcta": false,
+              "retroalimentacion": "La acción podría ser local."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué conviene hacer con texto externo que se desea mostrar?",
+          "opciones": [
+            {
+              "texto": "Interpretarlo como programa.",
+              "correcta": false,
+              "retroalimentacion": "No es necesario ni seguro."
+            },
+            {
+              "texto": "Ignorar siempre caracteres acentuados.",
+              "correcta": false,
+              "retroalimentacion": "Eso perjudica el contenido."
+            },
+            {
+              "texto": "Tratarlo como dato de texto.",
+              "correcta": true,
+              "retroalimentacion": "Evita interpretar contenido como instrucciones."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué ventaja ofrece estado explícito?",
+          "opciones": [
+            {
+              "texto": "Sustituye la accesibilidad.",
+              "correcta": false,
+              "retroalimentacion": "La navegación y mensajes siguen siendo importantes."
+            },
+            {
+              "texto": "Permite predecir y probar la vista resultante.",
+              "correcta": true,
+              "retroalimentacion": "No exige deducir datos desde el estilo."
+            },
+            {
+              "texto": "Elimina todos los errores.",
+              "correcta": false,
+              "retroalimentacion": "Los estados todavía pueden ser incorrectos."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "programa-3",
+        "mdn-validar"
+      ]
+    },
+    {
+      "id": "4",
+      "titulo": "Programación y reglas del servidor",
+      "subtemas": [
+        {
+          "id": "4.1",
+          "resumen": "El servidor procesa solicitudes y aplica reglas que no delega al navegador.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "4.2",
+          "resumen": "Los controles de flujo separan casos válidos, conflictos y errores.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "4.3",
+          "resumen": "Interpreta y valida formularios con tipos, límites y mensajes coherentes.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "4.4",
+          "resumen": "Objetos de solicitud, respuesta y sesión representan contextos diferentes.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "4.5",
+          "resumen": "Las clases y módulos separan decisiones de negocio de detalles de transporte y almacenamiento.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "4.6",
+          "resumen": "Separa consultas de datos y usa operaciones parametrizadas y transacciones donde corresponda.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        }
+      ],
+      "aplicacion": "Diseñar una reserva que no dependa de cómo se construyó el formulario del visitante.",
+      "ejemplo": {
+        "enunciado": "El formulario pide una hora y un salón.",
+        "pasos": [
+          "El cliente muestra instrucciones y errores de forma accesible.",
+          "El servidor comprueba formatos, permisos y disponibilidad antes de cambiar el estado.",
+          "Guarda o devuelve conflicto con una respuesta comprensible; prueba ambos casos."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "¿Por qué no basta con marcar un campo como obligatorio en HTML?",
+          "pista": "La regla debe aplicar aunque el navegador no use el formulario.",
+          "solucion": "La validación en cliente orienta; el servidor debe verificar otra vez."
+        },
+        {
+          "enunciado": "¿Qué prueba confirma que no hay una reserva duplicada tras un conflicto?",
+          "pista": "Inspecciona el resultado y el estado persistido.",
+          "solucion": "Comprueba la respuesta de conflicto y que permanece un único registro activo."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Qué hace una transacción en el ejemplo?",
+          "opciones": [
+            {
+              "texto": "Convierte automáticamente CSS a HTML.",
+              "correcta": false,
+              "retroalimentacion": "No trabaja con presentación."
+            },
+            {
+              "texto": "Elimina la necesidad de restricciones de datos.",
+              "correcta": false,
+              "retroalimentacion": "Las restricciones siguen siendo importantes."
+            },
+            {
+              "texto": "Agrupa comprobación y actualización según reglas de consistencia del sistema.",
+              "correcta": true,
+              "retroalimentacion": "Debe diseñarse para el caso concurrente."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué debe distinguir una respuesta de error útil?",
+          "opciones": [
+            {
+              "texto": "Un éxito falso para no mostrar error.",
+              "correcta": false,
+              "retroalimentacion": "Oculta el estado real."
+            },
+            {
+              "texto": "Lo que la persona puede corregir y lo que requiere soporte, sin revelar detalles internos.",
+              "correcta": true,
+              "retroalimentacion": "Mantiene comprensión y protección."
+            },
+            {
+              "texto": "Solo el nombre de un archivo interno.",
+              "correcta": false,
+              "retroalimentacion": "No es necesario para el usuario."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Dónde debe aplicarse la autorización de escritura?",
+          "opciones": [
+            {
+              "texto": "En el servidor y las capas que efectúan el cambio.",
+              "correcta": true,
+              "retroalimentacion": "Una interfaz oculta no protege la operación."
+            },
+            {
+              "texto": "Solo en el color del botón.",
+              "correcta": false,
+              "retroalimentacion": "No impone una regla."
+            },
+            {
+              "texto": "Solo después de guardar.",
+              "correcta": false,
+              "retroalimentacion": "Ya habría ocurrido el cambio."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "programa-4",
+        "mdn-datos"
+      ]
+    },
+    {
+      "id": "5",
+      "titulo": "Nube, servicios e integración",
+      "subtemas": [
+        {
+          "id": "5.1",
+          "resumen": "El cómputo en nube ofrece recursos aprovisionables bajo un modelo de responsabilidad compartida.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "5.2",
+          "resumen": "IaaS delega infraestructura, PaaS la plataforma y SaaS entrega una aplicación; las obligaciones dependen del servicio.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "5.3",
+          "resumen": "Los patrones reutilizan formas de separar interfaz, datos o adaptadores de servicios.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "5.4",
+          "resumen": "Los estándares facilitan contratos de protocolo, estructura y representación.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "5.5",
+          "resumen": "Evalúa plataformas por requisitos, costos, datos, soporte y posibilidad de exportar.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "5.6",
+          "resumen": "Interoperar exige contratos verificables; seguridad exige permisos, protección de datos, registro y manejo de errores.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        }
+      ],
+      "aplicacion": "Elegir entre un sitio estático y una plataforma administrada para necesidades de estudio.",
+      "ejemplo": {
+        "enunciado": "Apuntes públicos sin cuentas pueden ser compatibles con alojamiento estático.",
+        "pasos": [
+          "Un registro central de inscripciones sí requiere persistencia y control de acceso.",
+          "Antes de publicar, define presupuesto, exposición y recuperación para el servicio que corresponda.",
+          "Mantén el ejemplo local si el proyecto no tiene aprobación de despliegue."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "¿Qué decide si un servicio es interoperable con dos clientes distintos?",
+          "pista": "No depende solo de la marca.",
+          "solucion": "Mismo contrato comprensible, formato, versiones y pruebas de errores y compatibilidad."
+        },
+        {
+          "enunciado": "Identifica una condición para migrar a otra plataforma.",
+          "pista": "Piensa en evitar dependencia difícil de revertir.",
+          "solucion": "Formato exportable de datos, procedimiento para restaurar y una prueba repetida en entorno separado."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Qué es un contrato de servicio?",
+          "opciones": [
+            {
+              "texto": "Un estilo de color obligatorio.",
+              "correcta": false,
+              "retroalimentacion": "No describe intercambio."
+            },
+            {
+              "texto": "Reglas de entrada, salida, formato, errores y versiones.",
+              "correcta": true,
+              "retroalimentacion": "Ayuda a integrar componentes de forma comprobable."
+            },
+            {
+              "texto": "Una promesa de que nunca falla.",
+              "correcta": false,
+              "retroalimentacion": "Los fallos deben documentarse."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué expresa responsabilidad compartida?",
+          "opciones": [
+            {
+              "texto": "Proveedor y usuario tienen obligaciones diferentes.",
+              "correcta": true,
+              "retroalimentacion": "Cambian según el modelo de servicio."
+            },
+            {
+              "texto": "El proveedor hace todo sin excepción.",
+              "correcta": false,
+              "retroalimentacion": "La aplicación y los datos suelen tener responsabilidades del cliente."
+            },
+            {
+              "texto": "Toda cuenta debe ser administradora.",
+              "correcta": false,
+              "retroalimentacion": "Contradice mínimo privilegio."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué versión conviene exponer a pruebas antes de publicar?",
+          "opciones": [
+            {
+              "texto": "Producción con datos de usuarios sin autorización.",
+              "correcta": false,
+              "retroalimentacion": "Es innecesario y puede causar exposición."
+            },
+            {
+              "texto": "Solo una captura de pantalla.",
+              "correcta": false,
+              "retroalimentacion": "No prueba los contratos reales."
+            },
+            {
+              "texto": "Una versión en entorno controlado con datos ficticios.",
+              "correcta": true,
+              "retroalimentacion": "Permite comprobar sin comprometer producción."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "programa-5",
+        "nist-nube"
+      ]
+    }
+  ],
+  "recursos": [
+    {
+      "id": "programa-1",
+      "url": "https://www.tlajomulco.tecnm.mx/doc-upload/Asignaturas%20Equivalentes/AE055%20Programacion%20Web.pdf#page=3",
+      "titulo": "Programa TecNM: Arquitectura y planificación de aplicaciones web",
+      "autor": "TecNM",
+      "idioma": "es",
+      "tipo": "programa oficial",
+      "unidad": "1",
+      "seccion": "Temario, unidad 1",
+      "acceso": "PDF público",
+      "licencia": "No constatada; enlace al original.",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "programa-2",
+      "url": "https://www.tlajomulco.tecnm.mx/doc-upload/Asignaturas%20Equivalentes/AE055%20Programacion%20Web.pdf#page=3",
+      "titulo": "Programa TecNM: Estructura, marcado y presentación",
+      "autor": "TecNM",
+      "idioma": "es",
+      "tipo": "programa oficial",
+      "unidad": "2",
+      "seccion": "Temario, unidad 2",
+      "acceso": "PDF público",
+      "licencia": "No constatada; enlace al original.",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "programa-3",
+      "url": "https://www.tlajomulco.tecnm.mx/doc-upload/Asignaturas%20Equivalentes/AE055%20Programacion%20Web.pdf#page=4",
+      "titulo": "Programa TecNM: Interacción en el navegador",
+      "autor": "TecNM",
+      "idioma": "es",
+      "tipo": "programa oficial",
+      "unidad": "3",
+      "seccion": "Temario, unidad 3",
+      "acceso": "PDF público",
+      "licencia": "No constatada; enlace al original.",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "programa-4",
+      "url": "https://www.tlajomulco.tecnm.mx/doc-upload/Asignaturas%20Equivalentes/AE055%20Programacion%20Web.pdf#page=4",
+      "titulo": "Programa TecNM: Programación y reglas del servidor",
+      "autor": "TecNM",
+      "idioma": "es",
+      "tipo": "programa oficial",
+      "unidad": "4",
+      "seccion": "Temario, unidad 4",
+      "acceso": "PDF público",
+      "licencia": "No constatada; enlace al original.",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "programa-5",
+      "url": "https://www.tlajomulco.tecnm.mx/doc-upload/Asignaturas%20Equivalentes/AE055%20Programacion%20Web.pdf#page=4",
+      "titulo": "Programa TecNM: Nube, servicios e integración",
+      "autor": "TecNM",
+      "idioma": "es",
+      "tipo": "programa oficial",
+      "unidad": "5",
+      "seccion": "Temario, unidad 5",
+      "acceso": "PDF público",
+      "licencia": "No constatada; enlace al original.",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "mdn-http",
+      "url": "https://developer.mozilla.org/es/docs/Web/HTTP/Guides/Messages",
+      "titulo": "Mensajes HTTP",
+      "autor": "MDN",
+      "idioma": "es",
+      "tipo": "lección",
+      "unidad": "1",
+      "seccion": "Estructura de peticiones y respuestas",
+      "acceso": "Lectura pública sin iniciar sesión.",
+      "licencia": "No verificada para redistribución; se enlaza al original.",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "mdn-caja",
+      "url": "https://developer.mozilla.org/es/docs/Learn_web_development/Core/Styling_basics/Box_model",
+      "titulo": "El modelo de caja",
+      "autor": "MDN",
+      "idioma": "es",
+      "tipo": "lección y ejemplos",
+      "unidad": "2",
+      "seccion": "Efecto de padding, borde y box-sizing",
+      "acceso": "Lectura pública sin iniciar sesión.",
+      "licencia": "No verificada para redistribución; se enlaza al original.",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "mdn-validar",
+      "url": "https://developer.mozilla.org/es/docs/Learn_web_development/Extensions/Forms/Form_validation",
+      "titulo": "Validación de formularios en el lado del cliente",
+      "autor": "MDN",
+      "idioma": "es",
+      "tipo": "lección y práctica",
+      "unidad": "3",
+      "seccion": "Validación en el navegador y sus límites",
+      "acceso": "Lectura pública sin iniciar sesión.",
+      "licencia": "No verificada para redistribución; se enlaza al original.",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "mdn-datos",
+      "url": "https://developer.mozilla.org/es/docs/Learn_web_development/Extensions/Forms/Sending_and_retrieving_form_data",
+      "titulo": "Envío y recuperación de datos de formularios",
+      "autor": "MDN",
+      "idioma": "es",
+      "tipo": "lección",
+      "unidad": "4",
+      "seccion": "Destino, método y procesamiento",
+      "acceso": "Lectura pública sin iniciar sesión.",
+      "licencia": "No verificada para redistribución; se enlaza al original.",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "nist-nube",
+      "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-145.pdf",
+      "titulo": "The NIST Definition of Cloud Computing",
+      "autor": "NIST",
+      "idioma": "en",
+      "tipo": "manual",
+      "unidad": "5",
+      "seccion": "Modelos de servicio y despliegue",
+      "acceso": "Lectura pública sin iniciar sesión.",
+      "licencia": "No verificada para redistribución; se enlaza al original.",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    }
+  ],
+  "herramienta": {
+    "titulo": "Previsualizar HTML y CSS en entorno aislado"
+  }
+}

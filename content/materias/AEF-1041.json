@@ -1,0 +1,1219 @@
+{
+  "clave": "AEF-1041",
+  "nombre": "Matemáticas Discretas",
+  "semestre": 1,
+  "creditos": 5,
+  "satca": "3-2-5",
+  "estado": "borrador",
+  "competencias": [
+    "[Oficial, resumido] Comprender y aplicar los conceptos básicos de lógica matemática, relaciones, grafos y árboles en modelos que resuelvan problemas computacionales (§4, p. 3).",
+    "[Oficial, resumido] Comprender y aplicar conversiones entre sistemas de numeración en problemas computacionales (competencia específica, p. 5).",
+    "[Oficial, resumido] Conocer y aplicar operaciones y propiedades de conjuntos y relaciones para resolver problemas reales (competencia específica, p. 6).",
+    "[Oficial, resumido] Analizar y resolver problemas computacionales con técnicas básicas de lógica e inducción matemática (competencia específica, p. 7).",
+    "[Oficial, resumido] Aplicar conceptos y propiedades del álgebra booleana para optimizar expresiones y diseñar circuitos básicos con compuertas (competencia específica, p. 8).",
+    "[Oficial, resumido] Aplicar los conceptos básicos de grafos a problemas computacionales de recorrido, búsqueda y ordenamiento (competencia específica, p. 9).",
+    "[Oficial, resumido] Aplicar la organización y relación entre datos mediante ordenamiento para resolver problemas de programación matemática que usan redes (competencia específica, p. 10)."
+  ],
+  "previos": [],
+  "pendientes": [
+    "[Pendiente] Evidencia TSJ/TecMM de AEF-1041 no localizada en las búsquedas registradas; programa local por confirmar.",
+    "[Pendiente] Ninguna versión posterior a ©TecNM mayo 2016 localizada.",
+    "[Pendiente] Revisión cruzada de Dot antes de marcar cualquier unidad como revisada.",
+    "[Pendiente] Curso completo y lógica formal en español no verificados; recursos en inglés como sustituto identificado.",
+    "[Pendiente] Destino final y licencia del apunte UNAM; licencia UC3M y confirmación CC BY-SA en el PDF URJC.",
+    "[Pendiente] Contenidos solo en actividades/prácticas oficiales (complemento a dos, Booth, orden parcial/Hasse, Karnaugh, Huffman) presentados sin numeración de subtema inventada."
+  ],
+  "fuentes": [
+    {
+      "id": "programa-aef-1041-tepic",
+      "url": "https://st03.tepic.tecnm.mx/files/asignaturas/AEF-1041_Matematicas_Discretas.pdf",
+      "institucion": "Tecnológico Nacional de México (alojado por el IT de Tepic)",
+      "version": "©TecNM mayo 2016",
+      "paginas": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "paginasTexto": "1-12",
+      "consulta": "2026-12-12",
+      "tipo": "programa-oficial",
+      "estadoVerificacion": "verificado-fuente-principal"
+    },
+    {
+      "id": "programa-aef-1041-tlahuac",
+      "url": "https://tlahuac.tecnm.mx/PDFs/sistemascompetencias/AE041 Matematicas Discretas.pdf",
+      "institucion": "Tecnológico Nacional de México (alojado por el IT de Tláhuac)",
+      "version": "©TecNM mayo 2016",
+      "paginas": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "paginasTexto": "1-12",
+      "consulta": "2026-12-12",
+      "tipo": "programa-oficial",
+      "estadoVerificacion": "verificado-corrobora-tepic-errata-en-nombre-de-archivo"
+    },
+    {
+      "id": "programa-aef-1041-zongolica",
+      "url": "https://zongolica.tecnm.mx/wordpress/wp-content/uploads/2024/01/AEF-1041-Matematicas-Discretas.pdf",
+      "institucion": "Tecnológico Nacional de México (alojado por el IT de Zongolica)",
+      "version": "sin pie de versión en el extracto [Pendiente]",
+      "paginas": [],
+      "paginasTexto": "extracto: datos generales y temario",
+      "consulta": "2026-12-12",
+      "tipo": "programa-oficial-extracto-referencia-inicial-malla",
+      "estadoVerificacion": "verificado-como-extracto-insuficiente-solo"
+    },
+    {
+      "id": "indice-isc-tepic",
+      "url": "https://www.tepic.tecnm.mx/ofertaeducativa/licenciatura/ingenieria-en-sistemas-computacionales",
+      "institucion": "Instituto Tecnológico de Tepic (TecNM)",
+      "version": "índice ISIC-2010-224 consultado 2026-12-12",
+      "paginas": [
+        1,
+        2,
+        3,
+        5,
+        1041
+      ],
+      "paginasTexto": "fila AEF-1041: HT 3, HP 2, 5 créditos, semestre 1",
+      "consulta": "2026-12-12",
+      "tipo": "indice-oficial",
+      "estadoVerificacion": "verificado"
+    }
+  ],
+  "unidades": [
+    {
+      "id": "1",
+      "titulo": "Sistemas numéricos",
+      "objetivo": "[Oficial, resumido] Comprender y aplicar conversiones entre sistemas de numeración en problemas computacionales (competencia específica, p. 5).",
+      "resumen": "[Propio] Un mismo número se escribe distinto según la base: cada posición vale una potencia de la base. Convertir es reexpresar el valor, no cambiarlo; por eso toda conversión se comprueba regresando a decimal. Binario es la base del hardware, hexadecimal es su escritura corta (4 bits por dígito) y octal agrupa de 3 en 3.",
+      "estado": "borrador",
+      "fuenteId": "programa-aef-1041-tepic",
+      "paginas": [
+        4
+      ],
+      "paginasTexto": "4",
+      "subtemas": [
+        {
+          "id": "1.1",
+          "titulo": "Sistemas numéricos (binario, octal, decimal, hexadecimal)"
+        },
+        {
+          "id": "1.2",
+          "titulo": "Conversiones entre sistemas numéricos"
+        },
+        {
+          "id": "1.3",
+          "titulo": "Operaciones básicas (suma, resta, multiplicación y división)"
+        },
+        {
+          "id": "1.4",
+          "titulo": "Aplicación de los sistemas numéricos en la computación"
+        }
+      ],
+      "aplicacion": "[Propio] Direcciones de memoria, colores RGB (#2D = 45 en un canal), permisos Unix en octal y máscaras de red se leen en hex/octal/binario todos los días.",
+      "ejemplo": {
+        "titulo": "Convertir 45 a binario, octal y hexadecimal, y sumar en binario",
+        "etiqueta": "propio",
+        "enunciado": "Convertir 45 a binario, octal y hexadecimal, y sumar en binario",
+        "pasos": [
+          "Paso 1, divisiones entre 2: 45÷2=22 r1, 22÷2=11 r0, 11÷2=5 r1, 5÷2=2 r1, 2÷2=1 r0, 1÷2=0 r1. Leyendo residuos de abajo hacia arriba: 45 = 101101₂. Paso 2, agrupar de 3 bits desde la derecha: 101 101 = 5 5, así 45 = 55₈. Paso 3, agrupar de 4: 10 1101 = 2 D, así 45 = 2D₁₆. Paso 4, suma: 101101₂ + 0110₂ (45+6): columna a columna con acarreos da 110011₂."
+        ],
+        "desarrollo": "Paso 1, divisiones entre 2: 45÷2=22 r1, 22÷2=11 r0, 11÷2=5 r1, 5÷2=2 r1, 2÷2=1 r0, 1÷2=0 r1. Leyendo residuos de abajo hacia arriba: 45 = 101101₂. Paso 2, agrupar de 3 bits desde la derecha: 101 101 = 5 5, así 45 = 55₈. Paso 3, agrupar de 4: 10 1101 = 2 D, así 45 = 2D₁₆. Paso 4, suma: 101101₂ + 0110₂ (45+6): columna a columna con acarreos da 110011₂.",
+        "verificacion": "101101₂ = 32+8+4+1 = 45. 55₈ = 5·8+5 = 45. 2D₁₆ = 2·16+13 = 45. 110011₂ = 32+16+2+1 = 51 = 45+6. ✔"
+      },
+      "ejercicios": [
+        {
+          "id": "aef-1041-u1-e1",
+          "titulo": "De hexadecimal a decimal y binario",
+          "enunciado": "Convierte 3F₁₆ a decimal y a binario, comprobando el resultado.",
+          "pista": "F vale 15; cada dígito hex son 4 bits.",
+          "solucion": "3F₁₆ = 3·16+15 = 63. En binario: 3=0011 y F=1111, así 111111₂ = 32+16+8+4+2+1 = 63. ✔"
+        },
+        {
+          "id": "aef-1041-u1-e2",
+          "titulo": "Suma y resta binarias",
+          "enunciado": "Calcula 1101₂ + 1011₂ y 1101₂ − 1011₂, verificando en decimal.",
+          "pista": "Alinea a la derecha y lleva el acarreo cuando una columna suma 2 o más.",
+          "solucion": "1101+1011 = 11000₂ (13+11=24; 11000₂=16+8=24 ✔). 1101−1011 = 0010₂ (13−11=2 ✔)."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "aef-1041-u1-q1",
+          "enunciado": "¿Cuánto vale el dígito 1 más a la izquierda en 101101₂?",
+          "opciones": [
+            {
+              "texto": "32",
+              "correcta": true,
+              "retroalimentacion": "Correcto: está en la posición 2⁵ = 32."
+            },
+            {
+              "texto": "16",
+              "correcta": false,
+              "retroalimentacion": "Esa es la posición siguiente; cuenta posiciones desde 0 a la derecha: 2⁵, 2⁴, …"
+            },
+            {
+              "texto": "64",
+              "correcta": false,
+              "retroalimentacion": "Sería 2⁶, pero el número tiene 6 bits y la posición mayor es 2⁵."
+            }
+          ]
+        },
+        {
+          "id": "aef-1041-u1-q2",
+          "enunciado": "¿Qué dígito hexadecimal representa 13?",
+          "opciones": [
+            {
+              "texto": "D",
+              "correcta": true,
+              "retroalimentacion": "Correcto: A=10, B=11, C=12, D=13, E=14, F=15."
+            },
+            {
+              "texto": "C",
+              "correcta": false,
+              "retroalimentacion": "C vale 12."
+            },
+            {
+              "texto": "13",
+              "correcta": false,
+              "retroalimentacion": "En hexadecimal cada posición es un solo dígito; 13 se escribe D."
+            }
+          ]
+        },
+        {
+          "id": "aef-1041-u1-q3",
+          "enunciado": "Para pasar de binario a octal se agrupa de…",
+          "opciones": [
+            {
+              "texto": "3 en 3 bits desde la derecha",
+              "correcta": true,
+              "retroalimentacion": "Correcto: 2³ = 8, cada grupo vale un dígito octal."
+            },
+            {
+              "texto": "4 en 4 bits desde la derecha",
+              "correcta": false,
+              "retroalimentacion": "Eso es para hexadecimal, porque 2⁴ = 16."
+            },
+            {
+              "texto": "2 en 2 bits desde la izquierda",
+              "correcta": false,
+              "retroalimentacion": "Agrupar desde la izquierda desalinea los valores posicionales."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "khan-binario",
+        "uc3m-electronica-digital"
+      ],
+      "etiquetas": {
+        "objetivo": "oficial",
+        "temario": "oficial",
+        "resumen": "propio",
+        "aplicacion": "propio",
+        "ejemplo": "propio",
+        "ejercicios": "propio",
+        "preguntas": "propio"
+      }
+    },
+    {
+      "id": "2",
+      "titulo": "Conjuntos y relaciones",
+      "objetivo": "[Oficial, resumido] Conocer y aplicar operaciones y propiedades de conjuntos y relaciones para resolver problemas reales (competencia específica, p. 6).",
+      "resumen": "[Propio] Un conjunto se define por sus elementos; unión, intersección, diferencia y complemento combinan colecciones como lo hacen las consultas a una base de datos. Una relación es un subconjunto del producto cartesiano y sus propiedades (reflexiva, simétrica, antisimétrica, transitiva) dicen qué estructura tiene: equivalencia si es reflexiva, simétrica y transitiva; una función es una relación donde cada entrada tiene exactamente una salida.",
+      "estado": "borrador",
+      "fuenteId": "programa-aef-1041-tepic",
+      "paginas": [
+        4
+      ],
+      "paginasTexto": "4",
+      "subtemas": [
+        {
+          "id": "2.1",
+          "titulo": "Características de los conjuntos y subconjuntos"
+        },
+        {
+          "id": "2.2",
+          "titulo": "Operaciones con conjuntos"
+        },
+        {
+          "id": "2.3",
+          "titulo": "Propiedades y aplicaciones de los conjuntos"
+        },
+        {
+          "id": "2.4",
+          "titulo": "Conceptos básicos: producto cartesiano y relación binaria"
+        },
+        {
+          "id": "2.5",
+          "titulo": "Representación de las relaciones"
+        },
+        {
+          "id": "2.6",
+          "titulo": "Propiedades de las relaciones"
+        },
+        {
+          "id": "2.7",
+          "titulo": "Relaciones de equivalencia"
+        },
+        {
+          "id": "2.8",
+          "titulo": "Funciones"
+        },
+        {
+          "id": "2.9",
+          "titulo": "Aplicaciones de las relaciones y las funciones en la computación"
+        }
+      ],
+      "aplicacion": "[Propio] Permisos de usuarios (conjuntos), llaves y tablas relacionadas, clases de equivalencia al agrupar registros duplicados y funciones como contratos entrada→salida en programación.",
+      "ejemplo": {
+        "titulo": "Operaciones con conjuntos y propiedades de una relación",
+        "etiqueta": "propio",
+        "enunciado": "Operaciones con conjuntos y propiedades de una relación",
+        "pasos": [
+          "Sea U={1,2,3,4,5,6}, A={1,2,3,4}, B={3,4,5}. Unión A∪B={1,2,3,4,5}; intersección A∩B={3,4}; diferencia A−B={1,2}; complemento Aᶜ={5,6}. Después, en C={1,2,3} define R = «a divide a b»: R={(1,1),(1,2),(1,3),(2,2),(3,3)}. Es reflexiva (todo a se divide a sí mismo), no simétrica (1|2 pero 2∤1), antisimétrica (si a|b y b|a entonces a=b) y transitiva (si a|b y b|c entonces a|c). Por tanto no es de equivalencia; tiene forma de orden parcial [Oficial: el orden parcial y el diagrama de Hasse constan en actividades/prácticas, pp. 6 y 11, sin numeración de subtema]."
+        ],
+        "desarrollo": "Sea U={1,2,3,4,5,6}, A={1,2,3,4}, B={3,4,5}. Unión A∪B={1,2,3,4,5}; intersección A∩B={3,4}; diferencia A−B={1,2}; complemento Aᶜ={5,6}. Después, en C={1,2,3} define R = «a divide a b»: R={(1,1),(1,2),(1,3),(2,2),(3,3)}. Es reflexiva (todo a se divide a sí mismo), no simétrica (1|2 pero 2∤1), antisimétrica (si a|b y b|a entonces a=b) y transitiva (si a|b y b|c entonces a|c). Por tanto no es de equivalencia; tiene forma de orden parcial [Oficial: el orden parcial y el diagrama de Hasse constan en actividades/prácticas, pp. 6 y 11, sin numeración de subtema].",
+        "verificacion": "|A∪B|=5 y |A|+|B|−|A∩B| = 4+3−2 = 5 ✔. En R, el par (1,2) sin (2,1) rompe la simetría ✔; ningún par viola antisimetría ni transitividad en los 5 pares ✔."
+      },
+      "ejercicios": [
+        {
+          "id": "aef-1041-u2-e1",
+          "titulo": "Conjunto potencia",
+          "enunciado": "Lista el conjunto potencia de {a, b} y di cuántos elementos tiene.",
+          "pista": "Incluye el conjunto vacío y el conjunto completo.",
+          "solucion": "P({a,b}) = {∅, {a}, {b}, {a,b}}: 4 = 2² subconjuntos. ✔"
+        },
+        {
+          "id": "aef-1041-u2-e2",
+          "titulo": "¿Inyectiva? ¿Suprayectiva?",
+          "enunciado": "Sea f(x)=x² del dominio {−2,−1,0,1,2} al codominio {0,1,4}. ¿Es inyectiva? ¿Suprayectiva? ¿Biyectiva?",
+          "pista": "Calcula la imagen de cada elemento y busca repetidos y elementos del codominio sin preimagen.",
+          "solucion": "Imágenes: 4,1,0,1,4. No es inyectiva porque f(−1)=f(1)=1. Sí es suprayectiva porque 0, 1 y 4 tienen preimagen. No es biyectiva (le falta ser inyectiva). ✔"
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "aef-1041-u2-q1",
+          "enunciado": "Si |A|=4, |B|=3 y |A∩B|=2, ¿cuánto vale |A∪B|?",
+          "opciones": [
+            {
+              "texto": "5",
+              "correcta": true,
+              "retroalimentacion": "Correcto: 4+3−2 = 5; la intersección se contó dos veces."
+            },
+            {
+              "texto": "7",
+              "correcta": false,
+              "retroalimentacion": "Eso sumaría dos veces los elementos comunes."
+            },
+            {
+              "texto": "2",
+              "correcta": false,
+              "retroalimentacion": "Ese es el tamaño de la intersección, no de la unión."
+            }
+          ]
+        },
+        {
+          "id": "aef-1041-u2-q2",
+          "enunciado": "Una relación de equivalencia debe ser…",
+          "opciones": [
+            {
+              "texto": "Reflexiva, simétrica y transitiva",
+              "correcta": true,
+              "retroalimentacion": "Correcto: esas tres propiedades definen la equivalencia y parten el conjunto en clases."
+            },
+            {
+              "texto": "Reflexiva, antisimétrica y transitiva",
+              "correcta": false,
+              "retroalimentacion": "Esa combinación describe un orden parcial, no una equivalencia."
+            },
+            {
+              "texto": "Solo simétrica y transitiva",
+              "correcta": false,
+              "retroalimentacion": "Sin reflexividad no garantiza que cada elemento esté en su clase."
+            }
+          ]
+        },
+        {
+          "id": "aef-1041-u2-q3",
+          "enunciado": "Una función exige que cada entrada tenga…",
+          "opciones": [
+            {
+              "texto": "Exactamente una salida",
+              "correcta": true,
+              "retroalimentacion": "Correcto: ni cero ni dos salidas para la misma entrada."
+            },
+            {
+              "texto": "Al menos una salida",
+              "correcta": false,
+              "retroalimentacion": "Con dos salidas ya no sería función."
+            },
+            {
+              "texto": "Una salida distinta de las demás",
+              "correcta": false,
+              "retroalimentacion": "Eso es inyectividad, una propiedad extra, no la definición."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "levin-discrete",
+        "unam-matematicas-discretas",
+        "khan-venn"
+      ],
+      "etiquetas": {
+        "objetivo": "oficial",
+        "temario": "oficial",
+        "resumen": "propio",
+        "aplicacion": "propio",
+        "ejemplo": "propio",
+        "ejercicios": "propio",
+        "preguntas": "propio"
+      }
+    },
+    {
+      "id": "3",
+      "titulo": "Lógica matemática",
+      "objetivo": "[Oficial, resumido] Analizar y resolver problemas computacionales con técnicas básicas de lógica e inducción matemática (competencia específica, p. 7).",
+      "resumen": "[Propio] Una proposición es verdadera o falsa; las conectivas ¬, ∧, ∨, →, ↔ combinan proposiciones y la tabla de verdad enumera todos los casos. Dos expresiones son equivalentes si coinciden en cada fila; una tautología es siempre verdadera y una contradicción siempre falsa. Los cuantificadores ∀ y ∃ extienden la lógica a predicados, y la inducción prueba afirmaciones para todo natural con un caso base y un paso inductivo.",
+      "estado": "borrador",
+      "fuenteId": "programa-aef-1041-tepic",
+      "paginas": [
+        4
+      ],
+      "paginasTexto": "4",
+      "subtemas": [
+        {
+          "id": "3.1",
+          "titulo": "Lógica proposicional"
+        },
+        {
+          "id": "3.1.1",
+          "titulo": "Proposiciones simples y compuestas"
+        },
+        {
+          "id": "3.1.2",
+          "titulo": "Tablas de verdad"
+        },
+        {
+          "id": "3.1.3",
+          "titulo": "Tautologías, contradicción y contingencia"
+        },
+        {
+          "id": "3.1.4",
+          "titulo": "Equivalencias lógicas"
+        },
+        {
+          "id": "3.1.5",
+          "titulo": "Reglas de inferencia"
+        },
+        {
+          "id": "3.1.6",
+          "titulo": "Argumentos válidos y no válidos"
+        },
+        {
+          "id": "3.1.7",
+          "titulo": "Demostración formal"
+        },
+        {
+          "id": "3.2",
+          "titulo": "Lógica de predicados"
+        },
+        {
+          "id": "3.2.1",
+          "titulo": "Cuantificadores"
+        },
+        {
+          "id": "3.2.2",
+          "titulo": "Representación y evaluación de predicados"
+        },
+        {
+          "id": "3.3",
+          "titulo": "Álgebra declarativa"
+        },
+        {
+          "id": "3.4",
+          "titulo": "Inducción matemática"
+        },
+        {
+          "id": "3.5",
+          "titulo": "Aplicaciones de la lógica matemática en la computación"
+        }
+      ],
+      "aplicacion": "[Propio] Condiciones de un programa, consultas con filtros, reglas de validación y demostración de que un algoritmo cumple su especificación.",
+      "ejemplo": {
+        "titulo": "Tabla de verdad: p → q equivale a ¬p ∨ q",
+        "etiqueta": "propio",
+        "enunciado": "Tabla de verdad: p → q equivale a ¬p ∨ q",
+        "pasos": [
+          "Filas en orden VV, VF, FV, FF. Columna p→q: V, F, V, V (solo es falsa con antecedente verdadero y consecuente falso). Columna ¬p: F, F, V, V. Columna ¬p∨q: V, F, V, V. Las columnas de p→q y ¬p∨q coinciden fila por fila, así que son lógicamente equivalentes; la herramienta de la materia genera esta tabla y detecta la equivalencia."
+        ],
+        "desarrollo": "Filas en orden VV, VF, FV, FF. Columna p→q: V, F, V, V (solo es falsa con antecedente verdadero y consecuente falso). Columna ¬p: F, F, V, V. Columna ¬p∨q: V, F, V, V. Las columnas de p→q y ¬p∨q coinciden fila por fila, así que son lógicamente equivalentes; la herramienta de la materia genera esta tabla y detecta la equivalencia.",
+        "verificacion": "p→q = VFVV y ¬p∨q = VFVV en filas VV,VF,FV,FF; coinciden en 4/4 filas ✔ (verificado también por verificar-casos-logica.py)."
+      },
+      "ejercicios": [
+        {
+          "id": "aef-1041-u3-e1",
+          "titulo": "Clasifica una expresión",
+          "enunciado": "Clasifica (p∧q) → p como tautología, contradicción o contingencia, con su tabla.",
+          "pista": "Revisa en qué filas el antecedente es verdadero.",
+          "solucion": "Filas VV,VF,FV,FF: p∧q = V,F,F,F; la implicación da V,V,V,V porque cuando el antecedente es falso la implicación es verdadera, y en VV el consecuente p es verdadero. Es tautología (4/4). ✔"
+        },
+        {
+          "id": "aef-1041-u3-e2",
+          "titulo": "Argumento válido o falacia",
+          "enunciado": "Decide si es válido: «Si llueve, el suelo se moja. El suelo está mojado. Luego llovió.»",
+          "pista": "Busca un contraejemplo: premisas verdaderas y conclusión falsa.",
+          "solucion": "No válido (afirmar el consecuente): con p=F (no llueve) y q=V (suelo mojado por otra causa), p→q es V y q es V, pero la conclusión p es F. La forma válida cercana es modus tollens: p→q, ¬q ⊢ ¬p. ✔"
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "aef-1041-u3-q1",
+          "enunciado": "p → q es falsa únicamente cuando…",
+          "opciones": [
+            {
+              "texto": "p es verdadera y q es falsa",
+              "correcta": true,
+              "retroalimentacion": "Correcto: es el único caso que rompe la promesa del condicional."
+            },
+            {
+              "texto": "p es falsa y q es verdadera",
+              "correcta": false,
+              "retroalimentacion": "Con antecedente falso la implicación es verdadera."
+            },
+            {
+              "texto": "Ambas son falsas",
+              "correcta": false,
+              "retroalimentacion": "FF da implicación verdadera."
+            }
+          ]
+        },
+        {
+          "id": "aef-1041-u3-q2",
+          "enunciado": "La negación de ∀x P(x) es…",
+          "opciones": [
+            {
+              "texto": "∃x ¬P(x)",
+              "correcta": true,
+              "retroalimentacion": "Correcto: basta un contraejemplo para negar el «para todo»."
+            },
+            {
+              "texto": "∀x ¬P(x)",
+              "correcta": false,
+              "retroalimentacion": "Eso afirma que ninguno cumple, más fuerte que negar el universal."
+            },
+            {
+              "texto": "∃x P(x)",
+              "correcta": false,
+              "retroalimentacion": "Eso no niega nada; es compatible con ∀x P(x)."
+            }
+          ]
+        },
+        {
+          "id": "aef-1041-u3-q3",
+          "enunciado": "En una prueba por inducción, el paso inductivo supone…",
+          "opciones": [
+            {
+              "texto": "Que vale para n y demuestra que vale para n+1",
+              "correcta": true,
+              "retroalimentacion": "Correcto: junto con el caso base cubre todos los naturales."
+            },
+            {
+              "texto": "Que vale para todo n de una vez",
+              "correcta": false,
+              "retroalimentacion": "Eso es justo lo que se quiere demostrar."
+            },
+            {
+              "texto": "Solo el caso base",
+              "correcta": false,
+              "retroalimentacion": "El caso base solo arranca la cadena; falta el eslabón general."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "levin-discrete",
+        "mit-6042j",
+        "khan-booleanos"
+      ],
+      "etiquetas": {
+        "objetivo": "oficial",
+        "temario": "oficial",
+        "resumen": "propio",
+        "aplicacion": "propio",
+        "ejemplo": "propio",
+        "ejercicios": "propio",
+        "preguntas": "propio"
+      }
+    },
+    {
+      "id": "4",
+      "titulo": "Álgebra booleana",
+      "objetivo": "[Oficial, resumido] Aplicar conceptos y propiedades del álgebra booleana para optimizar expresiones y diseñar circuitos básicos con compuertas (competencia específica, p. 8).",
+      "resumen": "[Propio] El álgebra booleana calcula con 0 y 1 usando AND (·), OR (+) y NOT (¬). Sus teoremas (distributiva, absorción, De Morgan) permiten simplificar una expresión sin cambiar su tabla de verdad: menos términos, menos compuertas, circuito más barato y rápido. Los minitérminos escriben una función desde las filas verdaderas de su tabla y los maxitérminos desde las falsas.",
+      "estado": "borrador",
+      "fuenteId": "programa-aef-1041-tepic",
+      "paginas": [
+        4
+      ],
+      "paginasTexto": "4",
+      "subtemas": [
+        {
+          "id": "4.1",
+          "titulo": "Teoremas y postulados"
+        },
+        {
+          "id": "4.2",
+          "titulo": "Optimización de expresiones booleanas"
+        },
+        {
+          "id": "4.3",
+          "titulo": "Aplicación del álgebra booleana"
+        },
+        {
+          "id": "4.3.1",
+          "titulo": "Mini y maxi términos"
+        },
+        {
+          "id": "4.3.2",
+          "titulo": "Representación de expresiones booleanas con circuitos lógicos"
+        }
+      ],
+      "aplicacion": "[Propio] Diseño de circuitos digitales, simplificación de condiciones en código y optimización de consultas con AND/OR/NOT.",
+      "ejemplo": {
+        "titulo": "Simplificar F = A·B + A·¬B",
+        "etiqueta": "propio",
+        "enunciado": "Simplificar F = A·B + A·¬B",
+        "pasos": [
+          "Paso 1, factor común (distributiva): F = A·(B + ¬B). Paso 2, complemento: B + ¬B = 1. Paso 3, identidad: F = A·1 = A. El circuito de dos AND, un NOT y un OR se reduce a un cable con la señal A."
+        ],
+        "desarrollo": "Paso 1, factor común (distributiva): F = A·(B + ¬B). Paso 2, complemento: B + ¬B = 1. Paso 3, identidad: F = A·1 = A. El circuito de dos AND, un NOT y un OR se reduce a un cable con la señal A.",
+        "verificacion": "Tabla filas AB = 00,01,10,11: F original = 0,0,1,1; columna A = 0,0,1,1. Coinciden en 4/4 filas ✔."
+      },
+      "ejercicios": [
+        {
+          "id": "aef-1041-u4-e1",
+          "titulo": "Absorción",
+          "enunciado": "Simplifica F = X + X·Y y comprueba con tabla de verdad.",
+          "pista": "Factoriza X: X·(1+Y).",
+          "solucion": "F = X·(1+Y) = X·1 = X. Tabla XY=00,01,10,11: F=0,0,1,1 = columna X ✔."
+        },
+        {
+          "id": "aef-1041-u4-e2",
+          "titulo": "Minitérminos",
+          "enunciado": "Escribe F(A,B)=Σm(1,3) como suma de minitérminos y simplifícala.",
+          "pista": "m1 = ¬A·B y m3 = A·B; busca factor común.",
+          "solucion": "F = ¬A·B + A·B = B·(¬A+A) = B. Filas verdaderas: 01 y 11, justo donde B=1 ✔."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "aef-1041-u4-q1",
+          "enunciado": "Por De Morgan, ¬(A·B) equivale a…",
+          "opciones": [
+            {
+              "texto": "¬A + ¬B",
+              "correcta": true,
+              "retroalimentacion": "Correcto: la negación reparte y cambia AND por OR."
+            },
+            {
+              "texto": "¬A · ¬B",
+              "correcta": false,
+              "retroalimentacion": "Falta cambiar la operación: AND pasa a OR."
+            },
+            {
+              "texto": "A + B",
+              "correcta": false,
+              "retroalimentacion": "Eso pierde las negaciones."
+            }
+          ]
+        },
+        {
+          "id": "aef-1041-u4-q2",
+          "enunciado": "A + ¬A vale siempre…",
+          "opciones": [
+            {
+              "texto": "1",
+              "correcta": true,
+              "retroalimentacion": "Correcto: es el postulado de complemento, una tautología."
+            },
+            {
+              "texto": "0",
+              "correcta": false,
+              "retroalimentacion": "Ese es A·¬A."
+            },
+            {
+              "texto": "A",
+              "correcta": false,
+              "retroalimentacion": "Solo valdría si A fuera siempre 1."
+            }
+          ]
+        },
+        {
+          "id": "aef-1041-u4-q3",
+          "enunciado": "Simplificar una expresión booleana busca…",
+          "opciones": [
+            {
+              "texto": "La misma tabla de verdad con menos términos/compuertas",
+              "correcta": true,
+              "retroalimentacion": "Correcto: misma función, circuito más simple."
+            },
+            {
+              "texto": "Cambiar las filas verdaderas",
+              "correcta": false,
+              "retroalimentacion": "Eso cambiaría la función, no la simplificaría."
+            },
+            {
+              "texto": "Eliminar todas las variables",
+              "correcta": false,
+              "retroalimentacion": "Solo si la función fuera constante."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "uc3m-electronica-digital",
+        "khan-booleanos"
+      ],
+      "etiquetas": {
+        "objetivo": "oficial",
+        "temario": "oficial",
+        "resumen": "propio",
+        "aplicacion": "propio",
+        "ejemplo": "propio",
+        "ejercicios": "propio",
+        "preguntas": "propio"
+      }
+    },
+    {
+      "id": "5",
+      "titulo": "Teoría de grafos",
+      "objetivo": "[Oficial, resumido] Aplicar los conceptos básicos de grafos a problemas computacionales de recorrido, búsqueda y ordenamiento (competencia específica, p. 9).",
+      "resumen": "[Propio] Un grafo modela objetos (vértices) y relaciones (aristas); puede representarse con matriz o listas de adyacencia, y la elección afecta memoria y velocidad. Recorrerlo a lo ancho (BFS) explora por capas y en profundidad (DFS) sigue un camino hasta el fondo; con pesos, el camino más corto se busca comparando costos acumulados, no número de aristas.",
+      "estado": "borrador",
+      "fuenteId": "programa-aef-1041-tepic",
+      "paginas": [
+        4,
+        5
+      ],
+      "paginasTexto": "4-5",
+      "subtemas": [
+        {
+          "id": "5.1",
+          "titulo": "Elementos, características y componentes de los grafos"
+        },
+        {
+          "id": "5.1.1",
+          "titulo": "Tipos de grafos"
+        },
+        {
+          "id": "5.2",
+          "titulo": "Representación de los grafos"
+        },
+        {
+          "id": "5.2.1",
+          "titulo": "Representación matemática"
+        },
+        {
+          "id": "5.2.2",
+          "titulo": "Representación computacional"
+        },
+        {
+          "id": "5.3",
+          "titulo": "Algoritmos de recorrido y búsqueda"
+        },
+        {
+          "id": "5.3.1",
+          "titulo": "El camino más corto"
+        },
+        {
+          "id": "5.3.2",
+          "titulo": "Búsqueda a lo ancho"
+        },
+        {
+          "id": "5.3.3",
+          "titulo": "Búsqueda en profundidad"
+        }
+      ],
+      "aplicacion": "[Propio] Redes de computadoras, rutas en mapas, dependencias entre tareas, redes sociales y recomendación.",
+      "ejemplo": {
+        "titulo": "Camino más corto y recorridos en un grafo con pesos",
+        "etiqueta": "propio",
+        "enunciado": "Camino más corto y recorridos en un grafo con pesos",
+        "pasos": [
+          "Grafo no dirigido: A–B peso 2, A–C peso 5, B–C peso 1, B–D peso 4, C–D peso 1. Candidatos A→D: A–B–D = 2+4 = 6; A–C–D = 5+1 = 6; A–B–C–D = 2+1+1 = 4. El camino más corto es A–B–C–D con costo 4, aunque usa más aristas. Sin pesos, BFS desde A (vecinos en orden alfabético) visita A, B, C, D por capas; DFS desde A sigue A–B–C–D antes de retroceder."
+        ],
+        "desarrollo": "Grafo no dirigido: A–B peso 2, A–C peso 5, B–C peso 1, B–D peso 4, C–D peso 1. Candidatos A→D: A–B–D = 2+4 = 6; A–C–D = 5+1 = 6; A–B–C–D = 2+1+1 = 4. El camino más corto es A–B–C–D con costo 4, aunque usa más aristas. Sin pesos, BFS desde A (vecinos en orden alfabético) visita A, B, C, D por capas; DFS desde A sigue A–B–C–D antes de retroceder.",
+        "verificacion": "Costos recalculados: 6, 6 y 4; el mínimo es 4 ✔. Grados: A=2, B=3, C=3, D=2; suma 10 = 2·5 aristas ✔."
+      },
+      "ejercicios": [
+        {
+          "id": "aef-1041-u5-e1",
+          "titulo": "Suma de grados",
+          "enunciado": "En un grafo simple con grados 3, 3, 2, 2, 2, ¿cuántas aristas hay? ¿Es posible ese grafo?",
+          "pista": "Cada arista aporta 2 a la suma de grados.",
+          "solucion": "Suma = 12, aristas = 12/2 = 6. Es posible en conteo (suma par); un ejemplo: ciclo de 5 vértices más una cuerda entre dos vértices no adyacentes da grados 3,3,2,2,2 ✔."
+        },
+        {
+          "id": "aef-1041-u5-e2",
+          "titulo": "BFS paso a paso",
+          "enunciado": "Grafo: A conectado con B y C; B con D; C con D y E. Da el orden BFS desde A con vecinos alfabéticos y la distancia (en aristas) a E.",
+          "pista": "BFS usa una cola: entra primero quien se descubre primero.",
+          "solucion": "Orden: A, B, C, D, E. Cola: A → descubre B,C → B descubre D → C descubre E (D ya descubierto). Distancia A→E = 2 aristas (A–C–E) ✔."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "aef-1041-u5-q1",
+          "enunciado": "En todo grafo, la suma de los grados es…",
+          "opciones": [
+            {
+              "texto": "El doble del número de aristas",
+              "correcta": true,
+              "retroalimentacion": "Correcto: cada arista suma 1 al grado de dos vértices."
+            },
+            {
+              "texto": "Igual al número de vértices",
+              "correcta": false,
+              "retroalimentacion": "No hay tal igualdad en general."
+            },
+            {
+              "texto": "Siempre impar",
+              "correcta": false,
+              "retroalimentacion": "Es siempre par, por ser el doble de un entero."
+            }
+          ]
+        },
+        {
+          "id": "aef-1041-u5-q2",
+          "enunciado": "BFS (a lo ancho) encuentra primero…",
+          "opciones": [
+            {
+              "texto": "Los vértices por capas de distancia en aristas",
+              "correcta": true,
+              "retroalimentacion": "Correcto: por eso da caminos más cortos sin pesos."
+            },
+            {
+              "texto": "Un camino completo hasta el fondo",
+              "correcta": false,
+              "retroalimentacion": "Eso describe DFS, en profundidad."
+            },
+            {
+              "texto": "El camino de menor peso siempre",
+              "correcta": false,
+              "retroalimentacion": "Con pesos hace falta comparar costos, no solo capas."
+            }
+          ]
+        },
+        {
+          "id": "aef-1041-u5-q3",
+          "enunciado": "Un lazo (arista de un vértice a sí mismo) aporta a su grado…",
+          "opciones": [
+            {
+              "texto": "2",
+              "correcta": true,
+              "retroalimentacion": "Correcto: sus dos extremos caen en el mismo vértice."
+            },
+            {
+              "texto": "1",
+              "correcta": false,
+              "retroalimentacion": "Contaría solo un extremo."
+            },
+            {
+              "texto": "0",
+              "correcta": false,
+              "retroalimentacion": "Sí cuenta en el grado."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "visualgo",
+        "levin-discrete",
+        "mit-6042j",
+        "urjc-discreta-algebra"
+      ],
+      "etiquetas": {
+        "objetivo": "oficial",
+        "temario": "oficial",
+        "resumen": "propio",
+        "aplicacion": "propio",
+        "ejemplo": "propio",
+        "ejercicios": "propio",
+        "preguntas": "propio"
+      }
+    },
+    {
+      "id": "6",
+      "titulo": "Árboles y redes",
+      "objetivo": "[Oficial, resumido] Aplicar la organización y relación entre datos mediante ordenamiento para resolver problemas de programación matemática que usan redes (competencia específica, p. 10).",
+      "resumen": "[Propio] Un árbol es un grafo conexo sin ciclos: con n nodos tiene n−1 aristas y un único camino entre cada par. Recorrerlo en preorden, inorden o postorden cambia el orden de visita; en un árbol binario de búsqueda el inorden entrega los valores ordenados. En redes con capacidades, el flujo máximo de una fuente a un sumidero iguala la capacidad del corte mínimo [Oficial: teoremas de flujo máximo/mínimo, 6.3.1–6.3.2].",
+      "estado": "borrador",
+      "fuenteId": "programa-aef-1041-tepic",
+      "paginas": [
+        5
+      ],
+      "paginasTexto": "5",
+      "subtemas": [
+        {
+          "id": "6.1",
+          "titulo": "Árboles"
+        },
+        {
+          "id": "6.1.1",
+          "titulo": "Componentes y propiedades"
+        },
+        {
+          "id": "6.1.2",
+          "titulo": "Clasificación por altura y número de nodos"
+        },
+        {
+          "id": "6.2",
+          "titulo": "Árboles con peso"
+        },
+        {
+          "id": "6.2.1",
+          "titulo": "Recorrido de un árbol"
+        },
+        {
+          "id": "6.3",
+          "titulo": "Redes"
+        },
+        {
+          "id": "6.3.1",
+          "titulo": "Teorema de flujo máximo"
+        },
+        {
+          "id": "6.3.2",
+          "titulo": "Teorema de flujo mínimo"
+        },
+        {
+          "id": "6.3.3",
+          "titulo": "Pareos y redes de Petri"
+        }
+      ],
+      "aplicacion": "[Propio] Sistemas de archivos, índices de bases de datos, compresión (Huffman consta en actividades, p. 10, sin numeración de subtema), rutas y capacidad de enlaces de red.",
+      "ejemplo": {
+        "titulo": "Árbol binario de búsqueda y sus recorridos",
+        "etiqueta": "propio",
+        "enunciado": "Árbol binario de búsqueda y sus recorridos",
+        "pasos": [
+          "Inserta en un ABB, en orden: 8, 3, 10, 1, 6. Raíz 8; 3 a la izquierda y 10 a la derecha; 1 a la izquierda de 3; 6 a la derecha de 3. Preorden (raíz, izq., der.): 8, 3, 1, 6, 10. Inorden (izq., raíz, der.): 1, 3, 6, 8, 10. Postorden (izq., der., raíz): 1, 6, 3, 10, 8. Altura: 2 aristas (3 niveles) con la convención raíz en nivel 0; hojas: 1, 6 y 10."
+        ],
+        "desarrollo": "Inserta en un ABB, en orden: 8, 3, 10, 1, 6. Raíz 8; 3 a la izquierda y 10 a la derecha; 1 a la izquierda de 3; 6 a la derecha de 3. Preorden (raíz, izq., der.): 8, 3, 1, 6, 10. Inorden (izq., raíz, der.): 1, 3, 6, 8, 10. Postorden (izq., der., raíz): 1, 6, 3, 10, 8. Altura: 2 aristas (3 niveles) con la convención raíz en nivel 0; hojas: 1, 6 y 10.",
+        "verificacion": "El inorden 1,3,6,8,10 está ordenado, como debe pasar en un ABB ✔. Nodos 5, aristas 4 = 5−1 ✔."
+      },
+      "ejercicios": [
+        {
+          "id": "aef-1041-u6-e1",
+          "titulo": "Árbol de expansión mínima (Kruskal)",
+          "enunciado": "Triángulo A–B peso 1, B–C peso 2, A–C peso 4, más D unido con C–D peso 3 y B–D peso 5. Halla el MST con Kruskal.",
+          "pista": "Ordena aristas por peso y acepta las que no formen ciclo.",
+          "solucion": "Orden: AB(1) sí, BC(2) sí, CD(3) sí; ya hay 3 aristas para 4 nodos y se detiene. MST = {AB, BC, CD}, peso total 1+2+3 = 6 ✔."
+        },
+        {
+          "id": "aef-1041-u6-e2",
+          "titulo": "Flujo máximo y corte mínimo",
+          "enunciado": "Red: s→a capacidad 3, s→b 2, a→t 2, b→t 3, a→b 1. Halla el flujo máximo de s a t y un corte mínimo.",
+          "pista": "Acota por la salida de s y por la entrada a t, y exhibe un flujo que alcance la cota.",
+          "solucion": "Salida de s = 5 y entrada a t = 5, así el flujo ≤ 5. Flujo que lo alcanza: s→a 3 (2 directos a t y 1 vía a→b), s→b 2, b→t 3, a→t 2: total 5. Corte {s,a,b}|{t} capacidad 2+3 = 5 = flujo máximo ✔."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "aef-1041-u6-q1",
+          "enunciado": "Un árbol con 12 nodos tiene…",
+          "opciones": [
+            {
+              "texto": "11 aristas",
+              "correcta": true,
+              "retroalimentacion": "Correcto: en un árbol, aristas = nodos − 1."
+            },
+            {
+              "texto": "12 aristas",
+              "correcta": false,
+              "retroalimentacion": "Con 12 aristas y 12 nodos ya habría un ciclo."
+            },
+            {
+              "texto": "Depende de la altura",
+              "correcta": false,
+              "retroalimentacion": "La relación n−1 no depende de la forma."
+            }
+          ]
+        },
+        {
+          "id": "aef-1041-u6-q2",
+          "enunciado": "El inorden de un árbol binario de búsqueda entrega…",
+          "opciones": [
+            {
+              "texto": "Los valores en orden creciente",
+              "correcta": true,
+              "retroalimentacion": "Correcto: izquierda < raíz < derecha en cada nodo."
+            },
+            {
+              "texto": "La raíz primero",
+              "correcta": false,
+              "retroalimentacion": "Eso es el preorden."
+            },
+            {
+              "texto": "Las hojas primero",
+              "correcta": false,
+              "retroalimentacion": "Ningún recorrido estándar hace eso en general."
+            }
+          ]
+        },
+        {
+          "id": "aef-1041-u6-q3",
+          "enunciado": "El flujo máximo en una red es igual a…",
+          "opciones": [
+            {
+              "texto": "La capacidad del corte mínimo s–t",
+              "correcta": true,
+              "retroalimentacion": "Correcto: es el teorema flujo máximo–corte mínimo (6.3.1–6.3.2)."
+            },
+            {
+              "texto": "La suma de todas las capacidades",
+              "correcta": false,
+              "retroalimentacion": "Esa suma sobrecuenta aristas internas."
+            },
+            {
+              "texto": "La capacidad de la arista mayor",
+              "correcta": false,
+              "retroalimentacion": "Varias aristas en paralelo pueden sumar más."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "visualgo",
+        "mit-6042j",
+        "levin-discrete",
+        "urjc-discreta-algebra"
+      ],
+      "etiquetas": {
+        "objetivo": "oficial",
+        "temario": "oficial",
+        "resumen": "propio",
+        "aplicacion": "propio",
+        "ejemplo": "propio",
+        "ejercicios": "propio",
+        "preguntas": "propio"
+      }
+    }
+  ],
+  "recursos": [
+    {
+      "id": "mit-6042j",
+      "url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/pages/syllabus/",
+      "titulo": "Mathematics for Computer Science 6.042J — Syllabus (Spring 2015)",
+      "autor": "MIT OpenCourseWare (MIT)",
+      "idioma": "en",
+      "tipo": "curso",
+      "unidadIds": [
+        "2",
+        "3",
+        "5",
+        "6"
+      ],
+      "seccion": "Conjuntos/funciones, notación lógica y relaciones, grafos y árboles (resultados de aprendizaje 1 y 5)",
+      "minuto": null,
+      "acceso": "Materiales abiertos sin inscripción; sin crédito ni certificado OCW",
+      "costo": "gratis",
+      "licencia": "CC BY-NC-SA (materiales OCW; verificar marcas de terceros)",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado-pagina-abierta"
+    },
+    {
+      "id": "levin-discrete",
+      "url": "https://discrete.openmathbooks.org/dmoi4.html",
+      "titulo": "Discrete Mathematics: An Open Introduction, 4th edition (página del autor)",
+      "autor": "Oscar Levin, University of Northern Colorado",
+      "idioma": "en",
+      "tipo": "libro",
+      "unidadIds": [
+        "2",
+        "3",
+        "5",
+        "6"
+      ],
+      "seccion": "Lógica, conjuntos, funciones y relaciones, teoría de grafos; >750 ejercicios, muchos interactivos",
+      "minuto": null,
+      "acceso": "Ebook y PDF gratis; Runestone gratis (registro solo para asignar/calificar); impresión de pago opcional",
+      "costo": "gratis en línea/PDF",
+      "licencia": "CC BY-NC-SA 4.0",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado-pagina-del-autor-ebook-200-sin-texto-extraible",
+      "urlOriginal": "http://discrete.openmathbooks.org/dmoi4.html"
+    },
+    {
+      "id": "urjc-discreta-algebra",
+      "url": "https://burjcdigital.urjc.es/items/a0fc4195-7ba7-439e-ae27-1cc862f275a2",
+      "titulo": "Matemáticas Discreta y Álgebra. Teoría y práctica por y para la computación y la ciberseguridad",
+      "autor": "Victoria Ruiz-Parrado, Joaquín Arias y Marina Cuesta — Universidad Rey Juan Carlos (BURJC)",
+      "idioma": "es",
+      "tipo": "libro",
+      "unidadIds": [
+        "5",
+        "6"
+      ],
+      "seccion": "Aritmética modular, combinatoria y teoría de grafos (resumen de la ficha)",
+      "minuto": null,
+      "acceso": "Ficha pública del repositorio; descargar solo desde el repositorio",
+      "costo": "gratis en repositorio",
+      "licencia": "CC BY-SA 4.0 según portada [Pendiente: confirmar en el PDF del repositorio]",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado-ficha-no-cubre-logica-conjuntos-booleana"
+    },
+    {
+      "id": "khan-binario",
+      "url": "https://es.khanacademy.org/computing/ap-computer-science-principles/x2d2f703b37b450a3:digital-information",
+      "titulo": "Información digital — Números binarios",
+      "autor": "Khan Academy en español",
+      "idioma": "es",
+      "tipo": "clase",
+      "unidadIds": [
+        "1"
+      ],
+      "seccion": "Sección «Números binarios»: artículo, video, conversión decimal→binario y práctica",
+      "minuto": null,
+      "acceso": "Lecciones y práctica abiertas; cuenta gratuita opcional",
+      "costo": "gratis",
+      "licencia": "No consta licencia por lección en la página; solo enlazar",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado-unidad-abierta"
+    },
+    {
+      "id": "khan-booleanos",
+      "url": "https://es.khanacademy.org/computing/ap-computer-science-principles/programming-101/boolean-logic/a/compound-booleans-with-logical-operators",
+      "titulo": "Booleanos compuestos con operadores lógicos",
+      "autor": "Khan Academy en español",
+      "idioma": "es",
+      "tipo": "clase",
+      "unidadIds": [
+        "4",
+        "3"
+      ],
+      "seccion": "Operadores OR, AND, NOT y su relación con compuertas (puente aplicado, no lógica formal)",
+      "minuto": null,
+      "acceso": "Abierto; cuenta gratuita opcional",
+      "costo": "gratis",
+      "licencia": "No consta en la página; solo enlazar",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado-articulo-abierto-sustituto-aplicado"
+    },
+    {
+      "id": "uc3m-electronica-digital",
+      "url": "https://ocw.uc3m.es/mod/page/view.php?id=1902&lang=es",
+      "titulo": "Electrónica Digital — Guía de aprendizaje (OCW UC3M)",
+      "autor": "Universidad Carlos III de Madrid, OCW",
+      "idioma": "es",
+      "tipo": "curso",
+      "unidadIds": [
+        "1",
+        "4"
+      ],
+      "seccion": "Tema 1 Representación de la información; Tema 2 Álgebra de Boole y puertas lógicas; ejercicios EP1",
+      "minuto": null,
+      "acceso": "Guía OCW pública con materiales enlazados",
+      "costo": "gratis (OCW)",
+      "licencia": "No consta licencia en la guía; solo enlazar",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado-guia-abierta"
+    },
+    {
+      "id": "unam-matematicas-discretas",
+      "url": "https://www.docenciadigital.unam.mx/material/6193/matematicas-discretas",
+      "titulo": "Matemáticas discretas (ficha Docencia Digital)",
+      "autor": "Sistema de Universidad Abierta, Facultad de Contaduría y Administración, UNAM",
+      "idioma": "es",
+      "tipo": "apuntes",
+      "unidadIds": [
+        "2",
+        "5",
+        "6"
+      ],
+      "seccion": "Descripción: conjuntos, relaciones y funciones, algoritmos en grafos, inducción y recursión",
+      "minuto": null,
+      "acceso": "[Pendiente] Ficha pública; el texto recuperado no expone enlace final ni licencia",
+      "costo": "sin precio ni registro indicado en la ficha",
+      "licencia": "No consta [Pendiente]",
+      "consulta": "2026-12-12",
+      "estado": "pendiente",
+      "estadoVerificacion": "parcial-ficha-verificada-destino-final-pendiente"
+    },
+    {
+      "id": "visualgo",
+      "url": "https://visualgo.net/en",
+      "titulo": "VisuAlgo — visualising data structures and algorithms through animation",
+      "autor": "Steven Halim, School of Computing, National University of Singapore",
+      "idioma": "en",
+      "tipo": "practica",
+      "unidadIds": [
+        "5",
+        "6"
+      ],
+      "seccion": "Graph DS, DFS/BFS, MST (Prim/Kruskal), SSSP (Dijkstra), entrada propia y quiz en modo entrenamiento",
+      "minuto": null,
+      "acceso": "Uso web sin costo; cuenta opcional",
+      "costo": "gratis",
+      "licencia": "Términos propios: citar URL, no alojar copia; no es CC",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado-portada-y-terminos"
+    },
+    {
+      "id": "khan-venn",
+      "url": "https://es.khanacademy.org/kmap/applications-probability-d/xb1800db197c1b372:probability-combinatorics/xb1800db197c1b372:venn-diagrams-addition-rule/v/addition-rule-for-probability",
+      "titulo": "La regla de la suma de probabilidades (diagramas de Venn)",
+      "autor": "Khan Academy en español",
+      "idioma": "es",
+      "tipo": "clase",
+      "unidadIds": [
+        "2"
+      ],
+      "seccion": "Diagramas de Venn en contexto de probabilidad (sustituto parcial de conjuntos)",
+      "minuto": null,
+      "acceso": "Abierto; cuenta gratuita opcional",
+      "costo": "gratis",
+      "licencia": "No consta en la página; solo enlazar",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado-sustituto-parcial"
+    }
+  ],
+  "herramienta": {
+    "titulo": "Generador de tablas de verdad y detector de equivalencias",
+    "estado": "borrador",
+    "ejemploPrecargado": "p → q frente a ¬p ∨ q",
+    "estadoOriginal": "especificada-sin-implementar"
+  }
+}

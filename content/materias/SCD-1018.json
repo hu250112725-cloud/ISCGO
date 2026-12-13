@@ -1,0 +1,891 @@
+{
+  "clave": "SCD-1018",
+  "nombre": "Principios Eléctricos y Aplicaciones Digitales",
+  "semestre": 4,
+  "creditos": 5,
+  "satca": "2-3-5",
+  "estado": "borrador",
+  "competencias": [
+    "Comprende y aplica las herramientas básicas de análisis de los sistemas analógicos y digitales para resolver problemas del ámbito computacional (§4, p. 5).",
+    "Solucionar problemas de circuitos eléctricos calculando parámetros con leyes y teoremas; manejar instrumentos de medición (§7, p. 7).",
+    "Identificar características de dispositivos electrónicos con la hoja de especificaciones; simular circuitos analógicos (§7, p. 7).",
+    "Aplicar técnicas de simplificación para circuitos de mínimo costo; diseñar, armar y probar combinacionales y secuenciales SSI/MSI (§7, p. 8).",
+    "Comprender la conversión A/D y D/A y su impacto en una computadora (§7, p. 8)."
+  ],
+  "previos": [
+    "Fenómenos físicos; leyes y principios de electricidad y magnetismo (§5, p. 5).",
+    "Límite y derivada de funciones de una variable (§5, p. 5).",
+    "Matrices y sistemas de ecuaciones; espacios vectoriales y transformaciones lineales (§5, p. 5).",
+    "Estructuras matemáticas discretas (§5, p. 5)."
+  ],
+  "pendientes": [
+    "Revisión cruzada de Dot; ninguna unidad revisada.",
+    "Programa TSJ/TecMM y versión posterior a mayo 2016 no localizados.",
+    "Manual abierto en español de analógica (diodos/BJT/tiristores/op-amp) y de secuenciales/D-A con licencia clara no localizado.",
+    "Verificar en navegador en vivo: editor de Falstad sin registro, editor de CircuitVerse sin cuenta, interacción PhET y ficha principal del curso UAB.",
+    "Cerrar licencias señaladas y revalidar enlaces en sesión privada antes del PR."
+  ],
+  "alias": [
+    "Principios electrónicos y aplicaciones digitales (uso en campus, no oficial)"
+  ],
+  "fuentes": [
+    {
+      "id": "programa-iguala",
+      "url": "https://iguala.tecnm.mx/pdf/sistemas/semestre4/principios.pdf",
+      "institucion": "TecNM Iguala (programa ©TecNM mayo 2016)",
+      "version": "mayo 2016",
+      "paginas": [
+        1,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "paginasTexto": "10 pp.; §1 p. 1, temario §6 pp. 5–6, competencias §7 pp. 7–8, prácticas §8 p. 9",
+      "consulta": "2026-12-12",
+      "tipo": "programa oficial",
+      "estadoVerificacion": "verificado dentro del PDF"
+    },
+    {
+      "id": "programa-tepic",
+      "url": "https://st03.tepic.tecnm.mx/files/asignaturas/SCD-1018_Principios_Electricos_y_Aplicaciones_Digitales.pdf",
+      "institucion": "TecNM Tepic",
+      "version": "mayo 2016",
+      "paginas": [],
+      "paginasTexto": "Copia idéntica byte a byte de la de Iguala",
+      "consulta": "2026-12-12",
+      "tipo": "programa oficial corroborante",
+      "estadoVerificacion": "verificado"
+    },
+    {
+      "id": "indice-tepic",
+      "url": "https://www.tepic.tecnm.mx/ofertaeducativa/licenciatura/ingenieria-en-sistemas-computacionales",
+      "institucion": "TecNM Tepic, índice ISC ISIC-2010-224",
+      "version": "consulta 2026-12-12",
+      "paginas": [
+        2,
+        3,
+        4,
+        5,
+        1018
+      ],
+      "paginasTexto": "Tabla: SCD-1018, 2-3-5, semestre 4",
+      "consulta": "2026-12-12",
+      "tipo": "índice institucional",
+      "estadoVerificacion": "verificado"
+    }
+  ],
+  "unidades": [
+    {
+      "id": "1",
+      "titulo": "Fundamentos de circuitos eléctricos",
+      "objetivo": "[Oficial] Solucionar problemas de circuitos eléctricos calculando parámetros con leyes y teoremas, y manejar instrumentos y equipos de medición eléctricos (§7, p. 7).",
+      "resumen": "[Propio] Un circuito es un lazo cerrado por donde circula corriente: en corriente directa (CD) el sentido es constante y en alterna (CA) se invierte periódicamente. Los elementos activos entregan energía (fuentes) y los pasivos la almacenan o disipan (resistor, capacitor, inductor). Tres herramientas resuelven casi todo el análisis básico: la ley de Ohm (V = I·R), la ley de corrientes de Kirchhoff (en un nodo, lo que entra sale) y la ley de voltajes de Kirchhoff (en una malla, la suma de caídas iguala a la fuente). Con ellas se reducen arreglos serie/paralelo, se aplica Thévenin/Norton para simplificar redes y se analiza el RLC, donde capacitor e inductor intercambian energía y aparece la resonancia. Medir bien importa tanto como calcular: el voltaje se mide en paralelo y la corriente en serie, siempre con el instrumento en el rango adecuado y solo en laboratorio supervisado.",
+      "estado": "borrador",
+      "fuenteId": "programa-iguala",
+      "paginas": [
+        5,
+        6,
+        7
+      ],
+      "paginasTexto": "Temario §6 p. 5; competencias §7 p. 7",
+      "subtemas": [
+        {
+          "id": "1.1",
+          "titulo": "Concepto de corriente alterna y corriente directa y su generación"
+        },
+        {
+          "id": "1.1.1",
+          "titulo": "Diferencia entre elementos activos y pasivos"
+        },
+        {
+          "id": "1.2",
+          "titulo": "Dispositivos pasivos"
+        },
+        {
+          "id": "1.2.1",
+          "titulo": "Características de elementos pasivos"
+        },
+        {
+          "id": "1.2.2",
+          "titulo": "Análisis de circuitos eléctricos utilizando teoremas y leyes"
+        },
+        {
+          "id": "1.2.3",
+          "titulo": "Análisis de circuitos RLC"
+        },
+        {
+          "id": "1.2.4",
+          "titulo": "Uso de instrumentos de medición para comprobar parámetros eléctricos"
+        },
+        {
+          "id": "1.2.5",
+          "titulo": "Especificaciones de los conductores eléctricos de baja tensión y sus aplicaciones"
+        }
+      ],
+      "aplicacion": "[Propio] Todo hardware que programarás se alimenta de una fuente y consume corriente: dimensionar una resistencia limitadora, estimar el consumo de un sensor o entender por qué un cable largo cae voltaje usa exactamente Ohm y Kirchhoff.",
+      "ejemplo": {
+        "titulo": "Serie con un paralelo: Ohm y Kirchhoff",
+        "etiqueta": "propio",
+        "enunciado": "Una fuente de 12 V alimenta R1 = 100 Ω en serie con el paralelo de R2 = 200 Ω y R3 = 200 Ω. Calcula la corriente total, el voltaje en el paralelo, la corriente de cada rama y la potencia entregada. Supuestos: fuente ideal, resistores ideales, CD en régimen permanente.",
+        "pasos": [
+          "Paralelo: 1/Req = 1/200 + 1/200 = 1/100, así que Req = 100 Ω.",
+          "Resistencia total: 100 + 100 = 200 Ω. Corriente total I = 12 V / 200 Ω = 0.060 A = 60 mA.",
+          "Caída en R1: V = 0.060 × 100 = 6 V. Por Kirchhoff de voltajes, al paralelo le quedan 12 − 6 = 6 V.",
+          "Cada rama: 6 V / 200 Ω = 30 mA. Potencia de la fuente: P = 12 V × 0.060 A = 0.72 W."
+        ],
+        "pruebaEscritorio": [
+          "KCL en el nodo del paralelo: entran 60 mA y salen 30 + 30 = 60 mA. KVL en la malla: 6 + 6 = 12 V. Potencias disipadas: R1 0.36 W, R2 y R3 0.18 W cada una; suma 0.72 W, igual a la entregada."
+        ]
+      },
+      "ejercicios": [
+        {
+          "id": "ej-1-1",
+          "titulo": "Resonancia serie RLC",
+          "enunciado": "Un circuito RLC serie tiene L = 10 mH y C = 100 nF. Calcula su frecuencia de resonancia. Supuesto: componentes ideales.",
+          "pista": "En resonancia XL = XC, es decir ωL = 1/(ωC).",
+          "solucion": "f0 = 1/(2π√(LC)) = 1/(2π√(0.010 × 100×10⁻⁹)) = 1/(2π√(10⁻⁹)) ≈ 5 033 Hz ≈ 5.03 kHz. A esa frecuencia las reactancias se cancelan y la impedancia es solo la resistencia."
+        },
+        {
+          "id": "ej-1-2",
+          "titulo": "Divisor de voltaje",
+          "enunciado": "Una fuente de 9 V se conecta a 3 kΩ y 6 kΩ en serie. ¿Qué voltaje hay sobre la resistencia de 6 kΩ y qué corriente circula?",
+          "pista": "La corriente es la misma en serie; luego aplica Ohm a cada resistor.",
+          "solucion": "I = 9 V / 9 kΩ = 1 mA. V(6 kΩ) = 0.001 × 6000 = 6 V (y 3 V sobre la de 3 kΩ; 3 + 6 = 9 V, KVL)."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "pr-1-1",
+          "enunciado": "¿Cuál de estos es un elemento activo?",
+          "opciones": [
+            {
+              "texto": "Un resistor de 100 Ω",
+              "correcta": false,
+              "retroalimentacion": "El resistor disipa energía: es pasivo."
+            },
+            {
+              "texto": "Una fuente de 5 V",
+              "correcta": true,
+              "retroalimentacion": "La fuente entrega energía al circuito: es el elemento activo típico."
+            },
+            {
+              "texto": "Un capacitor descargado",
+              "correcta": false,
+              "retroalimentacion": "El capacitor almacena energía, no la genera: es pasivo."
+            }
+          ]
+        },
+        {
+          "id": "pr-1-2",
+          "enunciado": "En un nodo entran 60 mA y salen por una rama 25 mA. ¿Cuánto sale por la otra rama?",
+          "opciones": [
+            {
+              "texto": "85 mA",
+              "correcta": false,
+              "retroalimentacion": "Eso sumaría corrientes; la ley de corrientes exige balance, no suma."
+            },
+            {
+              "texto": "35 mA",
+              "correcta": true,
+              "retroalimentacion": "Por KCL, lo que entra iguala a lo que sale: 60 − 25 = 35 mA."
+            },
+            {
+              "texto": "60 mA",
+              "correcta": false,
+              "retroalimentacion": "Solo sería así si la otra rama llevara 0 mA."
+            }
+          ]
+        },
+        {
+          "id": "pr-1-3",
+          "enunciado": "Para medir la corriente de una rama con un multímetro, el instrumento se conecta…",
+          "opciones": [
+            {
+              "texto": "En paralelo con la rama",
+              "correcta": false,
+              "retroalimentacion": "En paralelo se mide voltaje; un amperímetro en paralelo casi cortocircuita la rama."
+            },
+            {
+              "texto": "En serie con la rama",
+              "correcta": true,
+              "retroalimentacion": "La corriente medida debe pasar por el instrumento: conexión en serie, en laboratorio supervisado y rango adecuado."
+            },
+            {
+              "texto": "Entre la rama y tierra siempre",
+              "correcta": false,
+              "retroalimentacion": "No: depende del circuito; la regla es serie para corriente, paralelo para voltaje."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "khan-kirchhoff",
+        "openstax-fisica2",
+        "phet-circuitos",
+        "falstad"
+      ]
+    },
+    {
+      "id": "2",
+      "titulo": "Electrónica analógica",
+      "objetivo": "[Oficial] Identificar las características de los dispositivos electrónicos con la hoja de especificaciones y simular circuitos analógicos (§7, p. 7).",
+      "resumen": "[Propio] Dopar silicio con impurezas crea material tipo N (electrones libres) y tipo P (huecos); su unión forma el diodo, que conduce en un sentido con una caída típica (unos 0.7 V en silicio, más en un LED según su color) y bloquea en el otro, salvo el Zener, que aprovecha la ruptura inversa controlada para regular. El transistor bipolar (BJT) usa una pequeña corriente de base para controlar una mayor de colector (Ic ≈ β·Ib en zona activa), lo que permite amplificar o conmutar cargas desde una señal débil. Los tiristores (SCR, DIAC, TRIAC) son interruptores que se disparan y quedan enganchados hasta que la corriente cae, útiles en control de potencia. El amplificador operacional, con realimentación negativa, se analiza con dos reglas de oro (entradas sin corriente y voltajes de entrada casi iguales) para construir amplificadores, sumadores y comparadores. La unidad cierra armando una fuente de voltaje a partir de un diseño, práctica de laboratorio supervisado.",
+      "estado": "borrador",
+      "fuenteId": "programa-iguala",
+      "paginas": [
+        5,
+        6,
+        7
+      ],
+      "paginasTexto": "Temario §6 pp. 5–6; competencias §7 p. 7",
+      "subtemas": [
+        {
+          "id": "2.1",
+          "titulo": "Dispositivos activos"
+        },
+        {
+          "id": "2.1.1",
+          "titulo": "Materiales semiconductores tipo N y tipo P"
+        },
+        {
+          "id": "2.1.2",
+          "titulo": "Dispositivos semiconductores"
+        },
+        {
+          "id": "2.1.2.1",
+          "titulo": "Diodos (LED, rectificadores, Zener) [impreso 1.3.2.1]"
+        },
+        {
+          "id": "2.1.3",
+          "titulo": "Transistores bipolares (BJT)"
+        },
+        {
+          "id": "2.1.4",
+          "titulo": "Tiristores (SCR, DIAC, TRIAC)"
+        },
+        {
+          "id": "2.2",
+          "titulo": "Amplificadores operacionales"
+        },
+        {
+          "id": "2.3",
+          "titulo": "Armar una fuente de voltaje en base a un diseño propuesto"
+        }
+      ],
+      "aplicacion": "[Propio] Un pin de microcontrolador entrega miliamperios: para encender un LED, mover un relevador o leer un sensor se usan la resistencia limitadora, el BJT como interruptor y el op-amp como acondicionador de señal.",
+      "ejemplo": {
+        "titulo": "Resistencia limitadora para un LED",
+        "etiqueta": "propio",
+        "enunciado": "Se quiere encender un LED rojo (Vf = 2.0 V) con If = 10 mA desde una fuente de 5 V. Calcula la resistencia en serie, elige el valor comercial 330 Ω y recalcula corriente y potencia en la resistencia. Supuestos: Vf constante a esa corriente, fuente ideal.",
+        "pasos": [
+          "La resistencia debe quedarse con 5 − 2.0 = 3.0 V a 10 mA.",
+          "R = 3.0 V / 0.010 A = 300 Ω.",
+          "Con el valor comercial 330 Ω: I = 3.0 / 330 ≈ 9.09 mA, un poco menos de brillo pero segura.",
+          "Potencia en R: P = I²R = (0.00909)² × 330 ≈ 27 mW, muy por debajo de una resistencia típica de 250 mW."
+        ],
+        "pruebaEscritorio": [
+          "Sin resistencia, la corriente la fijaría solo la fuente y el LED se dañaría: por eso el cálculo no es opcional. Con 330 Ω, KVL: 2.0 + 0.00909×330 = 2.0 + 3.0 = 5.0 V."
+        ]
+      },
+      "ejercicios": [
+        {
+          "id": "ej-2-1",
+          "titulo": "BJT como interruptor",
+          "enunciado": "Un BJT con β = 100 debe conducir Ic = 50 mA para activar una carga. Calcula la corriente de base mínima en zona activa y la resistencia de base si se diseña con Ib = 1 mA desde 5 V con Vbe = 0.7 V.",
+          "pista": "Ib mínima = Ic/β; diseñar con más Ib asegura saturación.",
+          "solucion": "Ib mín = 50 mA / 100 = 0.5 mA. Con Ib = 1 mA (el doble, para saturar): Rb = (5 − 0.7) / 0.001 = 4.3 kΩ."
+        },
+        {
+          "id": "ej-2-2",
+          "titulo": "Op-amp no inversor",
+          "enunciado": "Un amplificador no inversor tiene Rf = 90 kΩ y R1 = 10 kΩ. Calcula la ganancia y la salida si Vin = 0.3 V, con alimentación de ±12 V.",
+          "pista": "Ganancia no inversora: 1 + Rf/R1.",
+          "solucion": "Av = 1 + 90/10 = 10. Vout = 10 × 0.3 = 3.0 V, dentro del rango de alimentación, así que no satura (supuesto: op-amp ideal con realimentación negativa)."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "pr-2-1",
+          "enunciado": "El material semiconductor tipo N se caracteriza por…",
+          "opciones": [
+            {
+              "texto": "Huecos como portadores mayoritarios",
+              "correcta": false,
+              "retroalimentacion": "Ese es el tipo P."
+            },
+            {
+              "texto": "Electrones libres como portadores mayoritarios",
+              "correcta": true,
+              "retroalimentacion": "El dopado donador aporta electrones libres: tipo N."
+            },
+            {
+              "texto": "No conducir nunca",
+              "correcta": false,
+              "retroalimentacion": "Conduce; su conductividad depende del dopado y la temperatura."
+            }
+          ]
+        },
+        {
+          "id": "pr-2-2",
+          "enunciado": "En un BJT en zona activa, si β = 100 e Ib = 0.2 mA, Ic vale aproximadamente…",
+          "opciones": [
+            {
+              "texto": "2 mA",
+              "correcta": false,
+              "retroalimentacion": "Sería β = 10; revisa la multiplicación."
+            },
+            {
+              "texto": "20 mA",
+              "correcta": true,
+              "retroalimentacion": "Ic ≈ β·Ib = 100 × 0.2 mA = 20 mA, si el circuito de colector lo permite."
+            },
+            {
+              "texto": "200 mA",
+              "correcta": false,
+              "retroalimentacion": "Sería β = 1000; además la fuente y Rc limitan Ic."
+            }
+          ]
+        },
+        {
+          "id": "pr-2-3",
+          "enunciado": "Las «reglas de oro» del op-amp (sin corriente de entrada y V+ ≈ V−) se aplican cuando…",
+          "opciones": [
+            {
+              "texto": "Hay realimentación negativa y no está saturado",
+              "correcta": true,
+              "retroalimentacion": "Solo con realimentación negativa el op-amp mantiene V+ ≈ V− sin saturar."
+            },
+            {
+              "texto": "Siempre, en cualquier conexión",
+              "correcta": false,
+              "retroalimentacion": "En lazo abierto o saturado, V+ y V− pueden diferir mucho."
+            },
+            {
+              "texto": "Solo como comparador",
+              "correcta": false,
+              "retroalimentacion": "Como comparador trabaja en lazo abierto y satura: ahí no aplica V+ ≈ V−."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "falstad",
+        "tinkercad"
+      ]
+    },
+    {
+      "id": "3",
+      "titulo": "Electrónica Digital",
+      "objetivo": "[Oficial] Aplicar técnicas de simplificación para obtener circuitos de mínimo costo y diseñar, armar y probar circuitos combinacionales y secuenciales SSI y MSI (§7, p. 8).",
+      "resumen": "[Propio] La electrónica digital representa información con dos niveles (0 y 1) y opera con compuertas: NOT invierte, AND exige todo, OR basta con uno, NAND/NOR son sus negaciones y XOR detecta diferencia. Toda función se describe con su tabla de verdad, se escribe como suma de minitérminos y se simplifica con álgebra de Boole o mapas de Karnaugh, agrupando celdas vecinas (incluidos los bordes que se tocan) para eliminar variables. Con la expresión mínima se diseña en SSI (compuertas sueltas) o MSI (multiplexores, decodificadores, sumadores ya integrados). El temporizador 555 genera pulsos y retardos con dos resistencias y un capacitor. Cuando la salida depende de la historia aparecen los flip-flops (SR, JK, D, T): guardan un bit y, combinados, forman registros y contadores, la base de toda memoria y de la lógica secuencial MSI.",
+      "estado": "borrador",
+      "fuenteId": "programa-iguala",
+      "paginas": [
+        6,
+        7,
+        8
+      ],
+      "paginasTexto": "Temario §6 p. 6; competencias §7 p. 8",
+      "subtemas": [
+        {
+          "id": "3.1",
+          "titulo": "Compuertas lógicas y tablas de verdad"
+        },
+        {
+          "id": "3.1.1",
+          "titulo": "Lógica TTL (NOT, OR, AND, NOR, NAND, XOR, etc.)"
+        },
+        {
+          "id": "3.1.2",
+          "titulo": "Teoremas, postulados y expresiones del álgebra de Boole"
+        },
+        {
+          "id": "3.1.3",
+          "titulo": "Minitérminos, maxitérminos y mapas de Karnaugh"
+        },
+        {
+          "id": "3.2",
+          "titulo": "Técnicas de simplificación"
+        },
+        {
+          "id": "3.3",
+          "titulo": "Metodología de diseño"
+        },
+        {
+          "id": "3.3.1",
+          "titulo": "Diseño y aplicación de circuitos combinacionales SSI"
+        },
+        {
+          "id": "3.3.2",
+          "titulo": "Diseño y aplicación de circuitos combinacionales MSI"
+        },
+        {
+          "id": "3.4",
+          "titulo": "Temporizadores (555)"
+        },
+        {
+          "id": "3.5",
+          "titulo": "Lógica secuencial"
+        },
+        {
+          "id": "3.5.1",
+          "titulo": "Flip-flop con compuertas"
+        },
+        {
+          "id": "3.5.2",
+          "titulo": "Flip-flop JK, SR, D, T"
+        },
+        {
+          "id": "3.5.3",
+          "titulo": "Diseño y aplicación de circuitos secuenciales con MSI"
+        }
+      ],
+      "aplicacion": "[Propio] Detectores de mayoría para sensores redundantes, decodificadores BCD a 7 segmentos, contadores y relojes de sistemas embebidos nacen de esta unidad: simplificar bien es gastar menos compuertas, energía y dinero.",
+      "ejemplo": {
+        "titulo": "Detector de mayoría con Karnaugh",
+        "etiqueta": "propio",
+        "enunciado": "Diseña F(A,B,C) que valga 1 cuando al menos dos de tres sensores estén activos: F = Σm(3,5,6,7). Simplifica con Karnaugh y verifica las 8 filas.",
+        "pasos": [
+          "Minitérminos con dos o tres unos: 011, 101, 110 y 111.",
+          "En el mapa, cada par de celdas vecinas elimina una variable: (3,7) da B·C, (5,7) da A·C y (6,7) da A·B.",
+          "Expresión mínima: F = A·B + A·C + B·C.",
+          "Implementación: tres AND de dos entradas y una OR de tres, o su equivalente NAND."
+        ],
+        "pruebaEscritorio": [
+          "Filas 000,001,010,100: ningún producto vale 1, F=0. Filas 011,101,110: un producto vale 1, F=1. Fila 111: los tres valen 1, F=1. Coincide con Σm(3,5,6,7)."
+        ]
+      },
+      "ejercicios": [
+        {
+          "id": "ej-3-1",
+          "titulo": "OR solo con NAND",
+          "enunciado": "Implementa F = A + B usando solo compuertas NAND de dos entradas y justifica con De Morgan.",
+          "pista": "NAND(x,y) = ¬(x·y); niega primero cada entrada.",
+          "solucion": "F = NAND(¬A, ¬B) = ¬(¬A·¬B) = A + B por De Morgan. ¬A se obtiene con NAND(A,A) y ¬B con NAND(B,B): tres NAND en total. Verificación: solo con A=B=0 la salida es 0."
+        },
+        {
+          "id": "ej-3-2",
+          "titulo": "555 astable",
+          "enunciado": "Un 555 astable usa R1 = 1 kΩ, R2 = 10 kΩ y C = 10 µF. Calcula su frecuencia aproximada con f ≈ 1.44/((R1 + 2R2)·C).",
+          "pista": "Sustituye en ohmios y faradios; cuida las unidades.",
+          "solucion": "f ≈ 1.44 / ((1000 + 20000) × 10×10⁻⁶) = 1.44 / 0.21 ≈ 6.86 Hz (periodo ≈ 146 ms). Es el valor teórico ideal; el real varía con tolerancias."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "pr-3-1",
+          "enunciado": "Una compuerta NAND de dos entradas da salida 0 solo cuando…",
+          "opciones": [
+            {
+              "texto": "Ambas entradas son 0",
+              "correcta": false,
+              "retroalimentacion": "Ese es el caso de salida 0 de una OR; NAND(0,0) = 1."
+            },
+            {
+              "texto": "Ambas entradas son 1",
+              "correcta": true,
+              "retroalimentacion": "NAND es AND negada: solo el 1,1 produce AND=1 y al negar, 0."
+            },
+            {
+              "texto": "Las entradas son distintas",
+              "correcta": false,
+              "retroalimentacion": "Con entradas distintas AND=0 y NAND=1; eso describe a XOR, no a NAND."
+            }
+          ]
+        },
+        {
+          "id": "pr-3-2",
+          "enunciado": "En un mapa de Karnaugh, las celdas de los bordes opuestos…",
+          "opciones": [
+            {
+              "texto": "Nunca se agrupan",
+              "correcta": false,
+              "retroalimentacion": "Sí se agrupan: el mapa se enrolla, los bordes opuestos son vecinos."
+            },
+            {
+              "texto": "Son vecinas y pueden agruparse",
+              "correcta": true,
+              "retroalimentacion": "La adyacencia incluye el enrollamiento horizontal y vertical del mapa."
+            },
+            {
+              "texto": "Solo se agrupan en diagonal",
+              "correcta": false,
+              "retroalimentacion": "La diagonal no es adyacencia válida en Karnaugh."
+            }
+          ]
+        },
+        {
+          "id": "pr-3-3",
+          "enunciado": "Un flip-flop D, en cada flanco activo de reloj,…",
+          "opciones": [
+            {
+              "texto": "Alterna su salida siempre",
+              "correcta": false,
+              "retroalimentacion": "Eso hace el flip-flop T con T=1, o el JK con J=K=1."
+            },
+            {
+              "texto": "Copia el valor de D a Q",
+              "correcta": true,
+              "retroalimentacion": "Q siguiente = D en el flanco activo; por eso sirve como registro de un bit."
+            },
+            {
+              "texto": "Pone Q en 0",
+              "correcta": false,
+              "retroalimentacion": "Solo si D=0 en ese flanco; no es un reset permanente."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "uoc-combinacionales",
+        "uab-coursera",
+        "kuphaldt-secuencial",
+        "circuitverse",
+        "falstad"
+      ]
+    },
+    {
+      "id": "4",
+      "titulo": "Convertidores",
+      "objetivo": "[Oficial] Comprender la conversión A/D y D/A y su impacto en una computadora (§7, p. 8).",
+      "resumen": "[Propio] El mundo físico es analógico y la computadora es digital: el convertidor A/D muestrea una señal, la cuantifica en niveles y la codifica en bits, y el D/A hace el camino inverso. La resolución fija el escalón mínimo: con n bits y referencia Vref, un LSB vale Vref/2ⁿ (convención que debe declararse) y el error de cuantificación ideal es de ±½ LSB. Muestrear exige respetar Nyquist: al menos el doble de la frecuencia máxima de la señal, o aparece aliasing. Entre los tipos A/D, el flash es el más rápido y caro, el de aproximaciones sucesivas equilibra velocidad y costo, y el de doble pendiente es lento pero preciso para instrumentos. En D/A, las redes de resistencias ponderadas y la escalera R-2R son los tipos clásicos. Aplicaciones: sensores y audio hacia adentro; control de motores, video y generación de señales hacia afuera.",
+      "estado": "borrador",
+      "fuenteId": "programa-iguala",
+      "paginas": [
+        6,
+        7,
+        8
+      ],
+      "paginasTexto": "Temario §6 p. 6; competencias §7 p. 8",
+      "subtemas": [
+        {
+          "id": "4.1",
+          "titulo": "Analógico / Digital (A/D) [impreso 3.1]"
+        },
+        {
+          "id": "4.1.1",
+          "titulo": "Tipos [impreso 3.1.1]"
+        },
+        {
+          "id": "4.1.2",
+          "titulo": "Aplicaciones [impreso 3.1.2]"
+        },
+        {
+          "id": "4.2",
+          "titulo": "Digital / Analógico (D/A) [impreso 3.2]"
+        },
+        {
+          "id": "4.2.1",
+          "titulo": "Tipos [impreso 3.2.1]"
+        },
+        {
+          "id": "4.2.2",
+          "titulo": "Aplicaciones [impreso 3.2.2]"
+        }
+      ],
+      "aplicacion": "[Propio] Leer un sensor de temperatura con un microcontrolador o generar una señal de control son conversiones A/D y D/A: elegir bits y frecuencia de muestreo decide si el dato sirve o es ruido disfrazado.",
+      "ejemplo": {
+        "titulo": "ADC de 8 bits: LSB, código y error",
+        "etiqueta": "propio",
+        "enunciado": "Un ADC de 8 bits con Vref = 5 V recibe Vin = 2.5 V. Calcula el tamaño del LSB, el código de salida y el error máximo de cuantificación. Convención declarada: LSB = Vref/2ⁿ y código = parte entera de Vin/LSB.",
+        "pasos": [
+          "LSB = 5 V / 256 ≈ 19.53 mV por cuenta.",
+          "Código = 2.5 / 0.01953 = 128 exacto, en binario 1000 0000.",
+          "Error máximo de cuantificación ideal: ±½ LSB ≈ ±9.77 mV."
+        ],
+        "pruebaEscritorio": [
+          "128 cuentas × 19.53 mV = 2.50 V, el centro del rango, como se espera con Vin = Vref/2. Un cambio menor que ~19.5 mV puede no cambiar el código: esa es la resolución, no la exactitud total."
+        ]
+      },
+      "ejercicios": [
+        {
+          "id": "ej-4-1",
+          "titulo": "Salida de un DAC de 4 bits",
+          "enunciado": "Un DAC de 4 bits con Vref = 5 V (LSB = Vref/16) recibe el código 1010. ¿Qué voltaje entrega idealmente?",
+          "pista": "1010 en binario es 10 en decimal; multiplica por el LSB.",
+          "solucion": "LSB = 5/16 = 0.3125 V. Vout = 10 × 0.3125 = 3.125 V (ideal, sin errores de offset ni ganancia)."
+        },
+        {
+          "id": "ej-4-2",
+          "titulo": "Bits necesarios",
+          "enunciado": "Se debe medir de 0 a 10 V con escalones de a lo más 10 mV. ¿Cuántos bits mínimos necesita el ADC?",
+          "pista": "Niveles necesarios = rango/escalón; bits = log2 de niveles, redondeando hacia arriba.",
+          "solucion": "Niveles ≥ 10 V / 0.010 V = 1000. log2(1000) ≈ 9.97, así que se necesitan 10 bits (1024 niveles, LSB ≈ 9.77 mV)."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "pr-4-1",
+          "enunciado": "Para digitalizar una señal con frecuencias hasta 20 kHz, la frecuencia de muestreo debe ser…",
+          "opciones": [
+            {
+              "texto": "Mayor que 40 kHz",
+              "correcta": true,
+              "retroalimentacion": "Nyquist: muestrear a más del doble de la frecuencia máxima para evitar aliasing."
+            },
+            {
+              "texto": "Igual a 20 kHz",
+              "correcta": false,
+              "retroalimentacion": "Con fs = fmax la señal se confunde consigo misma: aliasing."
+            },
+            {
+              "texto": "La menor posible para ahorrar memoria",
+              "correcta": false,
+              "retroalimentacion": "Ahorrar memoria bajando fs por debajo de Nyquist destruye la señal."
+            }
+          ]
+        },
+        {
+          "id": "pr-4-2",
+          "enunciado": "El ADC tipo flash se caracteriza por…",
+          "opciones": [
+            {
+              "texto": "Ser el más lento y barato",
+              "correcta": false,
+              "retroalimentacion": "Ese perfil es más del de doble pendiente."
+            },
+            {
+              "texto": "Convertir en un solo paso, muy rápido pero con muchos comparadores",
+              "correcta": true,
+              "retroalimentacion": "Usa 2ⁿ−1 comparadores en paralelo: velocidad a cambio de costo y consumo."
+            },
+            {
+              "texto": "No necesitar referencia de voltaje",
+              "correcta": false,
+              "retroalimentacion": "Todo ADC compara contra una referencia; sin ella no hay escala."
+            }
+          ]
+        },
+        {
+          "id": "pr-4-3",
+          "enunciado": "Aumentar los bits de un convertidor mejora directamente…",
+          "opciones": [
+            {
+              "texto": "La resolución (escalón más fino)",
+              "correcta": true,
+              "retroalimentacion": "Más bits, más niveles y LSB menor: mejor resolución."
+            },
+            {
+              "texto": "La exactitud total garantizada",
+              "correcta": false,
+              "retroalimentacion": "La exactitud también depende de referencia, offset, linealidad y ruido."
+            },
+            {
+              "texto": "La velocidad siempre",
+              "correcta": false,
+              "retroalimentacion": "Más bits suele exigir más tiempo o más hardware, no menos."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "ipn-adc",
+        "tinkercad"
+      ]
+    }
+  ],
+  "recursos": [
+    {
+      "id": "khan-kirchhoff",
+      "url": "https://es.khanacademy.org/science/physics/circuits-topic/circuits-resistance/a/ee-kirchhoffs-laws",
+      "titulo": "Las leyes de Kirchhoff — Khan Academy",
+      "autor": "Willy McAllister / Khan Academy",
+      "idioma": "es",
+      "tipo": "leccion",
+      "unidadIds": [
+        "1"
+      ],
+      "seccion": "Artículo completo: KCL, KVL, nodos, mallas, serie y Ohm",
+      "minuto": null,
+      "acceso": "Sin registro para consultar",
+      "costo": "Gratuito",
+      "licencia": "CC BY-NC-SA según ayuda oficial de Khan Academy; enlazar",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado"
+    },
+    {
+      "id": "openstax-fisica2",
+      "url": "https://openstax.org/details/books/física-universitaria-volumen-2",
+      "titulo": "Física universitaria volumen 2 — OpenStax",
+      "autor": "Moebs, Ling y Sanny / OpenStax",
+      "idioma": "es",
+      "tipo": "libro",
+      "unidadIds": [
+        "1"
+      ],
+      "seccion": "10.2 serie/paralelo, 10.3 Kirchhoff, 10.5 RC, 14.4 RL, 15.2 CA",
+      "minuto": null,
+      "acceso": "Lectura y descarga digital sin registro",
+      "costo": "Gratuito digital",
+      "licencia": "CC BY 4.0 según adaptación universitaria; no verificada en extracto oficial, enlazar a OpenStax",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado con salvedad de licencia"
+    },
+    {
+      "id": "phet-circuitos",
+      "url": "https://phet.colorado.edu/es_PE/simulations/legacy/circuit-construction-kit-dc-virtual-lab",
+      "titulo": "Equipo de Construcción de Circuitos: DC – Laboratorio Virtual — PhET",
+      "autor": "PhET, University of Colorado Boulder",
+      "idioma": "es",
+      "tipo": "practica",
+      "unidadIds": [
+        "1"
+      ],
+      "seccion": "Simulación de circuitos DC: Ohm, Kirchhoff, serie, mediciones",
+      "minuto": null,
+      "acceso": "Ficha abierta sin registro; interacción completa no ejercitada en vivo",
+      "costo": "Gratuito educativo",
+      "licencia": "CC BY 4.0 en simulaciones HTML históricas anteriores al 29-mar-2026 según PhET",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado con pendiente de interacción"
+    },
+    {
+      "id": "falstad",
+      "url": "https://www.falstad.com/circuit/",
+      "titulo": "Falstad / CircuitJS1 — simulador de circuitos",
+      "autor": "Paul Falstad e Iain Sharp",
+      "idioma": "en",
+      "tipo": "practica",
+      "unidadIds": [
+        "1",
+        "2",
+        "3"
+      ],
+      "seccion": "Editor de circuitos analógicos y digitales (RLC, diodos, BJT, op-amp, compuertas)",
+      "minuto": null,
+      "acceso": "Editor no abierto directamente en la comprobación; sin registro no constatado",
+      "costo": "Gratuito según fuentes secundarias",
+      "licencia": "GPL v2 o posterior, confirmado en página oficial About",
+      "consulta": "2026-12-12",
+      "estado": "pendiente",
+      "estadoVerificacion": "provisional, verificar editor en vivo"
+    },
+    {
+      "id": "tinkercad",
+      "url": "https://www.tinkercad.com/help-center/what-is-tinkercad",
+      "titulo": "Tinkercad Circuits — Autodesk",
+      "autor": "Autodesk",
+      "idioma": "es",
+      "tipo": "practica",
+      "unidadIds": [
+        "2",
+        "3"
+      ],
+      "seccion": "Circuitos en protoboard, LED, sensores y microcontroladores",
+      "minuto": null,
+      "acceso": "Web gratuita; crear/guardar requiere cuenta gratuita (no probada)",
+      "costo": "Gratuito según Autodesk",
+      "licencia": "Servicio propietario; licencia de proyectos no constatada",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado con salvedad de registro"
+    },
+    {
+      "id": "uoc-combinacionales",
+      "url": "https://openaccess.uoc.edu/bitstream/10609/12902/9/Fundamentos%20de%20computadores_M%C3%B3dulo3_%20Los%20circuitos%20l%C3%B3gicos%20combinacionales.pdf",
+      "titulo": "Los circuitos lógicos combinacionales — UOC",
+      "autor": "Peiron Guàrdia y Sánchez Carracedo / Universitat Oberta de Catalunya",
+      "idioma": "es",
+      "tipo": "libro",
+      "unidadIds": [
+        "3"
+      ],
+      "seccion": "Boole p. 10, tablas p. 15, mintérminos p. 18, puertas p. 24, Karnaugh pp. 31–39, mux p. 41, sumador p. 56",
+      "minuto": null,
+      "acceso": "PDF abierto sin registro",
+      "costo": "Gratuito",
+      "licencia": "CC-BY-SA visible en el documento; versión exacta no constatada",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado"
+    },
+    {
+      "id": "uab-coursera",
+      "url": "https://www.coursera.org/learn/sistemas-digitales/reviews?page=2",
+      "titulo": "Sistemas Digitales: De las puertas lógicas al procesador — UAB / Coursera",
+      "autor": "Universitat Autònoma de Barcelona",
+      "idioma": "es",
+      "tipo": "curso",
+      "unidadIds": [
+        "3"
+      ],
+      "seccion": "Combinacionales, secuenciales y VHDL; URL probada es la de reseñas con descripción y aclaración de acceso",
+      "minuto": null,
+      "acceso": "Cuenta gratuita; curso gratuito sin certificado según la propia página",
+      "costo": "0 sin certificado; certificado de pago, importe no constatado",
+      "licencia": "No constatada; no redistribuir",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado con pendiente de ficha principal"
+    },
+    {
+      "id": "kuphaldt-secuencial",
+      "url": "https://www.allaboutcircuits.com/textbook/product/sequential-logic/",
+      "titulo": "Sequential Logic — Kuphaldt / All About Circuits",
+      "autor": "Tony R. Kuphaldt",
+      "idioma": "en",
+      "tipo": "libro",
+      "unidadIds": [
+        "3"
+      ],
+      "seccion": "Latches, flip-flops JK/D, registros de desplazamiento",
+      "minuto": null,
+      "acceso": "Abierto sin registro",
+      "costo": "Gratuito",
+      "licencia": "Design Science License en textos originales según la página",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado, sustituto en inglés"
+    },
+    {
+      "id": "circuitverse",
+      "url": "https://circuitverse.org/explore?section=recent&after=MjA0MzEyMA",
+      "titulo": "CircuitVerse — simulador de lógica digital",
+      "autor": "Proyecto comunitario CircuitVerse",
+      "idioma": "en",
+      "tipo": "practica",
+      "unidadIds": [
+        "3"
+      ],
+      "seccion": "Compuertas, mux, codificadores, flip-flops, contadores y registros",
+      "minuto": null,
+      "acceso": "Proyectos públicos abiertos; cuenta para panel/grupos; editor sin cuenta no probado",
+      "costo": "Gratuito según fuentes secundarias",
+      "licencia": "MIT según fuentes secundarias; no verificado en página oficial",
+      "consulta": "2026-12-12",
+      "estado": "pendiente",
+      "estadoVerificacion": "provisional, verificar editor"
+    },
+    {
+      "id": "ipn-adc",
+      "url": "https://www.sites.upiicsa.ipn.mx/uteycv/sistemas_digitales/unidad5_3.html",
+      "titulo": "5.3 Convertidores Analógico-Digital (CAD) — IPN UPIICSA",
+      "autor": "IPN UPIICSA (autor personal no constatado)",
+      "idioma": "es",
+      "tipo": "lectura",
+      "unidadIds": [
+        "4"
+      ],
+      "seccion": "Sección 5.3: muestreo, cuantificación, tipos de ADC, resolución",
+      "minuto": null,
+      "acceso": "Abierto sin registro",
+      "costo": "Gratuito",
+      "licencia": "No constatada; enlazar, no copiar",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado con salvedad de licencia"
+    }
+  ],
+  "herramienta": {
+    "titulo": "Laboratorio de compuertas virtuales: conectar y probar entradas",
+    "estado": "borrador",
+    "ejemploPrecargado": "F = XOR(AND(A,B), NOT(C)) con A=1, B=1, C=0: AND=1, NOT(C)=1, F=0; tabla de verdad de 8 filas generada y accesible.",
+    "estadoOriginal": "especificada, pendiente de implementación y revisión de Dot"
+  }
+}

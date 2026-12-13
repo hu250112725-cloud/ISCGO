@@ -1,0 +1,943 @@
+{
+  "clave": "SCD-1003",
+  "nombre": "Arquitectura de Computadoras",
+  "semestre": 5,
+  "creditos": 5,
+  "satca": "2-3-5",
+  "estado": "borrador",
+  "competencias": [
+    "[Oficial] Conocer distintos modelos de arquitectura y recomendar aplicaciones para resolver problemas del entorno profesional (§4, p. 4; resumen propio).",
+    "Unidad 1: conocer e identificar componentes y funcionamiento en diferentes modelos de arquitectura (§7, p. 6).",
+    "Unidad 2: identificar componentes y modos de direccionamiento del CPU y las relaciones entre ellos (§7, p. 7).",
+    "Unidad 3: identificar requerimientos de hardware y realizar un proyecto de construcción de equipo de cómputo (§7, pp. 7–8).",
+    "Unidad 4: conocer e identificar las arquitecturas adecuadas para implementar sistemas de procesamiento paralelo (§7, p. 8)."
+  ],
+  "previos": [
+    "Comprender y aplicar las herramientas básicas de análisis de sistemas analógicos y digitales para resolver problemas del ámbito computacional (§5, p. 4)."
+  ],
+  "pendientes": [
+    "Revisión cruzada de Dot antes de marcar cualquier unidad como revisada.",
+    "Sin programa localizado en tsj.mx ni tecmm.edu.mx; sin versión posterior a mayo 2016 localizada.",
+    "Unidad 4 sin subtemas numerados oficiales: no inventar numeración 4.x (la de trabajos estudiantiles no es oficial).",
+    "Copia corta de Zongolica no descargable el 2026-12-12 (curl 52); reintentar si se quiere su hash.",
+    "Práctica interactiva de caché en español y práctica guiada de ALU/circuitos en español no verificadas.",
+    "Licencias por cerrar: UC3M, Cantabria, Cinvestav, CPUlator y versión LGPL exacta de WepSIM.",
+    "Enlaces OCW de UC3M y Cantabria: revalidar desde otra red antes de publicar (curl devolvió respuesta vacía)."
+  ],
+  "fuentes": [
+    {
+      "id": "programa-tlahuac",
+      "url": "https://tlahuac.tecnm.mx/PDFs/sistemascompetencias/5_SCD-1003.pdf",
+      "institucion": "TecNM — Instituto Tecnológico de Tláhuac",
+      "version": "©TecNM mayo 2016",
+      "paginas": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "paginasTexto": "10 pp.; §1 p. 1, §2 pp. 1–2, §4–§5 p. 4, §6 pp. 5–6, §7 pp. 6–8, §8–§9 p. 9, §10 pp. 9–10",
+      "consulta": "2026-12-12",
+      "tipo": "programa oficial",
+      "estadoVerificacion": "verificada dentro del PDF: SCD-1003, SATCA 2-3-5, ISC; semestre y retícula no constan en el PDF"
+    },
+    {
+      "id": "programa-tepic",
+      "url": "https://st03.tepic.tecnm.mx/files/asignaturas/SCD-1003_Arquitectura_de_Computadoras.pdf",
+      "institucion": "TecNM — Instituto Tecnológico de Tepic (índice ISC)",
+      "version": "©TecNM mayo 2016",
+      "paginas": [
+        10
+      ],
+      "paginasTexto": "10 pp.",
+      "consulta": "2026-12-12",
+      "tipo": "programa oficial (corroboración)",
+      "estadoVerificacion": "binariamente idéntica a la de Tláhuac (mismo tamaño y MD5); el índice de Tepic ubica la clave en semestre 5"
+    },
+    {
+      "id": "compilado-sur-yucatan",
+      "url": "https://suryucatan.tecnm.mx/wp-content/uploads/2020/06/Temario-5to-Semestre.pdf",
+      "institucion": "TecNM — ITS del Sur del Estado de Yucatán",
+      "version": "compilado ISIC-2010-224; programa ©TecNM mayo 2016",
+      "paginas": [
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        1003
+      ],
+      "paginasTexto": "61 pp.; SCD-1003 en pp. 52–61",
+      "consulta": "2026-12-12",
+      "tipo": "programa oficial (corroboración)",
+      "estadoVerificacion": "texto idéntico al de Tláhuac salvo encabezado de compilación; confirma unidad 4 sin subtemas numerados"
+    }
+  ],
+  "unidades": [
+    {
+      "id": "1",
+      "titulo": "Arquitecturas de cómputo",
+      "objetivo": "[Oficial] Conocer e identificar componentes y funcionamiento en diferentes modelos de arquitectura (§7, p. 6).",
+      "resumen": "[Propio] Un modelo de arquitectura describe cómo se organizan CPU, memoria, entrada/salida y buses y cómo cooperan. En el modelo clásico de programa almacenado, instrucciones y datos comparten memoria y la CPU los trae por el bus; la caché acerca datos frecuentes para reducir esperas, y mecanismos como interrupciones y DMA evitan que la CPU vigile cada transferencia. Comparar modelos exige declarar el modelo de rendimiento usado: sin supuestos, un número de «rapidez» no significa nada.",
+      "estado": "borrador",
+      "fuenteId": "programa-tlahuac",
+      "paginas": [
+        5,
+        6,
+        7
+      ],
+      "paginasTexto": "§6 p. 5; §7 p. 6",
+      "subtemas": [
+        {
+          "id": "1.1",
+          "titulo": "Modelos de arquitecturas de cómputo"
+        },
+        {
+          "id": "1.1.1",
+          "titulo": "Clásicas"
+        },
+        {
+          "id": "1.1.2",
+          "titulo": "Segmentadas"
+        },
+        {
+          "id": "1.1.3",
+          "titulo": "De multiprocesamiento"
+        },
+        {
+          "id": "1.2",
+          "titulo": "Análisis de los componentes"
+        },
+        {
+          "id": "1.2.1",
+          "titulo": "CPU"
+        },
+        {
+          "id": "1.2.1.1",
+          "titulo": "Arquitecturas"
+        },
+        {
+          "id": "1.2.1.2",
+          "titulo": "Tipos"
+        },
+        {
+          "id": "1.2.1.3",
+          "titulo": "Características"
+        },
+        {
+          "id": "1.2.1.4",
+          "titulo": "Funcionamiento (ALU, unidad de control, registros y buses internos)"
+        },
+        {
+          "id": "1.2.2",
+          "titulo": "Memoria"
+        },
+        {
+          "id": "1.2.2.1",
+          "titulo": "Conceptos básicos del manejo de la memoria"
+        },
+        {
+          "id": "1.2.2.2",
+          "titulo": "Memoria principal semiconductora"
+        },
+        {
+          "id": "1.2.2.3",
+          "titulo": "Memoria caché"
+        },
+        {
+          "id": "1.2.3",
+          "titulo": "Manejo de la entrada/salida"
+        },
+        {
+          "id": "1.2.3.1",
+          "titulo": "Módulos de entrada/salida"
+        },
+        {
+          "id": "1.2.3.2",
+          "titulo": "Entrada/salida programada"
+        },
+        {
+          "id": "1.2.3.3",
+          "titulo": "Entrada/salida mediante interrupciones"
+        },
+        {
+          "id": "1.2.3.4",
+          "titulo": "Acceso directo a memoria"
+        },
+        {
+          "id": "1.2.3.5",
+          "titulo": "Canales y procesadores de entrada/salida"
+        },
+        {
+          "id": "1.2.4",
+          "titulo": "Buses"
+        },
+        {
+          "id": "1.2.4.1",
+          "titulo": "Tipos de buses"
+        },
+        {
+          "id": "1.2.4.2",
+          "titulo": "Estructura de los buses"
+        },
+        {
+          "id": "1.2.4.3",
+          "titulo": "Jerarquías de buses"
+        },
+        {
+          "id": "1.2.5",
+          "titulo": "Interrupciones"
+        }
+      ],
+      "aplicacion": "[Propio] Al diagnosticar un servidor lento, distinguir si el cuello está en CPU, memoria/caché, bus o E/S evita comprar el componente equivocado: más núcleos no arreglan una espera dominante de disco o de red.",
+      "ejemplo": {
+        "titulo": "Tiempo medio de acceso a memoria y ancho de banda de bus",
+        "etiqueta": "propio",
+        "enunciado": "Modelo declarado: acierto en caché de 1 ns, tasa de fallos de 5 % y penalización por fallo de 100 ns (tiempo extra para traer el bloque de memoria principal). Aparte, un bus de 64 bits transfiere un dato por ciclo a 100 MHz. Calcula el tiempo medio de acceso (AMAT) y el ancho de banda teórico del bus.",
+        "pasos": [
+          "AMAT = tiempo de acierto + tasa de fallos × penalización = 1 ns + 0.05 × 100 ns = 1 + 5 = 6 ns.",
+          "Interpretación: aunque 95 % de los accesos tardan 1 ns, el 5 % de fallos aporta 5 ns al promedio; el promedio lo domina el caso raro y caro.",
+          "Ancho de banda: 64 bits = 8 bytes por transferencia; 8 bytes × 100×10⁶ transferencias/s = 800×10⁶ bytes/s = 800 MB/s teóricos (con MB = 10⁶ bytes).",
+          "Ambos son límites del modelo: no incluyen contención del bus, refresco de memoria ni protocolos; el rendimiento real será menor o distinto según la carga."
+        ],
+        "pruebaEscritorio": [
+          "Recomputado: 1 + 0.05×100 = 6 ns; 8 × 100 MHz = 800 MB/s. Si la tasa de fallos bajara a 1 %, AMAT = 1 + 1 = 2 ns: mejorar localidad puede valer más que acelerar la caché."
+        ]
+      },
+      "ejercicios": [
+        {
+          "id": "u1e1",
+          "titulo": "AMAT con otros valores",
+          "enunciado": "Acierto de 2 ns, tasa de fallos de 10 % y penalización de 80 ns. Calcula el AMAT y di qué término domina.",
+          "pista": "AMAT = acierto + tasa × penalización.",
+          "solucion": "AMAT = 2 + 0.10×80 = 2 + 8 = 10 ns. Domina el término de fallos (8 de 10 ns), así que reducir fallos ayuda más que bajar el tiempo de acierto."
+        },
+        {
+          "id": "u1e2",
+          "titulo": "Ancho de banda de un bus",
+          "enunciado": "Un bus de 32 bits transfiere un dato por ciclo a 200 MHz. ¿Cuál es su ancho de banda teórico en MB/s (MB = 10⁶ bytes)? Compáralo con el del ejemplo.",
+          "pista": "Convierte bits a bytes antes de multiplicar por la frecuencia.",
+          "solucion": "32 bits = 4 bytes; 4 × 200×10⁶ = 800×10⁶ bytes/s = 800 MB/s. Igual que el bus de 64 bits a 100 MHz: ancho y frecuencia se compensan en este modelo simple."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "u1p1",
+          "enunciado": "¿Qué hace una interrupción frente a la E/S programada por sondeo?",
+          "opciones": [
+            {
+              "texto": "La CPU pregunta en ciclo si el dispositivo terminó",
+              "correcta": false,
+              "retroalimentacion": "Eso es sondeo (E/S programada): consume CPU esperando."
+            },
+            {
+              "texto": "El dispositivo avisa y la CPU atiende el evento cuando ocurre, pudiendo hacer otro trabajo mientras tanto",
+              "correcta": true,
+              "retroalimentacion": "La interrupción libera a la CPU de vigilar; atiende al dispositivo solo cuando este lo pide."
+            },
+            {
+              "texto": "El dispositivo escribe directo en memoria sin CPU",
+              "correcta": false,
+              "retroalimentacion": "Eso describe DMA, no la interrupción en sí."
+            }
+          ]
+        },
+        {
+          "id": "u1p2",
+          "enunciado": "¿Para qué sirve la memoria caché?",
+          "opciones": [
+            {
+              "texto": "Para guardar el programa de forma permanente",
+              "correcta": false,
+              "retroalimentacion": "La permanencia es del almacenamiento secundario; la caché es volátil y pequeña."
+            },
+            {
+              "texto": "Para acercar a la CPU datos e instrucciones de uso frecuente y reducir accesos lentos a memoria principal",
+              "correcta": true,
+              "retroalimentacion": "Aprovecha la localidad temporal y espacial: lo usado hace poco probablemente se reuse."
+            },
+            {
+              "texto": "Para aumentar el tamaño total de memoria direccionable",
+              "correcta": false,
+              "retroalimentacion": "No amplía el espacio de direcciones; acelera el acceso a una parte de él."
+            }
+          ]
+        },
+        {
+          "id": "u1p3",
+          "enunciado": "En el modelo clásico de programa almacenado, ¿dónde viven instrucciones y datos?",
+          "opciones": [
+            {
+              "texto": "En memorias separadas con buses independientes siempre",
+              "correcta": false,
+              "retroalimentacion": "Esa separación es propia de variantes tipo Harvard; no es el modelo clásico básico."
+            },
+            {
+              "texto": "Comparten la misma memoria y el mismo camino hacia la CPU",
+              "correcta": true,
+              "retroalimentacion": "Es la idea Von Neumann: el programa se guarda como datos en memoria y la CPU lo trae instrucción por instrucción."
+            },
+            {
+              "texto": "Las instrucciones viven en los registros y los datos en disco",
+              "correcta": false,
+              "retroalimentacion": "Los registros guardan operandos en uso, no el programa completo."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "uc3m-estructura",
+        "unican-arquitectura",
+        "uji-libro",
+        "utp-folleto",
+        "nand2tetris"
+      ]
+    },
+    {
+      "id": "2",
+      "titulo": "Estructura y funcionamiento de la CPU",
+      "objetivo": "[Oficial] Identificar componentes y modos de direccionamiento del CPU y las relaciones entre ellos (§7, p. 7).",
+      "resumen": "[Propio] La CPU repite el ciclo fetch-decode-execute: trae la instrucción apuntada por el contador de programa (PC), la decodifica, ejecuta la operación (a menudo en la ALU) y actualiza registros y estado. Los registros visibles guardan operandos del programa; los de control y estado (PC, registro de instrucción, banderas) gobiernan el flujo. Segmentar el ciclo solapa etapas de instrucciones distintas y sube el rendimiento si no hay riesgos que obliguen a esperar.",
+      "estado": "borrador",
+      "fuenteId": "programa-tlahuac",
+      "paginas": [
+        5,
+        6,
+        7
+      ],
+      "paginasTexto": "§6 pp. 5–6; §7 p. 7",
+      "subtemas": [
+        {
+          "id": "2.1",
+          "titulo": "Organización del procesador"
+        },
+        {
+          "id": "2.2",
+          "titulo": "Estructura de registros"
+        },
+        {
+          "id": "2.2.1",
+          "titulo": "Registros visibles para el usuario"
+        },
+        {
+          "id": "2.2.2",
+          "titulo": "Registros de control y de estados"
+        },
+        {
+          "id": "2.2.3",
+          "titulo": "Ejemplos de organización de registros de CPU reales"
+        },
+        {
+          "id": "2.3",
+          "titulo": "El ciclo de instrucción"
+        },
+        {
+          "id": "2.3.1",
+          "titulo": "Ciclo Fetch-Decode-Execute"
+        },
+        {
+          "id": "2.3.2",
+          "titulo": "Segmentación de instrucciones"
+        },
+        {
+          "id": "2.3.3",
+          "titulo": "Conjunto de instrucciones: características y funciones"
+        },
+        {
+          "id": "2.3.4",
+          "titulo": "Modos de direccionamiento y formatos"
+        }
+      ],
+      "aplicacion": "[Propio] Entender registros, direccionamiento y segmentación explica por qué un compilador reordena código, por qué un salto mal predicho cuesta ciclos y por qué dos procesadores con la misma frecuencia rinden distinto.",
+      "ejemplo": {
+        "titulo": "Recorrido del ciclo de instrucción en un procesador didáctico",
+        "etiqueta": "propio",
+        "enunciado": "Memoria ficticia: dirección 10 guarda 7 y la 11 guarda 5. Programa desde la dirección 0: LOAD R1, [10]; LOAD R2, [11]; ADD R3, R1, R2; STORE [12], R3; HALT. Recorre fetch-decode-execute indicando PC y registros tras cada instrucción.",
+        "pasos": [
+          "PC=0: fetch trae LOAD R1,[10] al registro de instrucción; decode reconoce carga; execute copia memoria[10]=7 en R1. PC pasa a 1.",
+          "PC=1: LOAD R2,[11] deja R2=5. PC pasa a 2.",
+          "PC=2: ADD R3,R1,R2 usa la ALU: R3 = 7 + 5 = 12. PC pasa a 3.",
+          "PC=3: STORE [12],R3 escribe 12 en memoria[12]. PC pasa a 4.",
+          "PC=4: HALT detiene el ciclo. Estado final: R1=7, R2=5, R3=12, memoria[12]=12."
+        ],
+        "pruebaEscritorio": [
+          "Ejecutado en el modelo de referencia de la validación: tras 5 instrucciones, R3=12 y memoria[12]=12, con PC avanzando 0→1→2→3→4 sin saltos."
+        ]
+      },
+      "ejercicios": [
+        {
+          "id": "u2e1",
+          "titulo": "Dirección efectiva",
+          "enunciado": "Con direccionamiento base más desplazamiento, la base vale 1000 y el desplazamiento 24. ¿Qué dirección de memoria se accede? ¿Y con direccionamiento inmediato de valor 24?",
+          "pista": "En base+desplazamiento se suman; en inmediato el operando es el propio valor.",
+          "solucion": "Dirección efectiva = 1000 + 24 = 1024. Con inmediato no se accede a memoria por el operando: el valor usado es 24 directamente."
+        },
+        {
+          "id": "u2e2",
+          "titulo": "Segmentación ideal",
+          "enunciado": "Un ciclo de 5 etapas tarda 1 ciclo por etapa. Para 100 instrucciones sin riesgos ni esperas, compara ciclos sin segmentar y segmentado, y la aceleración.",
+          "pista": "Sin segmentar: 5 por instrucción. Segmentado: llenar el cauce cuesta 5 y luego sale una por ciclo.",
+          "solucion": "Sin segmentar: 100×5 = 500 ciclos. Segmentado ideal: 5 + 99 = 104 ciclos. Aceleración = 500/104 ≈ 4.81, menor que 5 por el llenado del cauce; con riesgos reales sería menor."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "u2p1",
+          "enunciado": "¿Qué guarda el contador de programa (PC)?",
+          "opciones": [
+            {
+              "texto": "El resultado de la última operación de la ALU",
+              "correcta": false,
+              "retroalimentacion": "Ese resultado va a un registro destino y las banderas registran condiciones."
+            },
+            {
+              "texto": "La dirección de la siguiente instrucción a traer",
+              "correcta": true,
+              "retroalimentacion": "En fetch, la CPU lee memoria[PC] y luego actualiza el PC, salvo salto."
+            },
+            {
+              "texto": "La instrucción que se está ejecutando",
+              "correcta": false,
+              "retroalimentacion": "Esa vive en el registro de instrucción (IR) tras el fetch."
+            }
+          ]
+        },
+        {
+          "id": "u2p2",
+          "enunciado": "¿Qué gana la segmentación de instrucciones?",
+          "opciones": [
+            {
+              "texto": "Cada instrucción tarda menos etapas",
+              "correcta": false,
+              "retroalimentacion": "Una instrucción sigue pasando por sus etapas; lo que se solapa es el trabajo de varias."
+            },
+            {
+              "texto": "Mayor rendimiento al solapar etapas de instrucciones distintas, si no hay riesgos",
+              "correcta": true,
+              "retroalimentacion": "Sale una instrucción por ciclo en el caso ideal, aunque la latencia individual no baje igual."
+            },
+            {
+              "texto": "Elimina la necesidad de registros",
+              "correcta": false,
+              "retroalimentacion": "Al contrario: los registros de cauce guardan el estado entre etapas."
+            }
+          ]
+        },
+        {
+          "id": "u2p3",
+          "enunciado": "En direccionamiento indirecto, ¿qué contiene la dirección indicada por la instrucción?",
+          "opciones": [
+            {
+              "texto": "El operando final",
+              "correcta": false,
+              "retroalimentacion": "Eso sería direccionamiento directo a memoria."
+            },
+            {
+              "texto": "Otra dirección donde está el operando",
+              "correcta": true,
+              "retroalimentacion": "Hay un nivel extra de indirección: memoria[dirección] apunta al dato."
+            },
+            {
+              "texto": "La siguiente instrucción",
+              "correcta": false,
+              "retroalimentacion": "La siguiente instrucción la marca el PC, no el modo de direccionamiento."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "uc3m-estructura",
+        "wepsim",
+        "cpulator",
+        "mit-6004",
+        "riscv-manual",
+        "uji-libro"
+      ]
+    },
+    {
+      "id": "3",
+      "titulo": "Selección de componentes para ensamble de equipo de cómputo",
+      "objetivo": "[Oficial] Identificar requerimientos de hardware y realizar un proyecto de construcción de equipo de cómputo (§7, pp. 7–8).",
+      "resumen": "[Propio] Seleccionar componentes es un problema de compatibilidad y de requisitos: el chipset y la placa fijan qué procesador, memoria y puertos son viables; la aplicación y el ambiente de servicio (oficina, laboratorio, servidor) fijan cuánto rendimiento, memoria, almacenamiento y confiabilidad se necesitan. La fuente de poder se dimensiona con margen sobre el consumo estimado, y todo se verifica contra la documentación del fabricante antes de comprar o ensamblar.",
+      "estado": "borrador",
+      "fuenteId": "programa-tlahuac",
+      "paginas": [
+        6,
+        7,
+        8
+      ],
+      "paginasTexto": "§6 p. 6; §7 pp. 7–8",
+      "subtemas": [
+        {
+          "id": "3.1",
+          "titulo": "Chip Set"
+        },
+        {
+          "id": "3.2",
+          "titulo": "Aplicaciones"
+        },
+        {
+          "id": "3.3",
+          "titulo": "Ambientes de servicio"
+        }
+      ],
+      "aplicacion": "[Propio] En una institución, estandarizar equipos por ambiente de servicio reduce fallas y costos de soporte: no se compra igual para captura de datos que para un laboratorio de virtualización.",
+      "ejemplo": {
+        "titulo": "Dimensionar la fuente y verificar compatibilidad (equipo ficticio)",
+        "etiqueta": "propio",
+        "enunciado": "Equipo ficticio de oficina: procesador 65 W, placa y memoria 40 W, almacenamiento 15 W, ventiladores y periféricos 20 W, tarjeta gráfica integrada ya incluida en el procesador. Se pide un margen de seguridad de 30 % sobre el consumo estimado. ¿Qué potencia mínima debe entregar la fuente y qué compatibilidades se verifican antes del ensamble?",
+        "pasos": [
+          "Consumo estimado: 65 + 40 + 15 + 20 = 140 W.",
+          "Con margen de 30 %: 140 × 1.30 = 182 W mínimos continuos recomendados por este criterio.",
+          "Se elige una fuente de calidad cuya potencia continua nominal supere 182 W (por ejemplo 350 W ficticios deja holgura para ampliaciones); el número comercial «pico» no sustituye la potencia continua del fabricante.",
+          "Compatibilidad a verificar en documentación: socket del procesador contra placa/chipset, tipo y velocidad de memoria soportados, formato de la placa contra el gabinete, conectores de alimentación y puertos necesarios para el ambiente de servicio."
+        ],
+        "pruebaEscritorio": [
+          "Recomputado: 65+40+15+20=140 W; 140×1.3=182 W. Sin margen, una fuente justa de 150 W quedaría al 93 % de su nominal en el estimado, sin holgura para picos ni ampliaciones."
+        ]
+      },
+      "ejercicios": [
+        {
+          "id": "u3e1",
+          "titulo": "Fuente para otro equipo",
+          "enunciado": "Un equipo ficticio consume en total estimado 260 W. Con margen de 30 %, ¿potencia continua mínima recomendada? ¿Sirve una fuente de 300 W continuos según este criterio?",
+          "pista": "Multiplica el estimado por 1.30 y compara.",
+          "solucion": "260 × 1.30 = 338 W. Una de 300 W continuos no cumple el criterio (queda bajo el mínimo con margen), aunque supere el consumo estimado sin margen."
+        },
+        {
+          "id": "u3e2",
+          "titulo": "Incompatibilidad detectada",
+          "enunciado": "La placa ficticia soporta memoria DDR4 y el procesador elegido exige placa con socket distinto al de la placa. La memoria comprada es DDR5. Enumera los problemas antes de ensamblar.",
+          "pista": "Revisa socket, chipset y tipo de memoria por separado.",
+          "solucion": "Hay dos incompatibilidades: el procesador no encaja/funciona en ese socket de placa, y la memoria DDR5 no es la que la placa acepta (DDR4). Debe cambiarse placa o procesador y memoria al tipo soportado, verificando la lista del fabricante."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "u3p1",
+          "enunciado": "¿Qué papel juega el chipset en la selección?",
+          "opciones": [
+            {
+              "texto": "Solo decora la placa base",
+              "correcta": false,
+              "retroalimentacion": "No es estético: coordina funciones de la plataforma."
+            },
+            {
+              "texto": "Condiciona compatibilidades y funciones de la placa: procesador, memoria, puertos y expansión",
+              "correcta": true,
+              "retroalimentacion": "Por eso se verifica junto con socket y memoria antes de comprar."
+            },
+            {
+              "texto": "Sustituye a la fuente de poder",
+              "correcta": false,
+              "retroalimentacion": "La alimentación la entrega la fuente; el chipset no la reemplaza."
+            }
+          ]
+        },
+        {
+          "id": "u3p2",
+          "enunciado": "¿Por qué dimensionar la fuente con margen?",
+          "opciones": [
+            {
+              "texto": "Para que consuma siempre el máximo nominal",
+              "correcta": false,
+              "retroalimentacion": "La fuente entrega lo que el equipo demanda; el nominal es capacidad, no consumo fijo."
+            },
+            {
+              "texto": "Para cubrir picos, envejecimiento y ampliaciones sin trabajar al límite",
+              "correcta": true,
+              "retroalimentacion": "El margen evita apagones e inestabilidad cuando la demanda real supera el estimado."
+            },
+            {
+              "texto": "Porque el margen aumenta la velocidad del procesador",
+              "correcta": false,
+              "retroalimentacion": "No acelera nada; solo da capacidad eléctrica segura."
+            }
+          ]
+        },
+        {
+          "id": "u3p3",
+          "enunciado": "¿Qué define el ambiente de servicio al seleccionar?",
+          "opciones": [
+            {
+              "texto": "Solo el color del gabinete",
+              "correcta": false,
+              "retroalimentacion": "Lo estético no define requisitos técnicos."
+            },
+            {
+              "texto": "El uso real: carga, horas, red, confiabilidad y soporte que el equipo debe sostener",
+              "correcta": true,
+              "retroalimentacion": "Oficina, laboratorio y servidor piden niveles distintos de rendimiento y tolerancia a fallas."
+            },
+            {
+              "texto": "La marca preferida sin revisar compatibilidad",
+              "correcta": false,
+              "retroalimentacion": "La marca no sustituye verificar socket, memoria y alimentación."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "uji-libro",
+        "utp-folleto",
+        "uc3m-estructura"
+      ]
+    },
+    {
+      "id": "4",
+      "titulo": "Procesamiento paralelo",
+      "objetivo": "[Oficial] Conocer e identificar las arquitecturas adecuadas para implementar sistemas de procesamiento paralelo (§7, p. 8). [Oficial] El programa no lista subtemas numerados para esta unidad (§6, p. 6); los temas de esta ficha vienen de la presentación (p. 2), las actividades (p. 8) y la práctica 5 (p. 9), sin numeración inventada.",
+      "resumen": "[Propio] El procesamiento paralelo reparte trabajo entre varios procesadores o núcleos. Con memoria compartida todos ven el mismo espacio de direcciones y se coordinan con sincronización; con memoria distribuida cada nodo tiene la suya y se comunica por mensajes. La ganancia tiene techo: la fracción secuencial limita la aceleración (ley de Amdahl), y comunicar o sincronizar cuesta tiempo que el modelo debe declarar.",
+      "estado": "borrador",
+      "fuenteId": "programa-tlahuac",
+      "paginas": [
+        2,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "paginasTexto": "§6 p. 6 (sin subtemas); §7 p. 8; presentación p. 2; práctica 5 p. 9",
+      "subtemas": [],
+      "aplicacion": "[Propio] Un servicio web escala con memoria distribuida entre servidores, mientras que un cálculo científico en un solo equipo aprovecha núcleos con memoria compartida; elegir mal convierte la comunicación en el cuello de botella.",
+      "ejemplo": {
+        "titulo": "Ley de Amdahl con fracción paralela declarada",
+        "etiqueta": "propio",
+        "enunciado": "Un programa tarda 100 s en un procesador. El 80 % del tiempo es paralelizable y el 20 % es secuencial. Suponiendo reparto perfecto y cero costo de comunicación, calcula el tiempo y la aceleración con 4 procesadores, y el techo con infinitos.",
+        "pasos": [
+          "Fracción secuencial s = 0.20; fracción paralela p = 0.80.",
+          "Con n = 4: tiempo = 100 × (0.20 + 0.80/4) = 100 × (0.20 + 0.20) = 40 s.",
+          "Aceleración = 100/40 = 2.5, no 4: la parte secuencial manda.",
+          "Techo con n → ∞: tiempo → 100 × 0.20 = 20 s; aceleración máxima = 1/0.20 = 5.",
+          "Con comunicación y sincronización reales, el tiempo sería mayor que 40 s; el modelo lo declara como supuesto, no como promesa."
+        ],
+        "pruebaEscritorio": [
+          "Recomputado: 0.20+0.80/4=0.40 → 40 s y aceleración 2.5; techo 1/0.20=5. Duplicar procesadores de 4 a 8 daría 100×(0.20+0.10)=30 s, ganancia decreciente."
+        ]
+      },
+      "ejercicios": [
+        {
+          "id": "u4e1",
+          "titulo": "Amdahl con 90 % paralelo",
+          "enunciado": "Fracción paralela de 90 % y 8 procesadores, reparto perfecto sin comunicación. Calcula la aceleración y el techo.",
+          "pista": "Aceleración = 1 / ((1−p) + p/n).",
+          "solucion": "Aceleración = 1/(0.10 + 0.90/8) = 1/(0.10+0.1125) = 1/0.2125 ≈ 4.71. Techo con infinitos procesadores: 1/0.10 = 10."
+        },
+        {
+          "id": "u4e2",
+          "titulo": "Compartida o distribuida",
+          "enunciado": "Caso A: 8 núcleos de un servidor procesan una imagen compartiendo el arreglo de píxeles. Caso B: 50 servidores independientes atienden peticiones web sin estado compartido. ¿Qué modelo de memoria describe cada caso y qué costo hay que vigilar?",
+          "pista": "Pregúntate si comparten espacio de direcciones o se mandan mensajes.",
+          "solucion": "A es memoria compartida: vigilar sincronización y contención al escribir el arreglo. B es memoria distribuida: vigilar costo y latencia de comunicación entre nodos, aunque cada petición sea independiente."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "u4p1",
+          "enunciado": "Según Amdahl, ¿qué limita la aceleración al añadir procesadores?",
+          "opciones": [
+            {
+              "texto": "La frecuencia del bus únicamente",
+              "correcta": false,
+              "retroalimentacion": "El bus puede limitar en la práctica, pero el techo de Amdahl viene de la fracción secuencial."
+            },
+            {
+              "texto": "La fracción secuencial que no se puede paralelizar",
+              "correcta": true,
+              "retroalimentacion": "Aunque n crezca, esa fracción sigue tardando lo mismo y fija el techo 1/s."
+            },
+            {
+              "texto": "El tamaño de la caché L1",
+              "correcta": false,
+              "retroalimentacion": "La caché afecta rendimiento, no es el término de la ley de Amdahl."
+            }
+          ]
+        },
+        {
+          "id": "u4p2",
+          "enunciado": "En memoria distribuida, ¿cómo cooperan los nodos?",
+          "opciones": [
+            {
+              "texto": "Leyendo y escribiendo las mismas direcciones físicas",
+              "correcta": false,
+              "retroalimentacion": "Eso es memoria compartida."
+            },
+            {
+              "texto": "Intercambiando mensajes, porque cada nodo tiene su memoria",
+              "correcta": true,
+              "retroalimentacion": "La comunicación explícita es el mecanismo y también su costo."
+            },
+            {
+              "texto": "Compartiendo registros del procesador",
+              "correcta": false,
+              "retroalimentacion": "Los registros son internos de cada CPU, no un medio entre nodos."
+            }
+          ]
+        },
+        {
+          "id": "u4p3",
+          "enunciado": "¿Por qué 4 procesadores no siempre dan aceleración 4?",
+          "opciones": [
+            {
+              "texto": "Porque la parte secuencial y los costos de comunicación/sincronización no se reparten",
+              "correcta": true,
+              "retroalimentacion": "Amdahl más sobrecostos reales explican la ganancia menor que el ideal."
+            },
+            {
+              "texto": "Porque los procesadores se turnan un solo núcleo",
+              "correcta": false,
+              "retroalimentacion": "Si hay 4 procesadores reales trabajan a la vez; el límite es otro."
+            },
+            {
+              "texto": "Porque el programa se vuelve secuencial al compilar",
+              "correcta": false,
+              "retroalimentacion": "Compilar no elimina el paralelismo declarado; el límite es la fracción no paralelizable."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "unican-arquitectura",
+        "cinvestav-curso",
+        "uc3m-estructura"
+      ]
+    }
+  ],
+  "recursos": [
+    {
+      "id": "uc3m-estructura",
+      "url": "https://ocw.uc3m.es/mod/page/view.php?id=1563",
+      "titulo": "Estructura de Computadores: Material de clase",
+      "autor": "Félix García Carballeira et al., Grupo ARCOS, Universidad Carlos III de Madrid (OCW)",
+      "idioma": "es",
+      "tipo": "curso",
+      "unidadIds": [
+        "1",
+        "2",
+        "4"
+      ],
+      "seccion": "Tema 1 introducción y ciclo de instrucción; Tema 4 el procesador; Tema 5 jerarquía de memoria §5.2 caché; Tema 6 E/S §6.1",
+      "minuto": null,
+      "acceso": "sin registro visible para leer materiales; sin certificado",
+      "costo": "gratis",
+      "licencia": "no consta en la página revisada; enlazar al OCW, no redistribuir PDF",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado por lectura web 2026-12-12; curl directo devolvió respuesta vacía (000) en dos intentos, revalidar antes de publicar"
+    },
+    {
+      "id": "unican-arquitectura",
+      "url": "https://ocw.unican.es/course/view.php?id=150",
+      "titulo": "Arquitectura e Ingeniería de Computadores (2011)",
+      "autor": "Valentín Puente Varona y Pablo Abad Fidalgo, Universidad de Cantabria (OCW)",
+      "idioma": "es",
+      "tipo": "curso",
+      "unidadIds": [
+        "1",
+        "4"
+      ],
+      "seccion": "Tema 1 rendimiento; Temas 3–4 jerarquía de memoria; Temas 5–7 segmentación; Temas 8–10 multiprocesadores; práctica PR-F-002 jerarquía de memoria",
+      "minuto": null,
+      "acceso": "sin registro visible; sin certificado",
+      "costo": "gratis",
+      "licencia": "no consta en la página revisada; enlazar al OCW, no redistribuir",
+      "consulta": "2026-12-12",
+      "estado": "pendiente",
+      "estadoVerificacion": "programa verificado por lectura web 2026-12-12; curl directo devolvió respuesta vacía (000), revalidar antes de publicar; material de 2011"
+    },
+    {
+      "id": "cinvestav-curso",
+      "url": "https://delta.cs.cinvestav.mx/~fraga/Cursos/Arquitectura/2026/index.html",
+      "titulo": "Curso: Arquitectura de Computadoras (enero–abril 2026)",
+      "autor": "Luis Gerardo de la Fraga, Cinvestav",
+      "idioma": "es",
+      "tipo": "curso",
+      "unidadIds": [
+        "4"
+      ],
+      "seccion": "Apuntes de arquitectura RISC y tareas 6–7 de medición/mejora del rendimiento (throughput)",
+      "minuto": null,
+      "acceso": "sin registro; página pública",
+      "costo": "gratis",
+      "licencia": "no consta; enlazar al sitio del autor, no redistribuir",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado HTTP 200 el 2026-12-12; nivel posgrado (Verilog/FPGA), complemento, no introductorio"
+    },
+    {
+      "id": "uji-libro",
+      "url": "https://lorca.act.uji.es/libro/introARM/introARM_2020.pdf",
+      "titulo": "Introducción a la arquitectura de computadores con QtARMSim y Arduino (2020)",
+      "autor": "Barrachina Mir et al., Universitat Jaume I",
+      "idioma": "es",
+      "tipo": "libro abierto",
+      "unidadIds": [
+        "1",
+        "2",
+        "3"
+      ],
+      "seccion": "Cap. 1 componentes, procesador, buses y memoria; §3.1 números; cap. 8 E/S; §10.3 buses y controladores",
+      "minuto": null,
+      "acceso": "sin registro; descarga directa del PDF",
+      "costo": "gratis",
+      "licencia": "CC BY-SA 4.0 declarada en el libro",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado HTTP 200 el 2026-12-12; no profundiza caché, paralelismo ni rendimiento cuantitativo"
+    },
+    {
+      "id": "utp-folleto",
+      "url": "https://ridda2.utp.ac.pa/bitstream/handle/123456789/13474/Folleto%20Organizaci%C3%B3n%20y%20Arquitectura%20de%20Computadoras.pdf?sequence=1&isAllowed=y",
+      "titulo": "Folleto de Organización y Arquitectura de Computadoras (2019)",
+      "autor": "Carlos A. Rovetto, Universidad Tecnológica de Panamá",
+      "idioma": "es",
+      "tipo": "libro abierto",
+      "unidadIds": [
+        "1",
+        "2",
+        "3"
+      ],
+      "seccion": "Cap. I componentes; cap. II ciclo de instrucción y buses; cap. III jerarquía y caché; cap. IV E/S programada, interrupciones y DMA",
+      "minuto": null,
+      "acceso": "sin registro; repositorio institucional",
+      "costo": "gratis",
+      "licencia": "CC BY-NC-SA 4.0 declarada en portada",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado HTTP 200 el 2026-12-12; nivel introductorio, sin paralelismo ni rendimiento cuantitativo"
+    },
+    {
+      "id": "wepsim",
+      "url": "https://wepsim.github.io",
+      "titulo": "WepSIM — Web Elemental Processor SIMulator",
+      "autor": "Grupo ARCOS, Universidad Carlos III de Madrid",
+      "idioma": "es",
+      "tipo": "práctica interactiva",
+      "unidadIds": [
+        "2"
+      ],
+      "seccion": "Simulador paso a paso de instrucciones/microinstrucciones; manual en español caps. 1–2",
+      "minuto": null,
+      "acceso": "sin registro; solo navegador",
+      "costo": "gratis",
+      "licencia": "el sitio menciona LGPL sin versión exacta; no se afirma versión",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado HTTP 200 el 2026-12-12; no simula caché"
+    },
+    {
+      "id": "cpulator",
+      "url": "https://cpulator.01xz.net/",
+      "titulo": "CPUlator Computer System Simulator",
+      "autor": "Proyecto CPUlator",
+      "idioma": "en",
+      "tipo": "práctica interactiva",
+      "unidadIds": [
+        "2"
+      ],
+      "seccion": "Quick Start: compilar, cargar y ejecutar paso a paso (ARMv7/RISC-V/MIPS); dispositivos de E/S con interrupciones",
+      "minuto": null,
+      "acceso": "sin registro; navegador (WebAssembly); el ensamblador sube el código al servidor según su documentación",
+      "costo": "gratis",
+      "licencia": "no consta en la documentación revisada; enlazar, no redistribuir",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado HTTP 200 el 2026-12-12; sustituto en inglés, interfaz no recomendada en pantallas táctiles móviles"
+    },
+    {
+      "id": "nand2tetris",
+      "url": "https://www.nand2tetris.org/",
+      "titulo": "Nand2Tetris / The Elements of Computing Systems",
+      "autor": "Noam Nisan y Shimon Schocken",
+      "idioma": "en",
+      "tipo": "curso y práctica",
+      "unidadIds": [
+        "1",
+        "2"
+      ],
+      "seccion": "Proyectos 1–2 lógica y ALU; proyecto 3 memoria; proyecto 5 CPU y computadora Hack",
+      "minuto": null,
+      "acceso": "sin registro en el sitio de los autores; Coursera es de pago con certificado, sin afirmar auditoría gratuita",
+      "costo": "gratis en el sitio de los autores; certificado de pago vía Coursera",
+      "licencia": "«free and open-source» en entorno sin fines de lucro según el sitio; sin licencia estándar nombrada en la página revisada",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado HTTP 200 el 2026-12-12; sustituto en inglés para ALU/CPU, sin caché ni paralelismo"
+    },
+    {
+      "id": "mit-6004",
+      "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c9/c9s1/",
+      "titulo": "MIT OCW 6.004 Computation Structures (Spring 2017)",
+      "autor": "Massachusetts Institute of Technology, OpenCourseWare",
+      "idioma": "en",
+      "tipo": "curso",
+      "unidadIds": [
+        "2"
+      ],
+      "seccion": "Capítulo 9 §9.1: modelo Von Neumann, programa almacenado e ISA (láminas 12–17 y 21–25)",
+      "minuto": null,
+      "acceso": "sin registro; sin certificado ni crédito",
+      "costo": "gratis",
+      "licencia": "CC BY-NC-SA 4.0 según términos de MIT OCW",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado HTTP 200 el 2026-12-12; sustituto en inglés"
+    },
+    {
+      "id": "riscv-manual",
+      "url": "https://docs.riscv.org/reference/isa/v20260120/unpriv/rv32.html",
+      "titulo": "The RISC-V Instruction Set Manual, Volume I: Unprivileged Architecture",
+      "autor": "RISC-V International (eds. Waterman y Asanović)",
+      "idioma": "en",
+      "tipo": "manual oficial",
+      "unidadIds": [
+        "2"
+      ],
+      "seccion": "§1.1 RV32I: modelo del programador (x0–x31, pc), formatos de instrucción e instrucciones de cómputo entero",
+      "minuto": null,
+      "acceso": "sin registro; lectura web directa",
+      "costo": "gratis",
+      "licencia": "CC BY 4.0 declarada en el manual",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado HTTP 200 el 2026-12-12; referencia oficial, no texto introductorio"
+    },
+    {
+      "id": "arm-manual",
+      "url": "https://developer.arm.com/documentation/ddi0487/mc",
+      "titulo": "Arm Architecture Reference Manual for A-profile architecture (DDI 0487)",
+      "autor": "Arm Ltd.",
+      "idioma": "en",
+      "tipo": "manual oficial",
+      "unidadIds": [
+        "2",
+        "3"
+      ],
+      "seccion": "Parte A, cap. A1 §A1.1: modelo de elemento de procesamiento, AArch64/AArch32, arquitectura RISC",
+      "minuto": null,
+      "acceso": "lectura web sin registro comprobada; PDF desde la pestaña Downloads del sitio",
+      "costo": "gratis para consultar en línea",
+      "licencia": "propietaria de Arm; enlazar al editor oficial, no redistribuir",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado HTTP 200 el 2026-12-12; nivel avanzado, contraste de ISA comercial"
+    }
+  ],
+  "herramienta": {
+    "titulo": "Recorrido del ciclo de instrucción en un procesador didáctico",
+    "estado": "borrador",
+    "ejemploPrecargado": "Programa LOAD R1,[10]; LOAD R2,[11]; ADD R3,R1,R2; STORE [12],R3; HALT con memoria[10]=7 y memoria[11]=5; avance fetch-decode-execute paso a paso con PC, IR y registros en tabla accesible, memoria editable acotada, instrucción desconocida rechazada conservando el último estado válido y reinicio.",
+    "estadoOriginal": "especificada"
+  }
+}
