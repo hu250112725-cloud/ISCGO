@@ -1,0 +1,847 @@
+{
+  "clave": "ACA-0910",
+  "nombre": "Taller de Investigación II",
+  "semestre": 8,
+  "creditos": 4,
+  "satca": "0-4-4",
+  "estado": "borrador",
+  "competencias": [
+    "Consolida el protocolo para ejecutar la investigación y obtener productos para su exposición, defensa y gestión de su transcendencia [sic] (programa §4, p. 4).",
+    "Analiza y conforma la actualización del protocolo de investigación para darle seguimiento (competencia específica Tema 1, programa §7, p. 5).",
+    "Realiza el proyecto de investigación ante diversos escenarios con actitud crítica y constructiva para la solución de problemas relacionados con su campo profesional (competencia específica Tema 2, programa §7, p. 6).",
+    "Desarrolla la presentación escrita y oral del proyecto mediante el uso de TIC's para su argumentación profesional en plenaria o sínodo (competencia específica Tema 3, programa §7, p. 6)."
+  ],
+  "previos": [
+    "Aplica los elementos de la investigación documental para elaborar escritos académicos de su entorno profesional (competencia previa, programa §5, p. 4).",
+    "Elabora un protocolo de investigación en el que presenta soluciones científico-tecnológicas a problemáticas relacionadas con su campo profesional en diversos contextos (competencia previa, programa §5, p. 4)."
+  ],
+  "pendientes": [
+    "Revisión cruzada de Dot (incluidos el conteo de 34 nodos con la estructura interna de 3.1 y la variante de semestre 7 del programa frente a 8 de MALLA) antes de marcar revisada",
+    "Programa local TSJ/TecMM y versión posterior a mayo 2016 no localizados",
+    "Curso completo en español de tesis/protocolo y defensa con gratuidad verificada no localizado; curso UPV/edX sin auditoría/precio verificados en ficha",
+    "Simulador de defensa ante sínodo gratuito en español no localizado; la guía Anáhuac es de otra institución y nivel maestría",
+    "Licencias por cerrar: versión CC del libro UAB, licencia específica de jamovi, edX, Zotero, guía Anáhuac, APA y COPE no constan",
+    "Revalidar enlaces en sesión privada antes del PR e integrar en rama de Muse con aprobación de Juan"
+  ],
+  "fuentes": [
+    {
+      "id": "programa-aca-0910-lerdo",
+      "url": "https://www.lerdo.tecnm.mx/images/descargas/reticulas/ISIC-2010-224/ACA-0910_taller_de_investigacion_ii.pdf",
+      "institucion": "Tecnológico Nacional de México (alojado por el IT de Lerdo)",
+      "version": "©TecNM mayo 2016",
+      "paginas": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "paginasTexto": "1-9",
+      "consulta": "2026-12-12",
+      "tipo": "programa-oficial",
+      "estadoVerificacion": "verificado-fuente-principal-referencia-inicial"
+    },
+    {
+      "id": "programa-aca-0910-tepic",
+      "url": "https://st03.tepic.tecnm.mx/files/asignaturas/ACA-0910_Taller_de_Investigacion_II.pdf",
+      "institucion": "Tecnológico Nacional de México (alojado por el IT de Tepic)",
+      "version": "©TecNM mayo 2016",
+      "paginas": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "paginasTexto": "1-9",
+      "consulta": "2026-12-12",
+      "tipo": "programa-oficial",
+      "estadoVerificacion": "verificado-identico-byte-a-byte-a-lerdo"
+    },
+    {
+      "id": "programa-aca-0910-puerto-penasco",
+      "url": "https://www.puertopenasco.tecnm.mx/wp-content/uploads/2024/09/AC010-Taller-de-Investigacion-II.pdf",
+      "institucion": "Tecnológico Nacional de México, campus Puerto Peñasco",
+      "version": "©TecNM mayo 2016",
+      "paginas": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "paginasTexto": "1-9",
+      "consulta": "2026-12-12",
+      "tipo": "programa-oficial",
+      "estadoVerificacion": "verificado-corroboracion-nombre-archivo-AC010"
+    },
+    {
+      "id": "compendio-sur-yucatan-8vo",
+      "url": "https://suryucatan.tecnm.mx/wp-content/uploads/2020/06/Temario-8vo-Semestre.pdf",
+      "institucion": "Instituto Tecnológico Superior del Sur del Estado de Yucatán",
+      "version": "©TecNM mayo 2016 (programa ACA-0910 en pp. 22-30 del compendio de 55 pp.)",
+      "paginas": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "paginasTexto": "22-30",
+      "consulta": "2026-12-12",
+      "tipo": "programa-oficial",
+      "estadoVerificacion": "verificado-corroboracion",
+      "urlOriginal": "http://suryucatan.tecnm.mx/wp-content/uploads/2020/06/Temario-8vo-Semestre.pdf"
+    },
+    {
+      "id": "indice-isc-tepic",
+      "url": "https://www.tepic.tecnm.mx/ofertaeducativa/licenciatura/ingenieria-en-sistemas-computacionales",
+      "institucion": "Instituto Tecnológico de Tepic",
+      "version": "ISIC-2010-224",
+      "paginas": [
+        0,
+        4,
+        8,
+        43,
+        910
+      ],
+      "paginasTexto": "fila 43: ACA-0910, HT 0, HP 4, 4 créditos, semestre 8",
+      "consulta": "2026-12-12",
+      "tipo": "indice-oficial",
+      "estadoVerificacion": "verificado"
+    }
+  ],
+  "unidades": [
+    {
+      "id": "1",
+      "titulo": "Evaluación y complementación del protocolo de investigación",
+      "objetivo": "[Oficial] Analiza y conforma la actualización del protocolo de investigación para darle seguimiento (competencia específica del Tema 1, programa §7, p. 5).",
+      "resumen": "[Propio] Taller II no empieza de cero: toma el protocolo de Taller I y lo deja ejecutable. Consolidar significa revisar que problema, objetivos, hipótesis o supuestos, marco teórico y metodología se respondan entre sí; completar el marco teórico con fuentes recientes y localizables; convertir cada variable en indicadores observables (operacionalización) y diseñar y validar los instrumentos antes de recolectar datos. Un instrumento no validado produce números, pero no evidencia: si la pregunta mide otra cosa, el análisis posterior solo maquilla el error. La revisión se apoya en un análisis FODA del protocolo y en un plan de trabajo semestral con cronograma y presupuesto, como proponen las actividades oficiales.",
+      "estado": "borrador",
+      "fuenteId": "programa-aca-0910-lerdo",
+      "paginas": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "paginasTexto": "temario §6, p. 4; competencia y actividades §7, p. 5",
+      "subtemas": [
+        {
+          "id": "1.1",
+          "titulo": "Revisión y consolidación del diseño y contenido del protocolo de Taller de investigación I"
+        },
+        {
+          "id": "1.1.1",
+          "titulo": "Estructura del protocolo"
+        },
+        {
+          "id": "1.1.2",
+          "titulo": "Las fuentes de consulta"
+        },
+        {
+          "id": "1.1.3",
+          "titulo": "Marco teórico (desarrollado)"
+        },
+        {
+          "id": "1.1.4",
+          "titulo": "Metodología"
+        },
+        {
+          "id": "1.1.5",
+          "titulo": "Definición de variables y operacionalización"
+        },
+        {
+          "id": "1.1.6",
+          "titulo": "Diseño y validación de instrumentos de recolección de datos"
+        }
+      ],
+      "aplicacion": "[Propio] En sistemas: un prototipo de registro de tutorías no se evalúa afirmando «es más rápido»; se operacionaliza «eficiencia del registro» como tiempo por registro en minutos y errores por registro, se define quién mide, con qué instrumento (bitácora del sistema o cronómetro y formato) y cómo se valida ese formato antes de usarlo con personas reales.",
+      "ejemplo": {
+        "titulo": "Consolidar un protocolo ficticio y validar su instrumento",
+        "etiqueta": "propio",
+        "enunciado": "Consolidar un protocolo ficticio y validar su instrumento",
+        "pasos": [
+          "Caso [Propio] ficticio: protocolo «Prototipo de registro de tutorías» heredado de Taller I. Paso 1, revisión de coherencia: el objetivo dice «mejorar la eficiencia», pero la metodología solo propone una encuesta de opinión; falta medir tiempo, así que se ajusta el objetivo a «medir el tiempo de registro antes y después del prototipo y describir la satisfacción usuaria». Paso 2, marco teórico: se completa con fuentes localizables y recientes sobre registro de actividades y usabilidad, separando antecedentes, conceptos y referentes; ninguna cita se inventa: lo no localizado queda marcado [Pendiente]. Paso 3, operacionalización: variable «eficiencia del registro» → dimensión tiempo → indicador minutos por registro → instrumento bitácora con hora de inicio y fin; variable «satisfacción» → indicador proporción de respuestas favorables en 5 reactivos tipo Likert. Paso 4, validación por juicio de expertos simulada: 4 personas expertas ficticias califican cada reactivo como relevante o no; índice de validez de contenido por reactivo I-CVI = expertas que lo juzgan relevante / 4. Reactivo A: 4/4 = 1.00; reactivo B: 3/4 = 0.75; reactivo C: 2/4 = 0.50. Con el criterio adoptado para este ejercicio [Propio] de conservar sin cambios solo reactivos con I-CVI de 1.00 cuando el panel es pequeño, A se conserva, B se reescribe y se vuelve a juzgar, y C se descarta o se sustituye. Paso 5, FODA breve y plan: fortaleza, protocolo ya delimitado; debilidad, instrumento sin validar (se atiende en este paso); oportunidad, bitácora automática; amenaza, poca disponibilidad de personas usuarias, con cronograma que reserva dos semanas para la recolección."
+        ],
+        "desarrollo": "Caso [Propio] ficticio: protocolo «Prototipo de registro de tutorías» heredado de Taller I. Paso 1, revisión de coherencia: el objetivo dice «mejorar la eficiencia», pero la metodología solo propone una encuesta de opinión; falta medir tiempo, así que se ajusta el objetivo a «medir el tiempo de registro antes y después del prototipo y describir la satisfacción usuaria». Paso 2, marco teórico: se completa con fuentes localizables y recientes sobre registro de actividades y usabilidad, separando antecedentes, conceptos y referentes; ninguna cita se inventa: lo no localizado queda marcado [Pendiente]. Paso 3, operacionalización: variable «eficiencia del registro» → dimensión tiempo → indicador minutos por registro → instrumento bitácora con hora de inicio y fin; variable «satisfacción» → indicador proporción de respuestas favorables en 5 reactivos tipo Likert. Paso 4, validación por juicio de expertos simulada: 4 personas expertas ficticias califican cada reactivo como relevante o no; índice de validez de contenido por reactivo I-CVI = expertas que lo juzgan relevante / 4. Reactivo A: 4/4 = 1.00; reactivo B: 3/4 = 0.75; reactivo C: 2/4 = 0.50. Con el criterio adoptado para este ejercicio [Propio] de conservar sin cambios solo reactivos con I-CVI de 1.00 cuando el panel es pequeño, A se conserva, B se reescribe y se vuelve a juzgar, y C se descarta o se sustituye. Paso 5, FODA breve y plan: fortaleza, protocolo ya delimitado; debilidad, instrumento sin validar (se atiende en este paso); oportunidad, bitácora automática; amenaza, poca disponibilidad de personas usuarias, con cronograma que reserva dos semanas para la recolección.",
+        "verificacion": "Rúbrica [Propio]: objetivo y metodología se corresponden (medir tiempo y describir satisfacción, no solo opinar); cada variable tiene indicador e instrumento observables; I-CVI recomputado 1.00, 0.75 y 0.50 con decisión por reactivo; criterio de corte declarado como propio, no como norma universal; fuentes no localizadas marcadas [Pendiente], sin citas inventadas."
+      },
+      "ejercicios": [
+        {
+          "id": "aca-0910-u1-e1",
+          "titulo": "Operacionalizar una variable de un proyecto de sistemas",
+          "enunciado": "Caso [Propio]: tu proyecto ficticio es una aplicación de recordatorios de entrega de tareas. Operacionaliza la variable «puntualidad de entrega»: define dimensión, indicador, unidad o escala, instrumento y momento de medición. Añade una variable que no puedas medir directamente y explica cómo la harías observable o por qué la retirarías del protocolo.",
+          "pista": "Pregunta: ¿qué vería una persona externa si la variable cambiara?",
+          "solucion": "Solución argumentada [Propio]: una respuesta válida define, por ejemplo, dimensión «entrega en fecha», indicador «porcentaje de tareas entregadas antes de la hora límite», escala 0–100 %, instrumento «registro de la plataforma con marca de tiempo» y medición semanal durante el periodo del estudio. La variable no observable directamente (p. ej. «motivación») se hace observable con indicadores declarados (autorreporte con reactivos validados, frecuencia de uso) reconociendo que son aproximaciones, o se retira si no hay instrumento defendible. Rúbrica: indicador observable y con unidad/escala (2 pts); instrumento y momento explícitos (1 pt); coherencia con el objetivo (1 pt); límite de la medición reconocido (1 pt). Se aceptan otras operacionalizaciones si cumplen la rúbrica."
+        },
+        {
+          "id": "aca-0910-u1-e2",
+          "titulo": "Juzgar reactivos con I-CVI",
+          "enunciado": "Caso [Propio] simulado: 5 personas expertas ficticias juzgan la relevancia de tres reactivos de un cuestionario: D lo juzgan relevante 5, E lo juzgan 4 y F lo juzgan 2. Calcula el I-CVI de cada uno, declara tu criterio de decisión antes de aplicarlo y decide conservar, reescribir o descartar cada reactivo, justificando el caso límite.",
+          "pista": "I-CVI = expertas que juzgan relevante / total de expertas.",
+          "solucion": "Solución argumentada [Propio]: D = 5/5 = 1.00, E = 4/5 = 0.80, F = 2/5 = 0.40. Con un criterio declarado, por ejemplo conservar ≥ 0.80, reescribir entre 0.60 y 0.79 y descartar < 0.60, D y E se conservan (E queda en el límite: conviene registrar la observación de la experta que disintió) y F se descarta o se sustituye. Otro criterio es defendible si se declara antes y se aplica igual a los tres. Rúbrica: cálculos correctos (2 pts); criterio previo y uniforme (1 pt); decisión por reactivo (1 pt); tratamiento del caso límite y del disenso (1 pt)."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "aca-0910-u1-q1",
+          "enunciado": "¿Qué significa operacionalizar una variable?",
+          "opciones": [
+            {
+              "texto": "Convertirla en indicadores observables con instrumento y escala definidos",
+              "correcta": true,
+              "retroalimentacion": "Correcto: sin indicador observable no hay medición defendible (1.1.5)."
+            },
+            {
+              "texto": "Escribir su definición de diccionario en el marco teórico",
+              "correcta": false,
+              "retroalimentacion": "La definición conceptual no basta: falta cómo se observará."
+            },
+            {
+              "texto": "Aplicar el instrumento a toda la población",
+              "correcta": false,
+              "retroalimentacion": "Eso es recolección (Tema 2), posterior al diseño y la validación."
+            }
+          ]
+        },
+        {
+          "id": "aca-0910-u1-q2",
+          "enunciado": "Un reactivo obtiene I-CVI = 0.50 con 4 expertas. ¿Qué procede?",
+          "opciones": [
+            {
+              "texto": "Descartarlo o reescribirlo y volver a someterlo a juicio",
+              "correcta": true,
+              "retroalimentacion": "Correcto: la mitad del panel no lo juzga relevante; no se conserva tal cual."
+            },
+            {
+              "texto": "Conservarlo porque el promedio del cuestionario es alto",
+              "correcta": false,
+              "retroalimentacion": "Un promedio alto no rescata un reactivo que no mide lo que debe."
+            },
+            {
+              "texto": "Aplicarlo y corregir los datos después",
+              "correcta": false,
+              "retroalimentacion": "Los datos de un instrumento no válido no se arreglan en el análisis."
+            }
+          ]
+        },
+        {
+          "id": "aca-0910-u1-q3",
+          "enunciado": "¿Para qué sirve el análisis FODA del protocolo que propone el programa?",
+          "opciones": [
+            {
+              "texto": "Para evaluar el protocolo heredado y decidir qué completar antes de ejecutar",
+              "correcta": true,
+              "retroalimentacion": "Correcto: es la primera actividad oficial del Tema 1 (§7, p. 5)."
+            },
+            {
+              "texto": "Para sustituir el marco teórico",
+              "correcta": false,
+              "retroalimentacion": "El FODA no reemplaza fuentes ni referentes teóricos."
+            },
+            {
+              "texto": "Para calificar a las personas participantes",
+              "correcta": false,
+              "retroalimentacion": "Evalúa el documento y su viabilidad, no a las personas."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "curso-upv-edx",
+        "libro-uab-metodologia",
+        "uab-cap-medicion",
+        "guia-anahuac-defensa",
+        "zotero-guia",
+        "cope-estandares"
+      ],
+      "etiquetas": {
+        "objetivo": "oficial",
+        "temario": "oficial",
+        "resumen": "propio",
+        "aplicacion": "propio",
+        "ejemplo": "propio",
+        "ejercicios": "propio",
+        "preguntas": "propio"
+      }
+    },
+    {
+      "id": "2",
+      "titulo": "Desarrollo de la metodología del proyecto de investigación",
+      "objetivo": "[Oficial] Realiza el proyecto de investigación ante diversos escenarios con actitud crítica y constructiva para la solución de problemas relacionados con su campo profesional (competencia específica del Tema 2, programa §7, p. 6).",
+      "resumen": "[Propio] Aquí el protocolo se ejecuta: se aplican los instrumentos validados, se recolectan y tratan los datos (depuración, codificación, matriz de datos), se analizan contra lo esperado y se proponen ajustes de parámetros o del prototipo. Tratar los datos no es «acomodarlos»: cada exclusión, recodificación o corrección se registra con su motivo, porque otra persona debe poder reproducir el análisis. El análisis compara resultados obtenidos contra esperados y distingue lo que los datos muestran de lo que solo se sospecha; con muestras pequeñas o sin grupo de comparación, las conclusiones se quedan en descripción y no se disfrazan de inferencia.",
+      "estado": "borrador",
+      "fuenteId": "programa-aca-0910-lerdo",
+      "paginas": [
+        4,
+        6,
+        7
+      ],
+      "paginasTexto": "temario §6, p. 4; competencia y actividades §7, p. 6",
+      "subtemas": [
+        {
+          "id": "2.1",
+          "titulo": "Aplicación de los instrumentos y métodos experimentales seleccionados"
+        },
+        {
+          "id": "2.2",
+          "titulo": "Desarrollo de la metodología"
+        },
+        {
+          "id": "2.3",
+          "titulo": "Recolección y tratamiento de datos"
+        },
+        {
+          "id": "2.4",
+          "titulo": "Análisis de resultados"
+        },
+        {
+          "id": "2.5",
+          "titulo": "Propuesta de ajustes de parámetros de la investigación y/o del prototipo"
+        }
+      ],
+      "aplicacion": "[Propio] En sistemas: la bitácora del prototipo produce marcas de tiempo; antes de promediar se revisan registros duplicados, sesiones incompletas y valores imposibles, se documenta cada decisión y solo entonces se calculan medias y se comparan con la meta del protocolo.",
+      "ejemplo": {
+        "titulo": "Analizar tiempos de registro con datos simulados",
+        "etiqueta": "propio",
+        "enunciado": "Analizar tiempos de registro con datos simulados",
+        "pasos": [
+          "Datos [Propio] simulados, declarados como tales: 10 pares de tiempos de registro en minutos, antes y después del prototipo ficticio. Antes: 12, 15, 11, 14, 13, 16, 12, 15, 14, 13 (suma 135, media 13.5, mediana 13.5). Después: 7, 8, 6, 9, 8, 7, 6, 8, 7, 9 (suma 75, media 7.5, mediana 7.5). Paso 1, tratamiento: se verifica que no haya pares incompletos ni valores imposibles y se conserva la tabla cruda; ninguna observación se excluye. Paso 2, análisis: la media baja 6.0 minutos, una reducción del 44.4 % respecto a 13.5; las 10 diferencias individuales son positivas (5, 7, 5, 5, 5, 9, 6, 7, 7, 4). Paso 3, comparación con lo esperado: si la meta del protocolo era reducir al menos 3 minutos, el resultado simulado la supera. Paso 4, límites: son datos simulados con n = 10, sin grupo de comparación y con posible efecto de aprendizaje (la segunda medición siempre es después); por tanto se describe la diferencia, no se afirma causalidad ni se generaliza. Paso 5, ajuste propuesto (2.5): repetir con orden contrabalanceado o grupo de comparación y registrar también errores por registro antes de concluir sobre «eficiencia» completa."
+        ],
+        "desarrollo": "Datos [Propio] simulados, declarados como tales: 10 pares de tiempos de registro en minutos, antes y después del prototipo ficticio. Antes: 12, 15, 11, 14, 13, 16, 12, 15, 14, 13 (suma 135, media 13.5, mediana 13.5). Después: 7, 8, 6, 9, 8, 7, 6, 8, 7, 9 (suma 75, media 7.5, mediana 7.5). Paso 1, tratamiento: se verifica que no haya pares incompletos ni valores imposibles y se conserva la tabla cruda; ninguna observación se excluye. Paso 2, análisis: la media baja 6.0 minutos, una reducción del 44.4 % respecto a 13.5; las 10 diferencias individuales son positivas (5, 7, 5, 5, 5, 9, 6, 7, 7, 4). Paso 3, comparación con lo esperado: si la meta del protocolo era reducir al menos 3 minutos, el resultado simulado la supera. Paso 4, límites: son datos simulados con n = 10, sin grupo de comparación y con posible efecto de aprendizaje (la segunda medición siempre es después); por tanto se describe la diferencia, no se afirma causalidad ni se generaliza. Paso 5, ajuste propuesto (2.5): repetir con orden contrabalanceado o grupo de comparación y registrar también errores por registro antes de concluir sobre «eficiencia» completa.",
+        "verificacion": "Rúbrica [Propio]: sumas y medias recomputadas (135/10 = 13.5; 75/10 = 7.5; diferencia 6.0; 6.0/13.5 = 44.4 %); tratamiento documentado sin exclusiones ocultas; comparación contra la meta declarada; límites (simulación, n pequeña, sin comparación, aprendizaje) explícitos; ajuste concreto propuesto. Si se afirma causalidad con estos datos, la respuesta se devuelve a revisión."
+      },
+      "ejercicios": [
+        {
+          "id": "aca-0910-u2-e1",
+          "titulo": "Tratar una matriz de datos con problemas",
+          "enunciado": "Caso [Propio] simulado: tu matriz de 12 registros trae un duplicado exacto, un tiempo de −3 minutos, un campo vacío en satisfacción y un tiempo de 240 minutos cuando el resto está entre 5 y 16. Decide qué haces con cada caso antes de analizar, qué registras en la bitácora de tratamiento y cómo reportas el n final.",
+          "pista": "Distingue error de captura, dato faltante y valor extremo posible.",
+          "solucion": "Solución argumentada [Propio]: el duplicado exacto se elimina una vez y se registra (n baja); −3 es imposible como duración: se busca la fuente, si no se resuelve se marca faltante, nunca se convierte a 3 sin evidencia; el vacío en satisfacción se conserva como faltante y ese análisis usa n menor, declarado; 240 se investiga: si fue una sesión abandonada según la bitácora se excluye con motivo, si es real se conserva y se reporta también la mediana. Rúbrica: decisión por caso con motivo (2 pts); bitácora de tratamiento reproducible (1 pt); n final y faltantes reportados (1 pt); ninguna corrección inventada (1 pt)."
+        },
+        {
+          "id": "aca-0910-u2-e2",
+          "titulo": "Reescribir una conclusión que sobrepasa los datos",
+          "enunciado": "Caso [Propio]: con los datos simulados del ejemplo (n = 10, sin grupo de comparación), una estudiante concluye: «Queda demostrado que el prototipo hace 44 % más eficiente a cualquier institución». Señala cada sobrepaso y reescribe la conclusión de forma defendible, indicando qué ajuste de diseño permitiría una afirmación más fuerte.",
+          "pista": "Revisa causalidad, generalización y qué variable se midió en realidad.",
+          "solucion": "Solución argumentada [Propio]: sobrepasos: «demostrado» con n = 10 simulado; causalidad sin comparación ni control del aprendizaje; generalización a «cualquier institución» desde un solo contexto ficticio; «eficiente» cuando solo se midió tiempo, no errores ni costo. Reescritura válida: «En los 10 pares simulados, el tiempo medio de registro bajó de 13.5 a 7.5 minutos; para atribuirlo al prototipo se requiere un diseño con comparación y medición de errores». Rúbrica: identifica al menos tres sobrepasos (2 pts); reescritura acotada a los datos (2 pts); ajuste de diseño pertinente (1 pt)."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "aca-0910-u2-q1",
+          "enunciado": "¿Qué debe pasar con un dato extremo antes de analizar?",
+          "opciones": [
+            {
+              "texto": "Investigarse y documentar la decisión de conservarlo o excluirlo",
+              "correcta": true,
+              "retroalimentacion": "Correcto: el tratamiento se registra para que el análisis sea reproducible (2.3)."
+            },
+            {
+              "texto": "Borrarse siempre para que la media se vea mejor",
+              "correcta": false,
+              "retroalimentacion": "Excluir sin motivo es manipular el resultado."
+            },
+            {
+              "texto": "Sustituirse por la media sin avisar",
+              "correcta": false,
+              "retroalimentacion": "Eso inventa un dato y oculta el faltante."
+            }
+          ]
+        },
+        {
+          "id": "aca-0910-u2-q2",
+          "enunciado": "Con n = 10, sin grupo de comparación y medición antes/después, ¿qué afirmación es defendible?",
+          "opciones": [
+            {
+              "texto": "Describir la diferencia observada y sus límites",
+              "correcta": true,
+              "retroalimentacion": "Correcto: sin comparación no hay base para atribuir causalidad."
+            },
+            {
+              "texto": "Demostrar que el prototipo causa la mejora en general",
+              "correcta": false,
+              "retroalimentacion": "El efecto de aprendizaje y el contexto no están controlados."
+            },
+            {
+              "texto": "Generalizar a todas las instituciones",
+              "correcta": false,
+              "retroalimentacion": "Una muestra pequeña y local no sostiene esa generalización."
+            }
+          ]
+        },
+        {
+          "id": "aca-0910-u2-q3",
+          "enunciado": "¿Qué es la propuesta de ajustes del subtema 2.5?",
+          "opciones": [
+            {
+              "texto": "Cambios fundamentados a parámetros de la investigación o del prototipo según los resultados",
+              "correcta": true,
+              "retroalimentacion": "Correcto: el análisis alimenta una siguiente iteración, no se queda en el número."
+            },
+            {
+              "texto": "Cambiar los objetivos para que coincidan con lo obtenido",
+              "correcta": false,
+              "retroalimentacion": "Eso es mover la meta después de ver el resultado."
+            },
+            {
+              "texto": "Repetir la recolección hasta que salga lo esperado",
+              "correcta": false,
+              "retroalimentacion": "Repetir sin cambiar el diseño solo busca el resultado deseado."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "curso-upv-edx",
+        "libro-uab-metodologia",
+        "uab-cap-datos",
+        "jamovi",
+        "cope-estandares"
+      ],
+      "etiquetas": {
+        "objetivo": "oficial",
+        "temario": "oficial",
+        "resumen": "propio",
+        "aplicacion": "propio",
+        "ejemplo": "propio",
+        "ejercicios": "propio",
+        "preguntas": "propio"
+      }
+    },
+    {
+      "id": "3",
+      "titulo": "Presentación del Informe de investigación",
+      "objetivo": "[Oficial] Desarrolla la presentación escrita y oral del proyecto mediante el uso de TIC's para su argumentación profesional en plenaria o sínodo (competencia específica del Tema 3, programa §7, p. 6).",
+      "resumen": "[Propio] El informe ordena el trabajo en la estructura oficial: preliminares; I Generalidades; II Marco Teórico; III Metodología; IV Resultados obtenidos y discusión; V Conclusiones; y complementarios (fuentes y anexos). La regla de oro es la trazabilidad: cada objetivo del apartado I debe tener su resultado en el IV y su conclusión en el V, y ninguna conclusión puede afirmar algo que el IV no mostró. La presentación oral ante sínodo no repite el informe: argumenta problema, método, resultados y límites en el tiempo asignado y responde preguntas con evidencia localizada en el documento, no de memoria.",
+      "estado": "borrador",
+      "fuenteId": "programa-aca-0910-lerdo",
+      "paginas": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "paginasTexto": "temario §6, pp. 4–5; competencia y actividades §7, p. 6",
+      "subtemas": [
+        {
+          "id": "3.1",
+          "titulo": "Elementos que integran el informe de investigación"
+        },
+        {
+          "id": "3.1-preliminares",
+          "titulo": "Preliminares: portada, agradecimientos, resumen, índice e introducción"
+        },
+        {
+          "id": "3.1-I",
+          "titulo": "I. Generalidades del proyecto"
+        },
+        {
+          "id": "3.1-I-1.1",
+          "titulo": "1.1 Descripción del problema"
+        },
+        {
+          "id": "3.1-I-1.2",
+          "titulo": "1.2 Planteamiento del problema"
+        },
+        {
+          "id": "3.1-I-1.3",
+          "titulo": "1.3 Objetivos"
+        },
+        {
+          "id": "3.1-I-1.4",
+          "titulo": "1.4 Hipótesis o supuestos"
+        },
+        {
+          "id": "3.1-I-1.5",
+          "titulo": "1.5 Justificación"
+        },
+        {
+          "id": "3.1-II",
+          "titulo": "II. Marco Teórico"
+        },
+        {
+          "id": "3.1-II-2.1",
+          "titulo": "2.1 Antecedentes o marco histórico"
+        },
+        {
+          "id": "3.1-II-2.2",
+          "titulo": "2.2 Marco conceptual"
+        },
+        {
+          "id": "3.1-II-2.3",
+          "titulo": "2.3 Marco referencial"
+        },
+        {
+          "id": "3.1-III",
+          "titulo": "III. Metodología"
+        },
+        {
+          "id": "3.1-III-3.1",
+          "titulo": "3.1 Población o universo / muestra"
+        },
+        {
+          "id": "3.1-III-3.2",
+          "titulo": "3.2 Tipo de estudio"
+        },
+        {
+          "id": "3.1-III-3.3",
+          "titulo": "3.3 Descripción del instrumento"
+        },
+        {
+          "id": "3.1-III-3.4",
+          "titulo": "3.4 Procedimiento de recolección (diseño del experimento, trabajo de campo)"
+        },
+        {
+          "id": "3.1-III-3.5",
+          "titulo": "3.5 Procedimiento de manejo estadístico de la información"
+        },
+        {
+          "id": "3.1-IV",
+          "titulo": "IV. Resultados obtenidos y discusión"
+        },
+        {
+          "id": "3.1-V",
+          "titulo": "V. Conclusiones"
+        },
+        {
+          "id": "3.1-complementarios",
+          "titulo": "Complementarios o finales: Fuentes de Información y Anexos"
+        },
+        {
+          "id": "3.2",
+          "titulo": "Presentación oral del producto de investigación o demostración de prototipo, cuando aplique, en plenaria o ante sínodo, con apoyo de medios audiovisuales"
+        }
+      ],
+      "aplicacion": "[Propio] En sistemas: la demostración del prototipo ante el sínodo se prepara con datos de prueba declarados, un guion de respaldo por si falla la red y respuestas a las preguntas previsibles (¿por qué ese instrumento?, ¿qué pasa si…?, ¿cuál es la limitación principal?) apoyadas en la matriz objetivo→resultado→conclusión.",
+      "ejemplo": {
+        "titulo": "Matriz de trazabilidad y guion de defensa del proyecto ficticio",
+        "etiqueta": "propio",
+        "enunciado": "Matriz de trazabilidad y guion de defensa del proyecto ficticio",
+        "pasos": [
+          "Caso [Propio] ficticio, continuación de las unidades 1 y 2. Objetivos del informe (I.3): O1 medir el tiempo de registro antes y después; O2 describir la satisfacción usuaria; O3 estimar el costo de operación mensual. Resultados (IV): R1 tiempo medio simulado 13.5 → 7.5 min (n = 10 pares); R2 encuesta simulada con 8 de 10 respuestas favorables. Conclusiones (V) propuestas: C1 «el tiempo medio bajó en los datos simulados» apoyada en R1; C2 «el prototipo es barato de operar» sin resultado que la apoye. Paso 1, matriz: O1→R1→C1 completo; O2→R2 sin conclusión redactada todavía; O3 sin resultado; C2 sin evidencia. Paso 2, decisiones antes de entregar: redactar la conclusión de O2 acotada a la encuesta simulada; O3 se retira del informe con justificación o se mide, pero no se deja huérfano; C2 se elimina o se convierte en trabajo futuro, porque «barato» no se midió. Paso 3, guion oral [Propio] de 10 minutos: problema y objetivo (2), método e instrumento validado (2), resultados con la tabla de medias (3), límites y ajustes (2), cierre con conclusiones trazables (1). Paso 4, preguntas anticipadas: «¿por qué n = 10?» (piloto simulado, límite declarado), «¿y el efecto de aprendizaje?» (no controlado, ajuste propuesto en 2.5), «¿dónde está el costo?» (retirado con justificación, no afirmado)."
+        ],
+        "desarrollo": "Caso [Propio] ficticio, continuación de las unidades 1 y 2. Objetivos del informe (I.3): O1 medir el tiempo de registro antes y después; O2 describir la satisfacción usuaria; O3 estimar el costo de operación mensual. Resultados (IV): R1 tiempo medio simulado 13.5 → 7.5 min (n = 10 pares); R2 encuesta simulada con 8 de 10 respuestas favorables. Conclusiones (V) propuestas: C1 «el tiempo medio bajó en los datos simulados» apoyada en R1; C2 «el prototipo es barato de operar» sin resultado que la apoye. Paso 1, matriz: O1→R1→C1 completo; O2→R2 sin conclusión redactada todavía; O3 sin resultado; C2 sin evidencia. Paso 2, decisiones antes de entregar: redactar la conclusión de O2 acotada a la encuesta simulada; O3 se retira del informe con justificación o se mide, pero no se deja huérfano; C2 se elimina o se convierte en trabajo futuro, porque «barato» no se midió. Paso 3, guion oral [Propio] de 10 minutos: problema y objetivo (2), método e instrumento validado (2), resultados con la tabla de medias (3), límites y ajustes (2), cierre con conclusiones trazables (1). Paso 4, preguntas anticipadas: «¿por qué n = 10?» (piloto simulado, límite declarado), «¿y el efecto de aprendizaje?» (no controlado, ajuste propuesto en 2.5), «¿dónde está el costo?» (retirado con justificación, no afirmado).",
+        "verificacion": "Rúbrica [Propio]: cada objetivo con resultado o retiro justificado; cada conclusión apoyada en un resultado del apartado IV; C2 sin evidencia detectada y resuelta antes de la defensa; guion con tiempos que suman el total asignado; respuestas anticipadas con evidencia localizada y límites declarados, sin inventar datos."
+      },
+      "ejercicios": [
+        {
+          "id": "aca-0910-u3-e1",
+          "titulo": "Construir y auditar una matriz de trazabilidad",
+          "enunciado": "Caso [Propio]: objetivos O1 «medir errores de captura», O2 «describir satisfacción» y O3 «comparar dos prototipos»; resultados R1 «errores simulados: 9 → 4 por cada 100 registros» y R2 «satisfacción simulada: 7 de 10 favorables»; conclusiones C1 «los errores bajaron en la simulación», C2 «el prototipo A es mejor que el B» y C3 «las personas usuarias están satisfechas». Construye la matriz objetivo→resultado→conclusión, marca huérfanos y sin evidencia, y decide qué se redacta, se retira o se mide antes de entregar.",
+          "pista": "Un objetivo sin resultado y una conclusión sin evidencia son dos problemas distintos.",
+          "solucion": "Solución argumentada [Propio]: O1→R1→C1 completo; O2→R2→C3 completo si C3 se acota a «7 de 10 respuestas simuladas fueron favorables» en vez de afirmar satisfacción general; O3 queda sin resultado porque nunca se compararon dos prototipos, y C2 no tiene evidencia: se retira C2 y O3 se retira con justificación o se deja como trabajo futuro, no como conclusión. Rúbrica: matriz correcta (2 pts); distingue objetivo huérfano de conclusión sin evidencia (1 pt); decisiones previas a la entrega (1 pt); conclusiones acotadas a los datos simulados (1 pt)."
+        },
+        {
+          "id": "aca-0910-u3-e2",
+          "titulo": "Preparar la respuesta a una pregunta del sínodo",
+          "enunciado": "Caso [Propio]: en la defensa ficticia, el sínodo pregunta: «Su muestra es de 10 registros simulados, ¿por qué deberíamos creerle?». Redacta tu respuesta oral en máximo 150 palabras y elige qué mostrarías en pantalla mientras respondes. La respuesta debe reconocer el límite sin rendir el trabajo: qué sí muestra el estudio, qué no, y cuál es el siguiente paso.",
+          "pista": "No defiendas lo que los datos no sostienen; defiende el método y la honestidad del alcance.",
+          "solucion": "Solución argumentada [Propio]: una respuesta válida reconoce que n = 10 simulado no prueba eficacia general, explica que el propósito fue validar instrumento y procedimiento (I-CVI, tratamiento documentado, matriz de trazabilidad), muestra la tabla de medias con su límite y la bitácora de tratamiento, y cierra con el ajuste propuesto (muestra real, comparación, errores). Rúbrica: reconoce el límite sin evasivas (1 pt); separa lo mostrado de lo no mostrado (2 pts); evidencia en pantalla pertinente y localizada (1 pt); siguiente paso concreto (1 pt); extensión y tono profesional (cumple/no cumple)."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "aca-0910-u3-q1",
+          "enunciado": "Una conclusión afirma algo que no aparece en Resultados (IV). ¿Qué procede?",
+          "opciones": [
+            {
+              "texto": "Retirarla, acotarla a lo mostrado o medir lo que falta antes de entregar",
+              "correcta": true,
+              "retroalimentacion": "Correcto: sin resultado que la apoye, la conclusión no es defendible."
+            },
+            {
+              "texto": "Dejarla si suena razonable",
+              "correcta": false,
+              "retroalimentacion": "La plausibilidad no sustituye evidencia localizada."
+            },
+            {
+              "texto": "Moverla al resumen para que se note menos",
+              "correcta": false,
+              "retroalimentacion": "El resumen también debe trazarse a resultados."
+            }
+          ]
+        },
+        {
+          "id": "aca-0910-u3-q2",
+          "enunciado": "¿Cuál es el orden oficial del cuerpo del informe según el programa?",
+          "opciones": [
+            {
+              "texto": "I Generalidades, II Marco Teórico, III Metodología, IV Resultados y discusión, V Conclusiones",
+              "correcta": true,
+              "retroalimentacion": "Correcto: es la estructura de 3.1 en el temario §6, pp. 4–5."
+            },
+            {
+              "texto": "Conclusiones, resultados, marco teórico y metodología",
+              "correcta": false,
+              "retroalimentacion": "Ese orden rompe la trazabilidad objetivo→resultado→conclusión."
+            },
+            {
+              "texto": "Solo introducción, desarrollo y cierre, sin apartados",
+              "correcta": false,
+              "retroalimentacion": "El programa detalla preliminares, apartados I–V y complementarios."
+            }
+          ]
+        },
+        {
+          "id": "aca-0910-u3-q3",
+          "enunciado": "En la presentación oral ante sínodo, ¿qué hace defendible una afirmación?",
+          "opciones": [
+            {
+              "texto": "Poder localizar su evidencia en el informe y declarar sus límites",
+              "correcta": true,
+              "retroalimentacion": "Correcto: argumentar con evidencia y alcance, como pide la competencia del Tema 3."
+            },
+            {
+              "texto": "Repetirla con seguridad aunque no esté en el documento",
+              "correcta": false,
+              "retroalimentacion": "La seguridad no crea evidencia."
+            },
+            {
+              "texto": "Atribuirla a «la literatura» sin fuente localizada",
+              "correcta": false,
+              "retroalimentacion": "Una cita no localizada es una cita inventada a efectos de la defensa."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "guia-anahuac-defensa",
+        "apa-referencias",
+        "zotero-guia",
+        "cope-estandares"
+      ],
+      "etiquetas": {
+        "objetivo": "oficial",
+        "temario": "oficial",
+        "resumen": "propio",
+        "aplicacion": "propio",
+        "ejemplo": "propio",
+        "ejercicios": "propio",
+        "preguntas": "propio"
+      }
+    }
+  ],
+  "recursos": [
+    {
+      "id": "curso-anahuac-edx",
+      "url": "https://www.edx.org/learn/research/universidades-anahuac-fundamentos-de-la-investigacion-cientifica",
+      "titulo": "Fundamentos de la Investigación Científica",
+      "autor": "Universidades Anáhuac (AnahuacX en edX)",
+      "idioma": "es",
+      "tipo": "curso",
+      "unidadIds": [
+        "1"
+      ],
+      "seccion": "Semana 1: El hombre y su realidad; fundamentos epistemológicos y validez del conocimiento (cobertura parcial: no es curso de protocolo ni defensa)",
+      "minuto": null,
+      "acceso": "registro en edX; la ficha muestra «Audit course» y opción de pago para acceso completo y credencial",
+      "costo": "auditoría gratuita según ficha y ayuda de edX (sin certificado ni tareas calificadas); acceso completo/credencial 19 USD observados el 2026-12-12",
+      "licencia": "no consta",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado-con-reserva-cobertura-parcial"
+    },
+    {
+      "id": "curso-upv-edx",
+      "url": "https://www.edx.org/es/learn/data-analysis/universitat-politecnica-de-valencia-tecnicas-cuantitativas-y-cualitativas-para-la-investigacion",
+      "titulo": "Técnicas Cuantitativas y Cualitativas para la Investigación",
+      "autor": "Universitat Politècnica de València (UPValenciaX en edX)",
+      "idioma": "es",
+      "tipo": "curso",
+      "unidadIds": [
+        "1",
+        "2"
+      ],
+      "seccion": "Fuentes de Información para la Investigación; Manejo de Paquetes Estadísticos; Análisis e Interpretación de Datos; Procesos de Investigación Cualitativa; Ética en la Investigación",
+      "minuto": null,
+      "acceso": "registro en edX; la ficha abierta no mostró precio ni opción de auditoría",
+      "costo": "no verificado: no anunciar como gratuito hasta ver la auditoría en el flujo de inscripción",
+      "licencia": "no consta",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado-con-reserva-costo"
+    },
+    {
+      "id": "libro-uab-metodologia",
+      "url": "https://ddd.uab.cat/pub/llibres/2015/129382/metinvsoccuan_presentacioa2015.pdf",
+      "titulo": "Metodología de la Investigación Social Cuantitativa (presentación e índice)",
+      "autor": "Pedro López-Roldán y Sandra Fachelli; Universitat Autònoma de Barcelona (Dipòsit Digital de Documents)",
+      "idioma": "es",
+      "tipo": "libro-abierto",
+      "unidadIds": [
+        "1",
+        "2"
+      ],
+      "seccion": "Parte I Metodología; Parte II Producción; Parte III Análisis (publicado por capítulos)",
+      "minuto": null,
+      "acceso": "lectura/descarga directa del repositorio universitario, sin registro observado",
+      "costo": "gratuito en el repositorio",
+      "licencia": "Creative Commons reconocimiento, no comercial y sin obra derivada según el documento; versión de la licencia no consta",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado-con-reserva-licencia-version"
+    },
+    {
+      "id": "uab-cap-medicion",
+      "url": "https://ddd.uab.cat/pub/caplli/2016/163566/metinvsoccua_a2016_cap2-1.pdf",
+      "titulo": "La medición de los fenómenos sociales (capítulo II.1)",
+      "autor": "López-Roldán y Fachelli; Universitat Autònoma de Barcelona",
+      "idioma": "es",
+      "tipo": "capitulo-libro",
+      "unidadIds": [
+        "1"
+      ],
+      "seccion": "§2 La operativización de los conceptos; §3 Niveles o escalas de medición; §4 Construcción de índices y escalas; §5 Validez y fiabilidad de una medición; §6 El dato y la matriz de datos",
+      "minuto": null,
+      "acceso": "PDF directo del repositorio, sin registro observado",
+      "costo": "gratuito en el repositorio",
+      "licencia": "Creative Commons reconocimiento, no comercial y sin obra derivada según el documento; versión no consta",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado"
+    },
+    {
+      "id": "uab-cap-datos",
+      "url": "https://ddd.uab.cat/pub/caplli/2015/129381/metinvsoccuan_cap3-2a2015.pdf",
+      "titulo": "Preparación de los datos para el análisis (capítulo III.2)",
+      "autor": "López-Roldán y Fachelli; Universitat Autònoma de Barcelona",
+      "idioma": "es",
+      "tipo": "capitulo-libro",
+      "unidadIds": [
+        "2"
+      ],
+      "seccion": "§1 Creación e identificación de los datos; §2 Transformación de los datos (recodificación, cálculo de variables, recuento de valores); ejemplos con SPSS y R, procedimiento transferible a jamovi",
+      "minuto": null,
+      "acceso": "PDF directo del repositorio, sin registro observado",
+      "costo": "gratuito en el repositorio (SPSS de los ejemplos no es gratuito)",
+      "licencia": "Creative Commons reconocimiento, no comercial y sin obra derivada según el documento; versión no consta",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado"
+    },
+    {
+      "id": "jamovi",
+      "url": "https://www.jamovi.org/",
+      "titulo": "jamovi (hoja de cálculo estadística interactiva)",
+      "autor": "Proyecto jamovi",
+      "idioma": "en",
+      "tipo": "practica-interactiva",
+      "unidadIds": [
+        "2"
+      ],
+      "seccion": "«Point, click, analyze»: arrastrar variables, configurar opciones y ver resultados y gráficas actualizados, con sintaxis de R correspondiente",
+      "minuto": null,
+      "acceso": "escritorio gratuito y sin conexión; nube con plan Guest gratuito e inicio de sesión, sin tarjeta según la página oficial",
+      "costo": "gratuito según la página oficial (escritorio y Guest)",
+      "licencia": "«free and open source» según la página; licencia específica no consta en la página comprobada",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado-con-reserva-licencia"
+    },
+    {
+      "id": "zotero-guia",
+      "url": "https://www.zotero.org/support/quick_start_guide",
+      "titulo": "Zotero Quick Start Guide (gestor de referencias)",
+      "autor": "Zotero Documentation",
+      "idioma": "en",
+      "tipo": "practica-interactiva",
+      "unidadIds": [
+        "1",
+        "3"
+      ],
+      "seccion": "Collect, Organize, Cite, Word Processor Integration, Automatic Bibliographies",
+      "minuto": null,
+      "acceso": "herramienta gratuita según la documentación oficial; sincronización con cuenta de zotero.org",
+      "costo": "gratuito según la documentación oficial",
+      "licencia": "no consta en la página abierta",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado"
+    },
+    {
+      "id": "guia-anahuac-defensa",
+      "url": "https://www.anahuac.mx/veracruz/downloads/guia-tesis-trabajo-aplicativo-maestrias.pdf",
+      "titulo": "Guía para la defensa. Tesis, aplicativo o trabajo en programas de maestría",
+      "autor": "Universidad Anáhuac Veracruz",
+      "idioma": "es",
+      "tipo": "guia-universitaria",
+      "unidadIds": [
+        "1",
+        "3"
+      ],
+      "seccion": "Criterios para la elaboración (marco teórico, variables, validez y confiabilidad); Estructura de la Tesis o Trabajo Aplicativo; Sistema de citación; Revisión del Trabajo; Examen de grado (sínodo, defensa y preguntas en esa institución)",
+      "minuto": null,
+      "acceso": "PDF directo en dominio universitario, sin registro observado",
+      "costo": "gratuito en el sitio universitario",
+      "licencia": "no consta",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado-con-reserva-otra-institucion"
+    },
+    {
+      "id": "apa-referencias",
+      "url": "https://apastyle.apa.org/instructional-aids/creating-reference-list.pdf",
+      "titulo": "Creating an APA Style Reference List Guide (7ª edición)",
+      "autor": "American Psychological Association",
+      "idioma": "en",
+      "tipo": "manual-oficial",
+      "unidadIds": [
+        "1",
+        "3"
+      ],
+      "seccion": "Correspondencia citas–lista de referencias; formato de la lista; autor, fecha, título y fuente; DOI/URL (ayuda breve, no el manual completo)",
+      "minuto": null,
+      "acceso": "PDF en el sitio oficial de APA Style, sin registro observado",
+      "costo": "gratuito en el sitio oficial (no acredita gratuidad del Publication Manual completo)",
+      "licencia": "no consta; documento © 2022",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado"
+    },
+    {
+      "id": "cope-estandares",
+      "url": "https://publicationethics.org/guidance/endorsed-guidance/international-standards-editors-and-authors-wcri-2010",
+      "titulo": "International standards for editors and authors: WCRI 2010",
+      "autor": "Committee on Publication Ethics (COPE) / World Conference on Research Integrity",
+      "idioma": "en",
+      "tipo": "guia-etica",
+      "unidadIds": [
+        "1",
+        "2",
+        "3"
+      ],
+      "seccion": "Key points: presentar resultados con honestidad, sin fabricación, falsificación ni manipulación inapropiada; originalidad y no plagio; responsabilidad por contribuciones",
+      "minuto": null,
+      "acceso": "página oficial accesible sin registro observado",
+      "costo": "gratuito en el sitio oficial",
+      "licencia": "no consta",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado-con-reserva-fecha"
+    }
+  ],
+  "herramienta": {
+    "titulo": "Vinculador de resultados con objetivos y preparación de defensa",
+    "estado": "borrador",
+    "ejemploPrecargado": "Proyecto ficticio de registro de tutorías: O1 y O2 cubiertos, O3 sin resultado, C1 con evidencia y C2 sin evidencia",
+    "estadoOriginal": "especificada-sin-implementar"
+  }
+}

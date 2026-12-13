@@ -1,0 +1,1006 @@
+{
+  "clave": "SCD-1015",
+  "nombre": "Lenguajes y Autómatas I",
+  "semestre": 6,
+  "creditos": 5,
+  "estado": "borrador",
+  "fuentes": [
+    {
+      "id": "programa",
+      "url": "https://st03.tepic.tecnm.mx/files/asignaturas/SCD-1015_Lenguajes_y_Automatas_I.pdf",
+      "institucion": "TecNM · Instituto Tecnológico de Tepic",
+      "version": "Mayo de 2016",
+      "paginas": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "consulta": "2026-12-12"
+    },
+    {
+      "id": "referencia-malla",
+      "url": "https://tlahuac.tecnm.mx/PDFs/sistemascompetencias/6_SCD-1015.pdf",
+      "institucion": "TecNM · Instituto Tecnológico de Tláhuac",
+      "version": "Mayo de 2016",
+      "paginas": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "consulta": "2026-12-12"
+    }
+  ],
+  "competencias": [
+    "Diseñar reconocedores formales, explicar análisis léxico y sintáctico y modelar una máquina de Turing."
+  ],
+  "previos": [
+    "Programa TecNM, sección 5 (p. 5): Usar estructuras de datos y algoritmos de búsqueda y ordenamiento para mejorar una solución."
+  ],
+  "practicas": [
+    "Programa TecNM, sección 8 (p. 10): Comparar traductores y compiladores.",
+    "Programa TecNM, sección 8 (p. 10): Clasificar lenguajes, entornos y utilerías.",
+    "Programa TecNM, sección 8 (p. 10): Identificar componentes léxicos de un programa.",
+    "Programa TecNM, sección 8 (p. 10): Recuperar un alfabeto y formar lenguajes con él.",
+    "Programa TecNM, sección 8 (p. 10): Asociar patrones con tipos léxicos.",
+    "Programa TecNM, sección 8 (p. 10): Diseñar expresiones regulares a partir de un caso.",
+    "Programa TecNM, sección 8 (p. 10): Implementar un reconocedor basado en una expresión regular.",
+    "Programa TecNM, sección 8 (p. 10): Programar lenguajes pequeños representados con AFD.",
+    "Programa TecNM, sección 8 (p. 10): Construir autómatas desde patrones y casos de ejemplo.",
+    "Programa TecNM, sección 8 (p. 10): Convertir AFND a AFD.",
+    "Programa TecNM, sección 8 (p. 10): Definir las reglas de un pequeño lenguaje.",
+    "Programa TecNM, sección 8 (p. 10): Generar el autómata asociado.",
+    "Programa TecNM, sección 8 (p. 10): Comparar generadores léxicos.",
+    "Programa TecNM, sección 8 (p. 10): Ejercitar un generador léxico.",
+    "Programa TecNM, sección 8 (p. 10): Construir un analizador léxico.",
+    "Programa TecNM, sección 8 (p. 10): Dibujar diagramas sintácticos.",
+    "Programa TecNM, sección 8 (p. 10): Construir una GLC para el lenguaje.",
+    "Programa TecNM, sección 8 (p. 10): Comparar generadores sintácticos.",
+    "Programa TecNM, sección 8 (p. 10): Ensayar un generador sintáctico.",
+    "Programa TecNM, sección 8 (p. 10): Construir un parser del lenguaje de ejemplo.",
+    "Programa TecNM, sección 8 (p. 10): Diseñar máquinas de Turing para casos concretos.",
+    "Programa TecNM, sección 8 (p. 10): Simular la configuración de una máquina de Turing."
+  ],
+  "unidades": [
+    {
+      "id": "1",
+      "titulo": "Fundamentos de lenguajes formales",
+      "subtemas": [
+        {
+          "id": "1.1",
+          "resumen": "El alfabeto fija el conjunto finito de símbolos.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "1.2",
+          "resumen": "Una cadena es una secuencia finita; ε tiene longitud cero.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "1.3",
+          "resumen": "Un lenguaje es un conjunto de cadenas; gramáticas y máquinas lo describen.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "1.4",
+          "resumen": "Un traductor lee una representación y produce otra con significado correspondiente.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "1.5",
+          "resumen": "Las fases del compilador pueden incluir léxico, sintaxis, semántica y generación.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        }
+      ],
+      "aplicacion": "Distinguir una secuencia de caracteres del conjunto de secuencias válidas.",
+      "ejemplo": {
+        "enunciado": "Construye cadenas de longitud dos sobre {a,b}.",
+        "pasos": [
+          "Hay dos opciones para cada posición.",
+          "El conjunto completo es {aa, ab, ba, bb}; ε pertenece a Σ*, no a Σ²."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "¿Cuántas cadenas tienen longitud tres sobre {0,1}?",
+          "pista": "Multiplica las opciones por posición.",
+          "solucion": "8."
+        },
+        {
+          "enunciado": "¿Qué distingue ε de ∅?",
+          "pista": "Compara cadena y conjunto.",
+          "solucion": "ε es una cadena; ∅ no tiene elementos. {ε} sí tiene un elemento."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Qué describe Σ*?",
+          "opciones": [
+            {
+              "texto": "Solo las cadenas de longitud uno.",
+              "correcta": false,
+              "retroalimentacion": "Eso corresponde al propio alfabeto como símbolos."
+            },
+            {
+              "texto": "Un único orden de símbolos.",
+              "correcta": false,
+              "retroalimentacion": "Admite todas las secuencias finitas."
+            },
+            {
+              "texto": "Todas las cadenas finitas sobre Σ, incluida ε.",
+              "correcta": true,
+              "retroalimentacion": "La estrella admite cero símbolos."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué representa una fase léxica?",
+          "opciones": [
+            {
+              "texto": "Persistir todo en disco.",
+              "correcta": false,
+              "retroalimentacion": "No es la clasificación léxica."
+            },
+            {
+              "texto": "Agrupar caracteres en tokens.",
+              "correcta": true,
+              "retroalimentacion": "La sintaxis opera sobre los tokens."
+            },
+            {
+              "texto": "Medir el voltaje del equipo.",
+              "correcta": false,
+              "retroalimentacion": "No es traducción."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué es un lenguaje formal?",
+          "opciones": [
+            {
+              "texto": "Un conjunto de cadenas.",
+              "correcta": true,
+              "retroalimentacion": "Puede ser finito o infinito."
+            },
+            {
+              "texto": "Una sola cadena necesariamente.",
+              "correcta": false,
+              "retroalimentacion": "Puede incluir varias o ninguna."
+            },
+            {
+              "texto": "Un símbolo reservado.",
+              "correcta": false,
+              "retroalimentacion": "El símbolo podría aparecer en muchas cadenas."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "programa-1"
+      ]
+    },
+    {
+      "id": "2",
+      "titulo": "Expresiones regulares",
+      "subtemas": [
+        {
+          "id": "2.1",
+          "resumen": "Las expresiones regulares formales se forman con símbolos, unión, concatenación y estrella.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "2.2",
+          "resumen": "Describe primero qué se acepta y contrasta ejemplos de frontera.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "2.3",
+          "resumen": "Ayudan a identificar tokens y formatos; reconocer una forma no verifica su significado.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        }
+      ],
+      "aplicacion": "Comprobar códigos de inventario con prefijo fijo y sufijo binario.",
+      "ejemplo": {
+        "enunciado": "Sea ab(0∪1)* el patrón de etiquetas.",
+        "pasos": [
+          "El prefijo obligatorio es ab.",
+          "ab y ab101 pertenecen; a101 no. La estrella permite que el sufijo sea vacío."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "Escribe una ER para una o más a.",
+          "pista": "Separa primera a de las repeticiones.",
+          "solucion": "aa*."
+        },
+        {
+          "enunciado": "Da un contraejemplo para «(a∪b)* obliga a que aparezcan ambos símbolos».",
+          "pista": "Considera cadenas cortas.",
+          "solucion": "ε pertenece y no tiene ninguno; a pertenece y no tiene b."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Qué acepta a(b*)?",
+          "opciones": [
+            {
+              "texto": "Solo ab.",
+              "correcta": false,
+              "retroalimentacion": "También admite a y abb."
+            },
+            {
+              "texto": "a seguida de cero o más b.",
+              "correcta": true,
+              "retroalimentacion": "La estrella afecta a b."
+            },
+            {
+              "texto": "Cualquier orden de a y b.",
+              "correcta": false,
+              "retroalimentacion": "a solo aparece al inicio."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué operador modela una elección?",
+          "opciones": [
+            {
+              "texto": "Unión.",
+              "correcta": true,
+              "retroalimentacion": "Ofrece dos lenguajes alternativos."
+            },
+            {
+              "texto": "Concatenación.",
+              "correcta": false,
+              "retroalimentacion": "Exige unir un fragmento seguido de otro."
+            },
+            {
+              "texto": "Estrella solamente.",
+              "correcta": false,
+              "retroalimentacion": "Repite un lenguaje, no elige explícitamente dos."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué verifica un patrón de cuatro dígitos?",
+          "opciones": [
+            {
+              "texto": "Que sea un año válido en todo contexto.",
+              "correcta": false,
+              "retroalimentacion": "El contexto puede tener otras reglas."
+            },
+            {
+              "texto": "Que exista en una base de datos.",
+              "correcta": false,
+              "retroalimentacion": "La ER no consulta registros."
+            },
+            {
+              "texto": "La forma del texto.",
+              "correcta": true,
+              "retroalimentacion": "No identifica autenticidad ni significado."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "programa-2",
+        "mit-er"
+      ]
+    },
+    {
+      "id": "3",
+      "titulo": "Autómatas finitos",
+      "subtemas": [
+        {
+          "id": "3.1",
+          "resumen": "El AFD tiene una transición por par estado y símbolo, mientras un AFND puede tener varias o ninguna.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "3.2",
+          "resumen": "La construcción por subconjuntos reúne los estados posibles y, si aplica, cierres ε.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "3.3",
+          "resumen": "La construcción de Thompson conecta fragmentos para unión, concatenación y repetición.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "3.4",
+          "resumen": "La minimización descarta inalcanzables y agrupa estados de comportamiento equivalente.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "3.5",
+          "resumen": "Un caso de reconocimiento exige tabla, estado inicial, finales, alfabeto y pruebas.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        }
+      ],
+      "aplicacion": "Rastrear la paridad de la cantidad de unos en una cadena.",
+      "ejemplo": {
+        "enunciado": "Parte de estado par; 0 conserva estado y 1 invierte.",
+        "pasos": [
+          "Con 101 pasa por impar, impar y par.",
+          "Solo par es final, por lo que 101 se acepta."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "Recorre 111 en el autómata de paridad.",
+          "pista": "Alterna estado por cada uno.",
+          "solucion": "Impar, par, impar; se rechaza."
+        },
+        {
+          "enunciado": "Si el AFND queda en {q0,q2} al consumir todo y q2 es final, ¿acepta?",
+          "pista": "La decisión es existencial.",
+          "solucion": "Sí, basta un camino que termine en q2."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Qué representa un estado de la construcción por subconjuntos?",
+          "opciones": [
+            {
+              "texto": "Un conjunto de estados posibles del AFND.",
+              "correcta": true,
+              "retroalimentacion": "Conserva simultáneamente las alternativas."
+            },
+            {
+              "texto": "Un único símbolo del alfabeto.",
+              "correcta": false,
+              "retroalimentacion": "No describe todos los caminos."
+            },
+            {
+              "texto": "El tamaño del archivo de entrada.",
+              "correcta": false,
+              "retroalimentacion": "No es una variable de la construcción."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Cuándo pueden unirse dos estados al minimizar?",
+          "opciones": [
+            {
+              "texto": "Cuando el nombre empieza igual.",
+              "correcta": false,
+              "retroalimentacion": "El nombre no define comportamiento."
+            },
+            {
+              "texto": "Cuando están dibujados cerca.",
+              "correcta": false,
+              "retroalimentacion": "La geometría no decide equivalencia."
+            },
+            {
+              "texto": "Cuando sus sufijos aceptados coinciden.",
+              "correcta": true,
+              "retroalimentacion": "No deben distinguirse por una continuación."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué se comprueba para ε en el AFD?",
+          "opciones": [
+            {
+              "texto": "Si el nombre contiene ε.",
+              "correcta": false,
+              "retroalimentacion": "El nombre no importa."
+            },
+            {
+              "texto": "Si el estado inicial es final.",
+              "correcta": true,
+              "retroalimentacion": "No se consume ninguna transición."
+            },
+            {
+              "texto": "Si hay tres estados.",
+              "correcta": false,
+              "retroalimentacion": "El número no decide la aceptación."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "programa-3",
+        "jflap"
+      ]
+    },
+    {
+      "id": "4",
+      "titulo": "Análisis léxico",
+      "subtemas": [
+        {
+          "id": "4.1",
+          "resumen": "El scanner transforma caracteres en tokens y conserva posiciones para diagnósticos.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "4.2",
+          "resumen": "Un patrón describe una clase; el lexema es el texto encontrado.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "4.3",
+          "resumen": "La tabla relaciona categorías, ejemplos y prioridades si hay patrones superpuestos.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "4.4",
+          "resumen": "Un carácter fuera del vocabulario genera un error con posición.",
+          "fuenteId": "programa",
+          "paginas": [
+            6
+          ]
+        },
+        {
+          "id": "4.5",
+          "resumen": "Un generador convierte reglas en un reconocedor que debe probarse.",
+          "fuenteId": "programa",
+          "paginas": [
+            6
+          ]
+        },
+        {
+          "id": "4.6",
+          "resumen": "Prueba prefijos comunes, límites de tokens y entradas erróneas.",
+          "fuenteId": "programa",
+          "paginas": [
+            6
+          ]
+        }
+      ],
+      "aplicacion": "Tokenizar un lenguaje reducido para asignaciones escolares.",
+      "ejemplo": {
+        "enunciado": "Analiza total=23+5 en un léxico con identificador, número, asignación y suma.",
+        "pasos": [
+          "Consume total completo como identificador.",
+          "Produce ID, ASIGNA, NÚMERO, SUMA, NÚMERO; conserva los lexemas total, =, 23, + y 5."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "Si «si» es reservada y «silla» es identificador, ¿qué evita separarla como si + lla?",
+          "pista": "Primero aplica coincidencia más larga.",
+          "solucion": "Reconoce silla completa y luego comprueba si el lexema completo es reservado."
+        },
+        {
+          "enunciado": "Con tokens solo para dígitos y +, identifica el error de 7@2.",
+          "pista": "Localiza el primer símbolo no reconocido.",
+          "solucion": "@ en columna 2; informa ese carácter."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Cuál es el lexema de un token NÚMERO para 23?",
+          "opciones": [
+            {
+              "texto": "NÚMERO.",
+              "correcta": false,
+              "retroalimentacion": "Es la categoría."
+            },
+            {
+              "texto": "La gramática completa.",
+              "correcta": false,
+              "retroalimentacion": "No es una parte consumida."
+            },
+            {
+              "texto": "23.",
+              "correcta": true,
+              "retroalimentacion": "Es el fragmento concreto leído."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué evidencia ayuda a corregir un error léxico?",
+          "opciones": [
+            {
+              "texto": "El color de la página.",
+              "correcta": false,
+              "retroalimentacion": "No explica el diagnóstico."
+            },
+            {
+              "texto": "La posición y el símbolo involucrado.",
+              "correcta": true,
+              "retroalimentacion": "Permite localizar el error."
+            },
+            {
+              "texto": "La marca de la computadora.",
+              "correcta": false,
+              "retroalimentacion": "No localiza entrada inválida."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué hace el léxico antes de un análisis sintáctico habitual?",
+          "opciones": [
+            {
+              "texto": "Entrega una secuencia de tokens.",
+              "correcta": true,
+              "retroalimentacion": "El parser usa las categorías."
+            },
+            {
+              "texto": "Demuestra corrección semántica.",
+              "correcta": false,
+              "retroalimentacion": "Eso exige comprobaciones adicionales."
+            },
+            {
+              "texto": "Garantiza que no falten paréntesis.",
+              "correcta": false,
+              "retroalimentacion": "El balance lo maneja la sintaxis."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "programa-4"
+      ]
+    },
+    {
+      "id": "5",
+      "titulo": "Análisis sintáctico",
+      "subtemas": [
+        {
+          "id": "5.1",
+          "resumen": "Una gramática especifica terminales, no terminales, reglas y símbolo inicial.",
+          "fuenteId": "programa",
+          "paginas": [
+            6
+          ]
+        },
+        {
+          "id": "5.2",
+          "resumen": "En una GLC, el lado izquierdo de cada producción contiene un no terminal.",
+          "fuenteId": "programa",
+          "paginas": [
+            6
+          ]
+        },
+        {
+          "id": "5.3",
+          "resumen": "El árbol registra cómo se aplican producciones y qué terminales resultan.",
+          "fuenteId": "programa",
+          "paginas": [
+            6
+          ]
+        },
+        {
+          "id": "5.4",
+          "resumen": "La forma normal de Chomsky restringe producciones a dos variables o un terminal, con excepción controlada de ε.",
+          "fuenteId": "programa",
+          "paginas": [
+            6
+          ]
+        },
+        {
+          "id": "5.5",
+          "resumen": "Un diagrama sintáctico muestra caminos, elección y repetición.",
+          "fuenteId": "programa",
+          "paginas": [
+            6
+          ]
+        },
+        {
+          "id": "5.6",
+          "resumen": "La ambigüedad existe si una cadena admite más de un árbol distinto.",
+          "fuenteId": "programa",
+          "paginas": [
+            6
+          ]
+        },
+        {
+          "id": "5.7",
+          "resumen": "El descenso predictivo y el análisis ascendente construyen reconocimiento en direcciones diferentes.",
+          "fuenteId": "programa",
+          "paginas": [
+            6
+          ]
+        },
+        {
+          "id": "5.8",
+          "resumen": "FIRST estima inicios y FOLLOW posibles siguientes símbolos; llenan la tabla según la producción.",
+          "fuenteId": "programa",
+          "paginas": [
+            6
+          ]
+        },
+        {
+          "id": "5.9",
+          "resumen": "La recuperación puede sincronizarse en delimitadores, manteniendo un diagnóstico explícito.",
+          "fuenteId": "programa",
+          "paginas": [
+            6
+          ]
+        },
+        {
+          "id": "5.10",
+          "resumen": "Un generador construye código a partir de la gramática y reporta conflictos para revisar.",
+          "fuenteId": "programa",
+          "paginas": [
+            6
+          ]
+        }
+      ],
+      "aplicacion": "Desambiguar una expresión dando mayor precedencia a la multiplicación.",
+      "ejemplo": {
+        "enunciado": "Compara a+a*a bajo una gramática sin precedencia.",
+        "pasos": [
+          "Puede agruparse como (a+a)*a o como a+(a*a).",
+          "Separa niveles Expresión, Término y Factor para que pueda reconocerse primero la multiplicación.",
+          "Con a=2 las lecturas dan 8 y 6, mostrando el efecto del árbol."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "Deriva (()) con S→(S) o ε.",
+          "pista": "Aplica dos veces la producción con paréntesis.",
+          "solucion": "S⇒(S)⇒((S))⇒(())."
+        },
+        {
+          "enunciado": "Para S→aA o b con A→ε, calcula FIRST(S).",
+          "pista": "Busca el primer terminal de cada alternativa.",
+          "solucion": "{a,b}; S no deriva ε."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Qué demuestra ambigüedad?",
+          "opciones": [
+            {
+              "texto": "Que una producción tenga nombre largo.",
+              "correcta": false,
+              "retroalimentacion": "No afecta la derivación."
+            },
+            {
+              "texto": "Dos árboles para la misma cadena.",
+              "correcta": true,
+              "retroalimentacion": "Distingue estructura, no solo orden de reescritura."
+            },
+            {
+              "texto": "Que haya varios símbolos.",
+              "correcta": false,
+              "retroalimentacion": "Eso no basta."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué aporta FOLLOW(A)?",
+          "opciones": [
+            {
+              "texto": "Terminales que pueden seguir a A y fin cuando corresponda.",
+              "correcta": true,
+              "retroalimentacion": "Ayuda con producciones anulables."
+            },
+            {
+              "texto": "Solo símbolos que comienzan A.",
+              "correcta": false,
+              "retroalimentacion": "Eso corresponde a FIRST."
+            },
+            {
+              "texto": "Solo los nombres de estados de CPU.",
+              "correcta": false,
+              "retroalimentacion": "No intervienen en gramáticas."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué hace un caso sintáctico válido?",
+          "opciones": [
+            {
+              "texto": "Nunca incluye operadores.",
+              "correcta": false,
+              "retroalimentacion": "Depende del lenguaje."
+            },
+            {
+              "texto": "Tiene todos los nombres declarados por obligación sintáctica.",
+              "correcta": false,
+              "retroalimentacion": "La declaración puede ser una regla semántica."
+            },
+            {
+              "texto": "Usa una secuencia que la gramática genera.",
+              "correcta": true,
+              "retroalimentacion": "Reconoce estructura, no necesariamente significado correcto."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "programa-5"
+      ]
+    },
+    {
+      "id": "6",
+      "titulo": "Máquinas de Turing",
+      "subtemas": [
+        {
+          "id": "6.1",
+          "resumen": "La máquina tiene control finito, una cinta, cabezal y transición que lee, escribe y mueve.",
+          "fuenteId": "programa",
+          "paginas": [
+            6
+          ]
+        },
+        {
+          "id": "6.2",
+          "resumen": "Un diseño modular especifica qué deja cada subrutina en cinta y dónde queda el cabezal.",
+          "fuenteId": "programa",
+          "paginas": [
+            6
+          ]
+        },
+        {
+          "id": "6.3",
+          "resumen": "Reconocer permite no terminar fuera del lenguaje; decidir exige detenerse en toda entrada.",
+          "fuenteId": "programa",
+          "paginas": [
+            6
+          ]
+        }
+      ],
+      "aplicacion": "Modelar una verificación de cinta en papel sin ejecutar programas arbitrarios.",
+      "ejemplo": {
+        "enunciado": "Construye una máquina que reconozca cadenas binarias con al menos un 1.",
+        "pasos": [
+          "En el estado buscar, al leer 0 avanza a la derecha.",
+          "Al leer 1 acepta; al leer blanco rechaza.",
+          "La exploración finita detiene siempre la máquina, por lo que decide el lenguaje."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "Traza 000 en la máquina anterior.",
+          "pista": "Marca la lectura después del último cero.",
+          "solucion": "Avanza por tres ceros, encuentra blanco y rechaza."
+        },
+        {
+          "enunciado": "¿Qué contrato indicaría una subrutina que regresa al inicio de una palabra?",
+          "pista": "Di qué cambia y dónde termina.",
+          "solucion": "Conserva cinta y deja el cabezal en el primer símbolo marcado como inicio."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Qué obliga a terminar incluso para entradas fuera del lenguaje?",
+          "opciones": [
+            {
+              "texto": "Ser una máquina decisora.",
+              "correcta": true,
+              "retroalimentacion": "Debe aceptar o rechazar siempre."
+            },
+            {
+              "texto": "Ser solo reconocedora.",
+              "correcta": false,
+              "retroalimentacion": "Puede entrar en un ciclo fuera del lenguaje."
+            },
+            {
+              "texto": "Tener una cinta en blanco al inicio.",
+              "correcta": false,
+              "retroalimentacion": "No garantiza terminación de cualquier máquina."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué diferencia la cinta de un AFD simple?",
+          "opciones": [
+            {
+              "texto": "El AFD tiene cinta infinita escribible también.",
+              "correcta": false,
+              "retroalimentacion": "El AFD solo cambia su estado al leer."
+            },
+            {
+              "texto": "El autómata finito no tiene estados.",
+              "correcta": false,
+              "retroalimentacion": "Sí tiene un conjunto finito de estados."
+            },
+            {
+              "texto": "Puede usarse como memoria escribible no acotada en el modelo.",
+              "correcta": true,
+              "retroalimentacion": "La máquina lee y escribe en posiciones."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué hace útil la construcción modular?",
+          "opciones": [
+            {
+              "texto": "Eliminar la necesidad de pruebas.",
+              "correcta": false,
+              "retroalimentacion": "La composición debe verificarse."
+            },
+            {
+              "texto": "Contratos sobre cinta, estado y cabezal.",
+              "correcta": true,
+              "retroalimentacion": "Permiten componer partes con condiciones claras."
+            },
+            {
+              "texto": "Ocultar todas las condiciones de entrada.",
+              "correcta": false,
+              "retroalimentacion": "Eso dificulta usar un módulo correctamente."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "programa-6"
+      ]
+    }
+  ],
+  "recursos": [
+    {
+      "id": "programa-1",
+      "url": "https://st03.tepic.tecnm.mx/files/asignaturas/SCD-1015_Lenguajes_y_Automatas_I.pdf#page=5",
+      "titulo": "Programa TecNM: Fundamentos de lenguajes formales",
+      "autor": "Tecnológico Nacional de México",
+      "idioma": "es",
+      "tipo": "programa oficial",
+      "unidad": "1",
+      "seccion": "Temario, unidad 1",
+      "acceso": "PDF público",
+      "licencia": "Licencia de redistribución no constatada; enlace al original.",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "programa-2",
+      "url": "https://st03.tepic.tecnm.mx/files/asignaturas/SCD-1015_Lenguajes_y_Automatas_I.pdf#page=5",
+      "titulo": "Programa TecNM: Expresiones regulares",
+      "autor": "Tecnológico Nacional de México",
+      "idioma": "es",
+      "tipo": "programa oficial",
+      "unidad": "2",
+      "seccion": "Temario, unidad 2",
+      "acceso": "PDF público",
+      "licencia": "Licencia de redistribución no constatada; enlace al original.",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "programa-3",
+      "url": "https://st03.tepic.tecnm.mx/files/asignaturas/SCD-1015_Lenguajes_y_Automatas_I.pdf#page=5",
+      "titulo": "Programa TecNM: Autómatas finitos",
+      "autor": "Tecnológico Nacional de México",
+      "idioma": "es",
+      "tipo": "programa oficial",
+      "unidad": "3",
+      "seccion": "Temario, unidad 3",
+      "acceso": "PDF público",
+      "licencia": "Licencia de redistribución no constatada; enlace al original.",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "programa-4",
+      "url": "https://st03.tepic.tecnm.mx/files/asignaturas/SCD-1015_Lenguajes_y_Automatas_I.pdf#page=5",
+      "titulo": "Programa TecNM: Análisis léxico",
+      "autor": "Tecnológico Nacional de México",
+      "idioma": "es",
+      "tipo": "programa oficial",
+      "unidad": "4",
+      "seccion": "Temario, unidad 4",
+      "acceso": "PDF público",
+      "licencia": "Licencia de redistribución no constatada; enlace al original.",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "programa-5",
+      "url": "https://st03.tepic.tecnm.mx/files/asignaturas/SCD-1015_Lenguajes_y_Automatas_I.pdf#page=6",
+      "titulo": "Programa TecNM: Análisis sintáctico",
+      "autor": "Tecnológico Nacional de México",
+      "idioma": "es",
+      "tipo": "programa oficial",
+      "unidad": "5",
+      "seccion": "Temario, unidad 5",
+      "acceso": "PDF público",
+      "licencia": "Licencia de redistribución no constatada; enlace al original.",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "programa-6",
+      "url": "https://st03.tepic.tecnm.mx/files/asignaturas/SCD-1015_Lenguajes_y_Automatas_I.pdf#page=6",
+      "titulo": "Programa TecNM: Máquinas de Turing",
+      "autor": "Tecnológico Nacional de México",
+      "idioma": "es",
+      "tipo": "programa oficial",
+      "unidad": "6",
+      "seccion": "Temario, unidad 6",
+      "acceso": "PDF público",
+      "licencia": "Licencia de redistribución no constatada; enlace al original.",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "mit-er",
+      "url": "https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/resources/introduction-finite-automata-regular-expressions/",
+      "titulo": "Theory of Computation · Finite Automata and Regular Expressions",
+      "autor": "MIT OpenCourseWare",
+      "idioma": "en",
+      "tipo": "clase",
+      "unidad": "2",
+      "seccion": "Introducción, autómatas y expresiones regulares",
+      "acceso": "Contenido abierto sin sesión en la URL indicada",
+      "licencia": "Licencia específica no constatada; enlace al original.",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "jflap",
+      "url": "https://jflap.org/tutorial/fa/createfa/fa.html",
+      "titulo": "JFLAP · Building a Finite Automaton",
+      "autor": "Proyecto JFLAP",
+      "idioma": "en",
+      "tipo": "manual con práctica",
+      "unidad": "3",
+      "seccion": "Construcción y traza de un autómata; la práctica externa requiere JFLAP instalado",
+      "acceso": "Contenido abierto sin sesión en la URL indicada",
+      "licencia": "Licencia específica no constatada; enlace al original.",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    }
+  ],
+  "herramienta": {
+    "titulo": "Dibujar un autómata finito y seguir una cadena"
+  }
+}

@@ -1,0 +1,1078 @@
+{
+  "clave": "SCA-1025",
+  "nombre": "Taller de Base de Datos",
+  "semestre": 5,
+  "creditos": 4,
+  "satca": "0-4-4",
+  "estado": "borrador",
+  "competencias": [
+    "[Oficial] Implementa bases de datos para apoyar la toma de decisiones considerando las reglas de negocio (§4, p. 5).",
+    "Tema 1: utiliza procedimientos de instalación de SGBD y construye esquemas según las reglas del DDL (§7, p. 7).",
+    "Tema 2: construye expresiones SQL para recuperar información según las reglas del DML (§7, p. 7).",
+    "Tema 3: implementa mecanismos de seguridad básicos mediante otorgamiento o denegación de privilegios (§7, p. 7).",
+    "Tema 4: controla la concurrencia para disminuir problemas de desempeño y/o consistencia (§7, p. 8).",
+    "Tema 5: aplica SQL procedural con procedimientos, funciones y disparadores para automatizar reglas de negocio (§7, p. 8).",
+    "Tema 6: establece conexiones entre el SGBD y un lenguaje de programación mediante cadenas de conexión y/o protocolos (§7, p. 8)."
+  ],
+  "previos": [
+    "Analiza requerimientos y diseña bases de datos según reglas de negocio (§5, p. 5).",
+    "Fundamentos de bases de datos y tópicos avanzados de programación: diseño y modelado, SQL y conectividad con lenguajes huésped (caracterización, p. 1)."
+  ],
+  "pendientes": [
+    "Revisión cruzada de Dot; ninguna unidad revisada.",
+    "PDF inicial de Cancún con HTTP 404 el 2026-12-12; contenido no verificable.",
+    "Programa en tsj.mx/TecMM y versión posterior a mayo 2016 no localizados.",
+    "Curso completo en español de las seis unidades y práctica interactiva en español de procedimientos/disparadores/transacciones no verificados.",
+    "Licencias no constatadas de Khan Academy, freeCodeCamp, SQLBolt, MySQL y Microsoft Learn; enlazar, no redistribuir.",
+    "Ponderaciones de evaluación no constan en el programa oficial.",
+    "Revalidar enlaces en sesión privada antes del PR."
+  ],
+  "alias": [
+    "Taller de Bases de Datos"
+  ],
+  "fuentes": [
+    {
+      "id": "programa-acapulco",
+      "url": "https://acapulco.tecnm.mx/wp-content/uploads/carreras/ingenieria_en_sistemas_computacionales/isc_Materias/5/Taller_de_base_de_datos.pdf",
+      "institucion": "TecNM — Instituto Tecnológico de Acapulco",
+      "version": "©TecNM mayo 2016",
+      "paginas": [
+        1,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "paginasTexto": "10 pp.; §1 p. 1, §4–§5 p. 5, §6 p. 6, §7 pp. 7–8, §8 pp. 8–9, §9 p. 9, §10 pp. 9–10",
+      "consulta": "2026-12-12",
+      "tipo": "programa oficial",
+      "estadoVerificacion": "verificada dentro del PDF: SCA-1025, SATCA 0-4-4, ISC; semestre y retícula no constan en el PDF"
+    },
+    {
+      "id": "programa-tepic",
+      "url": "https://st03.tepic.tecnm.mx/files/asignaturas/SCA-1025_Taller_de_base_de_datos.pdf",
+      "institucion": "TecNM — Instituto Tecnológico de Tepic",
+      "version": "©TecNM mayo 2016",
+      "paginas": [
+        10
+      ],
+      "paginasTexto": "10 pp., binariamente idéntico al de Acapulco",
+      "consulta": "2026-12-12",
+      "tipo": "programa oficial (corroboración)",
+      "estadoVerificacion": "idéntico en tamaño y MD5 al programa de Acapulco; el índice ISC de Tepic lo lista en semestre 5, retícula ISIC-2010-224"
+    },
+    {
+      "id": "indice-tepic",
+      "url": "https://www.tepic.tecnm.mx/ofertaeducativa/licenciatura/ingenieria-en-sistemas-computacionales",
+      "institucion": "TecNM — Instituto Tecnológico de Tepic",
+      "version": "retícula ISIC-2010-224",
+      "paginas": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        27,
+        1025
+      ],
+      "paginasTexto": "n.º 27: SCA-1025, 0-4-4, semestre 5",
+      "consulta": "2026-12-12",
+      "tipo": "índice oficial",
+      "estadoVerificacion": "verificado en destino 2026-12-12"
+    },
+    {
+      "id": "referencia-cancun",
+      "url": "https://www.cancun.tecnm.mx/instituto/academico/licenciatura/Ing-Sistemas/TallerdeBasesdeDatos.pdf",
+      "institucion": "TecNM — Instituto Tecnológico de Cancún (referencia inicial de MALLA.md)",
+      "version": "no consta",
+      "paginas": [],
+      "paginasTexto": "no aplica",
+      "consulta": "2026-12-12",
+      "tipo": "referencia inicial",
+      "estadoVerificacion": "HTTP 404 el 2026-12-12; contenido no verificable, pendiente cotejar"
+    }
+  ],
+  "unidades": [
+    {
+      "id": "1",
+      "titulo": "Lenguaje de definición de datos",
+      "objetivo": "[Oficial] Utiliza procedimientos de instalación de SGBD para diversas plataformas y construye esquemas de base de datos para proyectar las necesidades de un cliente en base a las reglas sintácticas del lenguaje de definición de datos (§7, p. 7).",
+      "resumen": "[Propio] El DDL crea la estructura: tablas con tipos, clave primaria, claves foráneas y restricciones (NOT NULL, UNIQUE, CHECK, DEFAULT) que hacen cumplir las reglas de negocio desde el motor. Instalar el SGBD es el paso previo; en este taller se practica sobre SQLite local desechable, sin servidor ni cuentas. Modificar el esquema con ALTER TABLE debe planearse: agregar una columna con DEFAULT es seguro, cambiar tipos o borrar columnas puede romper datos y consultas existentes.",
+      "estado": "borrador",
+      "fuenteId": "programa-acapulco",
+      "paginas": [
+        6,
+        7,
+        8
+      ],
+      "paginasTexto": "§6 p. 6; §7 pp. 7–8",
+      "subtemas": [
+        {
+          "id": "1.1",
+          "titulo": "Instalación de un SGBD"
+        },
+        {
+          "id": "1.2",
+          "titulo": "Creación del esquema de la base de datos"
+        },
+        {
+          "id": "1.2.a",
+          "titulo": "Modificación del esquema de la base de datos"
+        },
+        {
+          "id": "1.2.b",
+          "titulo": "Aplicación de constraints"
+        }
+      ],
+      "aplicacion": "[Propio] Un sistema de ventas no debería aceptar pedidos de clientes inexistentes ni cantidades negativas: eso no se deja solo a la interfaz, se declara en el esquema con FOREIGN KEY y CHECK, y cualquier aplicación que escriba queda protegida.",
+      "ejemplo": {
+        "titulo": "Crear el esquema de una tienda ficticia y probar sus restricciones",
+        "etiqueta": "propio",
+        "enunciado": "Datos ficticios de práctica. Crea clientes y pedidos con clave primaria, clave foránea y CHECK de cantidad positiva; agrega después una columna de correo con ALTER TABLE y comprueba que un pedido inválido es rechazado. Ejecutado en SQLite 3.45.1 local.",
+        "pasos": [
+          "CREATE TABLE clientes (id INTEGER PRIMARY KEY, nombre TEXT NOT NULL, ciudad TEXT NOT NULL);",
+          "CREATE TABLE pedidos (id INTEGER PRIMARY KEY, cliente_id INTEGER NOT NULL REFERENCES clientes(id), producto TEXT NOT NULL, cantidad INTEGER NOT NULL CHECK (cantidad > 0), precio REAL NOT NULL CHECK (precio >= 0)); con PRAGMA foreign_keys = ON en SQLite.",
+          "ALTER TABLE clientes ADD COLUMN correo TEXT; la columna nueva queda NULL en filas existentes si no se declara DEFAULT.",
+          "INSERT INTO pedidos VALUES (1, 99, 'Teclado', 1, 350.0); es rechazado por clave foránea si el cliente 99 no existe; cantidad 0 o negativa es rechazada por el CHECK."
+        ],
+        "pruebaEscritorio": [
+          "Ejecutado: esquema creado, columna agregada y ambos insertos inválidos rechazados con error de integridad; la tabla queda sin filas inválidas."
+        ]
+      },
+      "ejercicios": [
+        {
+          "id": "u1e1",
+          "titulo": "Restricción de unicidad",
+          "enunciado": "En la tabla clientes ficticia, evita dos clientes con el mismo correo sin prohibir correos desconocidos. Escribe el DDL.",
+          "pista": "UNIQUE admite varios NULL en SQLite y en el SQL estándar.",
+          "solucion": "ALTER TABLE clientes ADD COLUMN correo TEXT UNIQUE; o declararla UNIQUE al crear. Varios NULL coexisten porque NULL no se considera igual a NULL; dos correos iguales no nulos son rechazados."
+        },
+        {
+          "id": "u1e2",
+          "titulo": "Clave foránea y borrado",
+          "enunciado": "¿Qué debe pasar al borrar un cliente con pedidos en la tienda ficticia? Propón la cláusula y justifícala.",
+          "pista": "Piensa en historial de ventas: ¿se pierde o se protege?",
+          "solucion": "REFERENCES clientes(id) ON DELETE RESTRICT (o NO ACTION): el motor impide borrar un cliente con pedidos y protege el historial. CASCADE borraría ventas, adecuado solo si la regla de negocio lo pide explícitamente."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "u1p1",
+          "enunciado": "¿Qué garantiza una clave foránea?",
+          "opciones": [
+            {
+              "texto": "Que la tabla se ordene por esa columna",
+              "correcta": false,
+              "retroalimentacion": "El orden físico no lo garantiza una FK; para buscar rápido se usa un índice."
+            },
+            {
+              "texto": "Que cada valor exista como clave en la tabla referida, o sea NULL si se permite",
+              "correcta": true,
+              "retroalimentacion": "Es integridad referencial: no hay pedidos de clientes inexistentes."
+            },
+            {
+              "texto": "Que la columna no admita repetidos",
+              "correcta": false,
+              "retroalimentacion": "Eso es UNIQUE o clave primaria, no la FK."
+            }
+          ]
+        },
+        {
+          "id": "u1p2",
+          "enunciado": "Al agregar una columna con ALTER TABLE ... ADD COLUMN sin DEFAULT, las filas existentes quedan…",
+          "opciones": [
+            {
+              "texto": "Con cadena vacía",
+              "correcta": false,
+              "retroalimentacion": "Cadena vacía es un valor; sin DEFAULT el motor pone NULL."
+            },
+            {
+              "texto": "Con NULL",
+              "correcta": true,
+              "retroalimentacion": "NULL significa desconocido/no aplica, distinto de vacío o cero."
+            },
+            {
+              "texto": "La operación siempre falla si hay filas",
+              "correcta": false,
+              "retroalimentacion": "Agregar columna anulable es una modificación común y segura."
+            }
+          ]
+        },
+        {
+          "id": "u1p3",
+          "enunciado": "¿Dónde conviene hacer cumplir «cantidad > 0»?",
+          "opciones": [
+            {
+              "texto": "Solo en el formulario",
+              "correcta": false,
+              "retroalimentacion": "Otra aplicación o un script podría escribir directo y saltarlo."
+            },
+            {
+              "texto": "Con un CHECK en el esquema, además de validar en la interfaz",
+              "correcta": true,
+              "retroalimentacion": "El motor protege el dato venga de donde venga; la interfaz da el mensaje amable."
+            },
+            {
+              "texto": "En un comentario de la tabla",
+              "correcta": false,
+              "retroalimentacion": "Un comentario documenta, no hace cumplir nada."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "khan-sql",
+        "freecodecamp-sql",
+        "catedu-sql",
+        "bcampus-dbdesign",
+        "sqlbolt"
+      ]
+    },
+    {
+      "id": "2",
+      "titulo": "Lenguaje de manipulación de datos",
+      "objetivo": "[Oficial] Construye expresiones en SQL para resolver necesidades de recuperación de información con las reglas sintácticas del lenguaje de manipulación de datos (§7, p. 7).",
+      "resumen": "[Propio] El DML inserta, actualiza y borra filas, y el SELECT recupera con filtros, joins entre tablas, agrupamiento con GROUP BY y HAVING, subconsultas y operadores de conjunto (UNION, INTERSECT, EXCEPT). Una vista guarda una consulta con nombre para reutilizarla y simplificar el acceso. El orden lógico de evaluación (FROM/JOIN, WHERE, GROUP BY, HAVING, SELECT, ORDER BY) explica por qué un alias del SELECT no siempre puede usarse en el WHERE.",
+      "estado": "borrador",
+      "fuenteId": "programa-acapulco",
+      "paginas": [
+        6,
+        7,
+        8
+      ],
+      "paginasTexto": "§6 p. 6; §7 pp. 7–8",
+      "subtemas": [
+        {
+          "id": "2.1",
+          "titulo": "Inserción, eliminación y modificación de registros"
+        },
+        {
+          "id": "2.2",
+          "titulo": "Consultas"
+        },
+        {
+          "id": "2.3",
+          "titulo": "Funciones, conversión, agrupamiento, ordenamiento"
+        },
+        {
+          "id": "2.4",
+          "titulo": "Joins"
+        },
+        {
+          "id": "2.5",
+          "titulo": "Subconsultas"
+        },
+        {
+          "id": "2.6",
+          "titulo": "Operadores set"
+        },
+        {
+          "id": "2.7",
+          "titulo": "Vistas"
+        }
+      ],
+      "aplicacion": "[Propio] El reporte «ventas por ciudad del mes» de un sistema es un JOIN con GROUP BY; hacerlo en SQL, junto a los datos, evita traer todas las filas a la aplicación para sumarlas.",
+      "ejemplo": {
+        "titulo": "Ventas por cliente con join, agrupamiento, subconsulta y vista",
+        "etiqueta": "propio",
+        "enunciado": "Datos ficticios ejecutados en SQLite: clientes Ana (CDMX), Beto (CDMX) y Cora (Puebla); pedidos de Ana 2×350 y 1×200, de Beto 3×100. Calcula total por cliente, clientes con total mayor que el promedio por pedido y guarda el reporte como vista.",
+        "pasos": [
+          "INSERT de los 3 clientes y 3 pedidos ficticios.",
+          "SELECT c.nombre, SUM(p.cantidad*p.precio) AS total FROM clientes c JOIN pedidos p ON p.cliente_id=c.id GROUP BY c.nombre ORDER BY total DESC; Ana 900, Beto 300; Cora no aparece porque el JOIN interno exige pedidos (con LEFT JOIN aparecería con total NULL).",
+          "Subconsulta: clientes con algún pedido mayor que el promedio de importe por pedido ((700+200+300)/3=400): solo Ana, por su pedido de 700.",
+          "CREATE VIEW ventas_por_cliente AS SELECT ...; la vista se consulta como tabla y refleja datos actuales, no guarda copia."
+        ],
+        "pruebaEscritorio": [
+          "Ejecutado: totales Ana 900.0 y Beto 300.0 en ese orden; la subconsulta devuelve solo Ana; la vista devuelve las mismas dos filas."
+        ]
+      },
+      "ejercicios": [
+        {
+          "id": "u2e1",
+          "titulo": "LEFT JOIN y cero ventas",
+          "enunciado": "Modifica el reporte del ejemplo para incluir a Cora con total 0 en vez de omitirla.",
+          "pista": "LEFT JOIN conserva clientes sin pedidos; SUM da NULL y COALESCE lo vuelve 0.",
+          "solucion": "SELECT c.nombre, COALESCE(SUM(p.cantidad*p.precio),0) AS total FROM clientes c LEFT JOIN pedidos p ON p.cliente_id=c.id GROUP BY c.nombre; Cora aparece con 0."
+        },
+        {
+          "id": "u2e2",
+          "titulo": "UPDATE con condición",
+          "enunciado": "Sube 10 % el precio de los pedidos de 'Teclado' ficticios sin tocar los demás. ¿Cómo verificas antes cuántas filas cambiarán?",
+          "pista": "Primero un SELECT con el mismo WHERE; luego UPDATE.",
+          "solucion": "SELECT COUNT(*) FROM pedidos WHERE producto='Teclado'; y después UPDATE pedidos SET precio=precio*1.10 WHERE producto='Teclado'; Sin WHERE se actualizarían todas las filas."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "u2p1",
+          "enunciado": "¿Qué diferencia hay entre WHERE y HAVING?",
+          "opciones": [
+            {
+              "texto": "Ninguna, son sinónimos",
+              "correcta": false,
+              "retroalimentacion": "Filtran en momentos distintos de la evaluación."
+            },
+            {
+              "texto": "WHERE filtra filas antes de agrupar; HAVING filtra grupos ya formados",
+              "correcta": true,
+              "retroalimentacion": "Por eso HAVING puede usar SUM o COUNT y WHERE no."
+            },
+            {
+              "texto": "HAVING solo sirve con ORDER BY",
+              "correcta": false,
+              "retroalimentacion": "HAVING acompaña a GROUP BY, no depende de ORDER BY."
+            }
+          ]
+        },
+        {
+          "id": "u2p2",
+          "enunciado": "UNION frente a UNION ALL:",
+          "opciones": [
+            {
+              "texto": "UNION elimina duplicados; UNION ALL los conserva",
+              "correcta": true,
+              "retroalimentacion": "Eliminar duplicados cuesta trabajo extra; si no importa, UNION ALL es más directo."
+            },
+            {
+              "texto": "UNION ALL ordena el resultado",
+              "correcta": false,
+              "retroalimentacion": "El orden solo lo garantiza ORDER BY."
+            },
+            {
+              "texto": "UNION exige claves foráneas",
+              "correcta": false,
+              "retroalimentacion": "Exige columnas compatibles en número y tipo, no FK."
+            }
+          ]
+        },
+        {
+          "id": "u2p3",
+          "enunciado": "Una vista, en general…",
+          "opciones": [
+            {
+              "texto": "Guarda una copia física que hay que refrescar a mano",
+              "correcta": false,
+              "retroalimentacion": "Eso sería una vista materializada, que no todos los motores ofrecen."
+            },
+            {
+              "texto": "Es una consulta guardada con nombre; al consultarla refleja los datos actuales",
+              "correcta": true,
+              "retroalimentacion": "Simplifica y puede limitar qué columnas se exponen."
+            },
+            {
+              "texto": "Impide usar JOIN en su definición",
+              "correcta": false,
+              "retroalimentacion": "Una vista puede definirse con joins y agrupamientos."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "khan-sql",
+        "freecodecamp-sql",
+        "catedu-sql",
+        "bcampus-dbdesign",
+        "sqlbolt",
+        "mysql-manual"
+      ]
+    },
+    {
+      "id": "3",
+      "titulo": "Control de acceso",
+      "objetivo": "[Oficial] Implementar mecanismos de seguridad básicos para el acceso a datos mediante el otorgamiento o denegación de privilegios (§7, p. 7).",
+      "resumen": "[Propio] El control de acceso separa quién entra (usuario), qué puede hacer (privilegios SELECT, INSERT, UPDATE, DELETE, EXECUTE) y sobre qué objetos. Los roles agrupan privilegios por función —lectura de reportes, captura, administración— para no asignarlos persona por persona. Principio de mínimo privilegio: cada cuenta recibe solo lo que su tarea necesita, y la aplicación no debe conectarse como administradora. La sintaxis CREATE USER/GRANT varía por motor; SQLite, usado en la práctica local, no tiene usuarios ni roles: el archivo es la frontera y el control lo pone el sistema operativo o la aplicación.",
+      "estado": "borrador",
+      "fuenteId": "programa-acapulco",
+      "paginas": [
+        6,
+        7,
+        8
+      ],
+      "paginasTexto": "§6 p. 6; §7 pp. 7–8",
+      "subtemas": [
+        {
+          "id": "3.1",
+          "titulo": "Tipos de usuario"
+        },
+        {
+          "id": "3.2",
+          "titulo": "Creación de usuarios"
+        },
+        {
+          "id": "3.3",
+          "titulo": "Privilegios a usuarios"
+        },
+        {
+          "id": "3.4",
+          "titulo": "Roles"
+        }
+      ],
+      "aplicacion": "[Propio] Si la cuenta de reportes solo tiene SELECT sobre una vista de ventas, ni un error ni un ataque desde esa cuenta puede borrar pedidos: el daño posible se acota por diseño.",
+      "ejemplo": {
+        "titulo": "Matriz de privilegios y denegación real en SQLite",
+        "etiqueta": "propio",
+        "enunciado": "Diseña el acceso de la tienda ficticia: rol reportes solo lee la vista ventas_por_cliente; rol captura inserta y actualiza pedidos; nadie borra pedidos desde la aplicación. Sintaxis tipo MySQL/PostgreSQL (no ejecutable en SQLite) y comprobación ejecutada del concepto con el autorizador de SQLite.",
+        "pasos": [
+          "CREATE ROLE reportes; GRANT SELECT ON ventas_por_cliente TO reportes; (sintaxis según motor).",
+          "CREATE ROLE captura; GRANT SELECT, INSERT, UPDATE ON pedidos TO captura; sin DELETE: cancelar un pedido se modela con un estado, no borrando historial.",
+          "CREATE USER ana_reportes ...; GRANT reportes TO ana_reportes; la persona hereda el rol y al cambiar de puesto se le quita el rol, no privilegio por privilegio.",
+          "En SQLite no hay GRANT: se comprobó el concepto con set_authorizer denegando DELETE sobre pedidos; el intento devuelve error de autorización y la fila permanece."
+        ],
+        "pruebaEscritorio": [
+          "Ejecutado en SQLite: DELETE denegado por el autorizador con error, conteo de pedidos intacto. La parte CREATE USER/GRANT es sintaxis de motores servidor, declarada no ejecutada aquí."
+        ]
+      },
+      "ejercicios": [
+        {
+          "id": "u3e1",
+          "titulo": "Mínimo privilegio",
+          "enunciado": "La app de reportes de la tienda ficticia se conecta como administradora «para que no falle nada». ¿Qué riesgo crea y cómo se corrige?",
+          "pista": "Si esa cuenta se compromete, ¿qué puede hacer?",
+          "solucion": "Con privilegios totales, un fallo o inyección desde reportes podría borrar o alterar todo. Se crea una cuenta solo con SELECT sobre la vista de reporte y se guarda su credencial fuera del código."
+        },
+        {
+          "id": "u3e2",
+          "titulo": "Rol contra privilegios sueltos",
+          "enunciado": "Tres capturistas necesitan los mismos permisos y uno cambia de área. ¿Por qué conviene un rol?",
+          "pista": "Piensa en qué se revoca al cambiar de puesto.",
+          "solucion": "Se define el rol captura una vez y se asigna a los tres; al cambiar de área se revoca el rol completo sin cazar privilegios individuales ni dejar accesos olvidados."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "u3p1",
+          "enunciado": "Un rol es…",
+          "opciones": [
+            {
+              "texto": "Un tipo de índice",
+              "correcta": false,
+              "retroalimentacion": "Los índices aceleran búsqueda; no dan permisos."
+            },
+            {
+              "texto": "Un conjunto con nombre de privilegios asignable a usuarios",
+              "correcta": true,
+              "retroalimentacion": "Agrupa permisos por función y simplifica altas y bajas."
+            },
+            {
+              "texto": "La contraseña de la base de datos",
+              "correcta": false,
+              "retroalimentacion": "Las credenciales autentican; el rol autoriza."
+            }
+          ]
+        },
+        {
+          "id": "u3p2",
+          "enunciado": "Dar SELECT sobre una vista en vez de sobre la tabla permite…",
+          "opciones": [
+            {
+              "texto": "Exponer solo columnas y filas necesarias",
+              "correcta": true,
+              "retroalimentacion": "La vista actúa como ventana acotada a los datos."
+            },
+            {
+              "texto": "Que la vista se actualice sola en otra base",
+              "correcta": false,
+              "retroalimentacion": "Una vista no replica datos entre bases."
+            },
+            {
+              "texto": "Saltarse la autenticación",
+              "correcta": false,
+              "retroalimentacion": "El usuario sigue necesitando cuenta y privilegio sobre la vista."
+            }
+          ]
+        },
+        {
+          "id": "u3p3",
+          "enunciado": "En SQLite, el control de usuarios y roles…",
+          "opciones": [
+            {
+              "texto": "Se hace con CREATE USER igual que en MySQL",
+              "correcta": false,
+              "retroalimentacion": "SQLite no implementa usuarios ni GRANT."
+            },
+            {
+              "texto": "No existe en el motor: manda el acceso al archivo y la aplicación",
+              "correcta": true,
+              "retroalimentacion": "Por eso la práctica local desechable no sustituye la seguridad de un servidor."
+            },
+            {
+              "texto": "Viene activado por defecto con rol admin",
+              "correcta": false,
+              "retroalimentacion": "No hay cuentas internas que activar."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "khan-sql",
+        "bcampus-dbdesign",
+        "mysql-manual",
+        "mslearn-procedure"
+      ]
+    },
+    {
+      "id": "4",
+      "titulo": "Concurrencia",
+      "objetivo": "[Oficial] Controla la concurrencia de la base de datos, para disminuir los problemas de desempeño y/o consistencia (§7, p. 8).",
+      "resumen": "[Propio] Una transacción agrupa operaciones que deben cumplirse todas o ninguna (atomicidad), dejando la base consistente, aislada de otras transacciones concurrentes y durable tras el COMMIT: las propiedades ACID. Sin aislamiento aparecen lecturas sucias, lecturas no repetibles y fantasmas; los niveles de aislamiento (READ UNCOMMITTED, READ COMMITTED, REPEATABLE READ, SERIALIZABLE) negocian consistencia contra concurrencia y su implementación varía por motor. ROLLBACK deshace lo no confirmado y SAVEPOINT permite deshacer una parte.",
+      "estado": "borrador",
+      "fuenteId": "programa-acapulco",
+      "paginas": [
+        6,
+        7,
+        8
+      ],
+      "paginasTexto": "§6 p. 6; §7 pp. 7–8",
+      "subtemas": [
+        {
+          "id": "4.1",
+          "titulo": "Conceptos"
+        },
+        {
+          "id": "4.2",
+          "titulo": "Propiedades de las transacciones"
+        },
+        {
+          "id": "4.3",
+          "titulo": "Grados de consistencia"
+        },
+        {
+          "id": "4.4",
+          "titulo": "Niveles de aislamiento"
+        },
+        {
+          "id": "4.5",
+          "titulo": "Commit y rollback"
+        }
+      ],
+      "aplicacion": "[Propio] Transferir saldo entre cuentas o apartar inventario al vender exige transacción: si el segundo paso falla, el primero no debe quedar aplicado a medias.",
+      "ejemplo": {
+        "titulo": "Transferencia con rollback y savepoint en SQLite",
+        "etiqueta": "propio",
+        "enunciado": "Cuentas ficticias A=1000 y B=500. Transfiere 200 de A a B y confirma; luego intenta otra transferencia con un paso inválido y revierte; usa SAVEPOINT para deshacer solo una parte. Ejecutado en SQLite local.",
+        "pasos": [
+          "BEGIN; UPDATE cuentas SET saldo=saldo-200 WHERE id='A'; UPDATE cuentas SET saldo=saldo+200 WHERE id='B'; COMMIT; quedan A=800, B=700 y el total se conserva en 1500.",
+          "BEGIN; UPDATE cuentas SET saldo=saldo-100 WHERE id='A'; paso inválido detectado por la aplicación; ROLLBACK; A vuelve a 800: nada quedó a medias.",
+          "BEGIN; UPDATE ... A-50; SAVEPOINT s1; UPDATE ... A-30; ROLLBACK TO s1; COMMIT; solo se confirma el primer descuento: A=750."
+        ],
+        "pruebaEscritorio": [
+          "Ejecutado: tras COMMIT A=800 y B=700; tras ROLLBACK total A sigue 800; con SAVEPOINT A=750. El total solo cambia cuando la transacción confirma."
+        ]
+      },
+      "ejercicios": [
+        {
+          "id": "u4e1",
+          "titulo": "Lectura sucia",
+          "enunciado": "La transacción T1 baja un precio sin confirmar, T2 lo lee y factura con ese precio, y T1 hace rollback. ¿Qué anomalía hubo y qué nivel la evita?",
+          "pista": "T2 leyó algo que nunca existió confirmado.",
+          "solucion": "Lectura sucia (dirty read). READ COMMITTED o superior la evita porque solo se leen datos confirmados."
+        },
+        {
+          "id": "u4e2",
+          "titulo": "Atomicidad en una venta",
+          "enunciado": "Registrar una venta ficticia inserta el pedido y descuenta inventario. ¿Por qué deben ir en una transacción?",
+          "pista": "¿Qué pasa si el proceso muere entre ambos pasos?",
+          "solucion": "Sin transacción podría quedar el pedido sin descuento o el descuento sin pedido. Con BEGIN/COMMIT ambos cambios se confirman juntos o se revierten juntos."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "u4p1",
+          "enunciado": "COMMIT significa…",
+          "opciones": [
+            {
+              "texto": "Borrar la transacción del historial",
+              "correcta": false,
+              "retroalimentacion": "Confirmar no borra; hace permanentes los cambios."
+            },
+            {
+              "texto": "Hacer permanentes los cambios de la transacción",
+              "correcta": true,
+              "retroalimentacion": "Desde ahí son durables y visibles según el aislamiento."
+            },
+            {
+              "texto": "Bloquear la tabla para siempre",
+              "correcta": false,
+              "retroalimentacion": "Los bloqueos se liberan al terminar la transacción."
+            }
+          ]
+        },
+        {
+          "id": "u4p2",
+          "enunciado": "SERIALIZABLE, frente a READ COMMITTED…",
+          "opciones": [
+            {
+              "texto": "Siempre es más rápido",
+              "correcta": false,
+              "retroalimentacion": "Más aislamiento suele costar concurrencia o reintentos."
+            },
+            {
+              "texto": "Ofrece el aislamiento más fuerte, a costa de menor concurrencia",
+              "correcta": true,
+              "retroalimentacion": "Equivale a ejecutar las transacciones en algún orden serial."
+            },
+            {
+              "texto": "Permite lecturas sucias",
+              "correcta": false,
+              "retroalimentacion": "Las lecturas sucias son propias de READ UNCOMMITTED."
+            }
+          ]
+        },
+        {
+          "id": "u4p3",
+          "enunciado": "ROLLBACK sin transacción activa…",
+          "opciones": [
+            {
+              "texto": "Deshace el último COMMIT",
+              "correcta": false,
+              "retroalimentacion": "Lo confirmado ya es durable; no se deshace con rollback."
+            },
+            {
+              "texto": "No deshace cambios ya confirmados",
+              "correcta": true,
+              "retroalimentacion": "Solo revierte trabajo aún no confirmado de la transacción actual."
+            },
+            {
+              "texto": "Vacía todas las tablas",
+              "correcta": false,
+              "retroalimentacion": "Eso sería un DELETE o DROP, no un rollback."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "mysql-manual",
+        "python-sqlite3"
+      ]
+    },
+    {
+      "id": "5",
+      "titulo": "SQL Procedural",
+      "objetivo": "[Oficial] Aplicar SQL procedural para automatizar reglas de negocio y garantizar la integridad, consistencia y seguridad de los datos; mediante el uso de procedimientos almacenados, funciones y disparadores (§7, p. 8).",
+      "resumen": "[Propio] El SQL procedural guarda lógica junto a los datos: procedimientos que ejecutan acciones con parámetros, funciones que devuelven un valor usable en consultas y disparadores (triggers) que reaccionan a INSERT, UPDATE o DELETE, por ejemplo para auditar cambios o mantener totales. La sintaxis es propia de cada motor (PL/pgSQL, T-SQL, MySQL); SQLite no tiene procedimientos almacenados, pero sí triggers, y permite registrar funciones desde la aplicación. Abusar de lógica oculta en triggers dificulta depurar: cada regla debe ser visible, probada y documentada.",
+      "estado": "borrador",
+      "fuenteId": "programa-acapulco",
+      "paginas": [
+        6,
+        7,
+        8
+      ],
+      "paginasTexto": "§6 p. 6; §7 pp. 7–8",
+      "subtemas": [
+        {
+          "id": "5.1",
+          "titulo": "Stored Procedures"
+        },
+        {
+          "id": "5.2",
+          "titulo": "Functions"
+        },
+        {
+          "id": "5.3",
+          "titulo": "Triggers"
+        }
+      ],
+      "aplicacion": "[Propio] Una auditoría de cambios de precio con trigger registra quién y cuándo, aunque el cambio venga de cualquier aplicación conectada, sin depender de que cada programa recuerde anotarlo.",
+      "ejemplo": {
+        "titulo": "Trigger de auditoría y función registrada en SQLite",
+        "etiqueta": "propio",
+        "enunciado": "En la tienda ficticia, audita cambios de precio de pedidos y calcula el importe con una función. Ejecutado en SQLite: trigger AFTER UPDATE y función importe(cantidad, precio) registrada desde Python, declarando que SQLite no tiene procedimientos almacenados.",
+        "pasos": [
+          "CREATE TABLE auditoria_pedidos (pedido_id INTEGER, precio_anterior REAL, precio_nuevo REAL);",
+          "CREATE TRIGGER trg_precio AFTER UPDATE OF precio ON pedidos BEGIN INSERT INTO auditoria_pedidos VALUES (OLD.id, OLD.precio, NEW.precio); END;",
+          "UPDATE pedidos SET precio=precio*1.10 WHERE producto='Teclado'; el trigger anota precio anterior y nuevo sin que la sentencia lo pida.",
+          "Función: en MySQL/SQL Server sería CREATE FUNCTION importe(c,p) RETURNS ...; en SQLite se registra desde la aplicación con create_function y se usa SELECT importe(cantidad, precio) FROM pedidos."
+        ],
+        "pruebaEscritorio": [
+          "Ejecutado: tras el UPDATE la auditoría contiene el cambio de precio del pedido de Teclado y la función devuelve cantidad×precio por fila."
+        ]
+      },
+      "ejercicios": [
+        {
+          "id": "u5e1",
+          "titulo": "Trigger o aplicación",
+          "enunciado": "La regla «todo cambio de saldo se audita» puede ir en un trigger o en cada aplicación. ¿Qué ventaja y qué riesgo tiene el trigger?",
+          "pista": "Piensa en quién puede saltárselo y en depurar.",
+          "solucion": "Ventaja: se cumple venga el cambio de donde venga. Riesgo: lógica oculta que sorprende al depurar y puede afectar rendimiento; debe documentarse y probarse como código."
+        },
+        {
+          "id": "u5e2",
+          "titulo": "Procedimiento con parámetro",
+          "enunciado": "Esboza un procedimiento registrar_pedido(cliente, producto, cantidad, precio) que valide cantidad positiva antes de insertar. Indica el dialecto que supones.",
+          "pista": "Parámetros de entrada, validación y un solo INSERT al final.",
+          "solucion": "Ejemplo en sintaxis tipo MySQL: CREATE PROCEDURE registrar_pedido(IN p_cliente INT, IN p_producto VARCHAR(50), IN p_cantidad INT, IN p_precio DECIMAL(10,2)) BEGIN IF p_cantidad <= 0 THEN SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT='cantidad inválida'; END IF; INSERT INTO pedidos(cliente_id, producto, cantidad, precio) VALUES (p_cliente, p_producto, p_cantidad, p_precio); END. En SQLite no existe: la validación iría en CHECK y en la aplicación."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "u5p1",
+          "enunciado": "Un trigger se ejecuta…",
+          "opciones": [
+            {
+              "texto": "Solo cuando la aplicación lo llama por nombre",
+              "correcta": false,
+              "retroalimentacion": "Eso describe a un procedimiento almacenado."
+            },
+            {
+              "texto": "Automáticamente ante el evento definido, como UPDATE de una columna",
+              "correcta": true,
+              "retroalimentacion": "Reacciona a INSERT, UPDATE o DELETE según su definición."
+            },
+            {
+              "texto": "Cada noche a una hora programada",
+              "correcta": false,
+              "retroalimentacion": "Eso es un trabajo programado, no un trigger."
+            }
+          ]
+        },
+        {
+          "id": "u5p2",
+          "enunciado": "OLD y NEW en un trigger de UPDATE representan…",
+          "opciones": [
+            {
+              "texto": "La tabla antes y después de crearse",
+              "correcta": false,
+              "retroalimentacion": "Son los valores de la fila afectada."
+            },
+            {
+              "texto": "Los valores de la fila antes y después del cambio",
+              "correcta": true,
+              "retroalimentacion": "Permiten comparar y auditar el cambio."
+            },
+            {
+              "texto": "Dos usuarios de la base",
+              "correcta": false,
+              "retroalimentacion": "No tienen relación con cuentas."
+            }
+          ]
+        },
+        {
+          "id": "u5p3",
+          "enunciado": "En SQLite, los procedimientos almacenados…",
+          "opciones": [
+            {
+              "texto": "Se crean con CREATE PROCEDURE estándar",
+              "correcta": false,
+              "retroalimentacion": "SQLite no los implementa."
+            },
+            {
+              "texto": "No existen; hay triggers y funciones registradas desde la aplicación",
+              "correcta": true,
+              "retroalimentacion": "La lógica procedural vive en la aplicación o en triggers."
+            },
+            {
+              "texto": "Exigen instalar un servidor aparte",
+              "correcta": false,
+              "retroalimentacion": "SQLite es una biblioteca embebida, sin servidor."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "mysql-manual",
+        "mslearn-procedure"
+      ]
+    },
+    {
+      "id": "6",
+      "titulo": "Conectividad de Bases de Datos",
+      "objetivo": "[Oficial] Establecer conexiones entre el SGBD y algún lenguaje de programación, mediante cadenas de conexión y/o protocolos de comunicación (§7, p. 8).",
+      "resumen": "[Propio] La aplicación se conecta mediante un controlador (ODBC genérico, JDBC en Java, ADO.NET en .NET, o el módulo propio del lenguaje) con una cadena de conexión que indica servidor, base y credenciales, que nunca deben ir escritas en el código. Las consultas parametrizadas con marcadores separan datos de instrucciones y evitan la inyección SQL; concatenar texto del usuario en la sentencia es el error clásico. Conexiones y cursores se cierran o se devuelven a un pool, y las transacciones se confirman o revierten explícitamente.",
+      "estado": "borrador",
+      "fuenteId": "programa-acapulco",
+      "paginas": [
+        6,
+        7,
+        8
+      ],
+      "paginasTexto": "§6 p. 6; §7 pp. 7–8",
+      "subtemas": [
+        {
+          "id": "6.1",
+          "titulo": "ODBC, ADO.NET, JDBC"
+        },
+        {
+          "id": "6.2",
+          "titulo": "Conectividad desde un lenguaje huésped o en dispositivos móviles"
+        }
+      ],
+      "aplicacion": "[Propio] El buscador de una app móvil que concatena lo tecleado en el WHERE puede ser engañado con comillas; con parámetros, ese texto siempre se trata como dato, nunca como SQL.",
+      "ejemplo": {
+        "titulo": "Consulta parametrizada desde Python contra SQLite desechable",
+        "etiqueta": "propio",
+        "enunciado": "Conecta desde Python a una base SQLite en memoria con clientes ficticios, busca por ciudad usando marcador ? e intenta una inyección clásica para comprobar que no devuelve filas extra. Ejecutado localmente.",
+        "pasos": [
+          "import sqlite3; con = sqlite3.connect(':memory:') crea la base desechable en RAM.",
+          "cur.execute('SELECT nombre FROM clientes WHERE ciudad = ?', ('CDMX',)) devuelve Ana y Beto.",
+          "Con el parámetro \"CDMX' OR '1'='1\" la misma consulta devuelve cero filas: el texto se compara como ciudad literal, no se ejecuta como SQL.",
+          "con.commit() confirma escrituras y con.close() libera la conexión; en un servidor, la cadena de conexión y credenciales vendrían de configuración segura, no del código."
+        ],
+        "pruebaEscritorio": [
+          "Ejecutado: búsqueda normal devuelve 2 nombres; el intento de inyección devuelve 0 filas."
+        ]
+      },
+      "ejercicios": [
+        {
+          "id": "u6e1",
+          "titulo": "Credenciales en el código",
+          "enunciado": "Un compañero sube al repositorio la cadena de conexión con usuario y contraseña reales. ¿Qué se hace?",
+          "pista": "Borrar la línea no basta si ya se compartió.",
+          "solucion": "Se rota la contraseña de inmediato porque ya quedó expuesta en el historial, se mueve la credencial a variables de entorno o gestor de secretos y se revisa que la cuenta tenga mínimo privilegio."
+        },
+        {
+          "id": "u6e2",
+          "titulo": "Pool de conexiones",
+          "enunciado": "Una app abre una conexión nueva por cada clic y el servidor se satura. ¿Qué patrón lo resuelve y por qué?",
+          "pista": "Crear conexiones es caro; reutilizar es barato.",
+          "solucion": "Un pool mantiene conexiones reutilizables que se prestan y devuelven; evita el costo de conectar por petición y pone un límite a la concurrencia contra el servidor."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "u6p1",
+          "enunciado": "Las consultas parametrizadas evitan la inyección SQL porque…",
+          "opciones": [
+            {
+              "texto": "Cifran la base de datos",
+              "correcta": false,
+              "retroalimentacion": "El cifrado protege datos en reposo, no la sintaxis de la consulta."
+            },
+            {
+              "texto": "Los valores viajan como datos separados de la sentencia",
+              "correcta": true,
+              "retroalimentacion": "El motor nunca interpreta el parámetro como instrucciones."
+            },
+            {
+              "texto": "Bloquean las comillas en el teclado",
+              "correcta": false,
+              "retroalimentacion": "No restringen la entrada; la tratan como dato."
+            }
+          ]
+        },
+        {
+          "id": "u6p2",
+          "enunciado": "JDBC es la interfaz de conectividad propia de…",
+          "opciones": [
+            {
+              "texto": "Java",
+              "correcta": true,
+              "retroalimentacion": "JDBC es la API de Java; ADO.NET es de .NET y ODBC es genérica."
+            },
+            {
+              "texto": "Python",
+              "correcta": false,
+              "retroalimentacion": "Python usa DB-API, como el módulo sqlite3."
+            },
+            {
+              "texto": "SQL Server únicamente",
+              "correcta": false,
+              "retroalimentacion": "Hay controladores JDBC para muchos motores."
+            }
+          ]
+        },
+        {
+          "id": "u6p3",
+          "enunciado": "La cadena de conexión con credenciales debe vivir…",
+          "opciones": [
+            {
+              "texto": "Escrita en el código fuente",
+              "correcta": false,
+              "retroalimentacion": "Queda expuesta en cada copia e historial del repositorio."
+            },
+            {
+              "texto": "En configuración segura o variables de entorno fuera del código",
+              "correcta": true,
+              "retroalimentacion": "Así rota sin tocar código y no se comparte al compartir el proyecto."
+            },
+            {
+              "texto": "En un comentario para el equipo",
+              "correcta": false,
+              "retroalimentacion": "Un comentario se comparte igual que el código."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "python-sqlite3",
+        "freecodecamp-sql"
+      ]
+    }
+  ],
+  "recursos": [
+    {
+      "id": "khan-sql",
+      "url": "https://es.khanacademy.org/computing/computer-programming/sql",
+      "titulo": "Introducción a SQL: consulta y gestión de los datos",
+      "autor": "Khan Academy",
+      "idioma": "es",
+      "tipo": "curso",
+      "unidadIds": [
+        "1",
+        "2",
+        "3"
+      ],
+      "seccion": "Conceptos básicos de SQL; Consultas de SQL más avanzadas; Consultas relacionales en SQL; Modificar bases de datos con SQL",
+      "minuto": null,
+      "acceso": "sin registro comprobado en el destino",
+      "costo": "sin costo para el contenido según la portada; certificado no consta",
+      "licencia": "no constatada en las páginas abiertas; enlazar, no redistribuir",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado en destino 2026-12-12 (temario y lecciones listados sin pedir registro)"
+    },
+    {
+      "id": "freecodecamp-sql",
+      "url": "https://www.freecodecamp.org/espanol/news/aprende-sql-curso-desde-cero-en-espanol/",
+      "titulo": "Aprende SQL: curso desde cero en español",
+      "autor": "Sergie Code, freeCodeCamp en español",
+      "idioma": "es",
+      "tipo": "curso en video",
+      "unidadIds": [
+        "1",
+        "2",
+        "6"
+      ],
+      "seccion": "DDL, restricciones, claves foráneas, DML, DQL, agregación, JOIN, subconsultas, GROUP BY/HAVING, Docker y variables de entorno",
+      "minuto": null,
+      "acceso": "sin registro para temario y video",
+      "costo": "sin precio ni prueba temporal visibles; certificado no consta",
+      "licencia": "no constatada para el video; enlazar",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado en destino 2026-12-12 (temario completo y video incrustado)"
+    },
+    {
+      "id": "catedu-sql",
+      "url": "https://libros.catedu.es/books/bases-de-datos-relacionales-y-lenguaje-sql",
+      "titulo": "Bases de datos relacionales y lenguaje SQL",
+      "autor": "Berta Besteiro, Librería CATEDU",
+      "idioma": "es",
+      "tipo": "libro abierto",
+      "unidadIds": [
+        "1",
+        "2"
+      ],
+      "seccion": "Módulo 3 Implementación del modelo relacional en un SGBD (DDL, DML); Módulo 4 Consultas básicas SQL",
+      "minuto": null,
+      "acceso": "sin registro, lectura completa",
+      "costo": "sin costo",
+      "licencia": "CC BY-NC-SA declarada en la página de créditos; versión no consta",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado en destino 2026-12-12 (índice, páginas internas y créditos)"
+    },
+    {
+      "id": "bcampus-dbdesign",
+      "url": "https://opentextbc.ca/dbdesign01/",
+      "titulo": "Database Design, 2nd Edition",
+      "autor": "Adrienne Watt y Nelson Eng, BCcampus",
+      "idioma": "en",
+      "tipo": "libro abierto",
+      "unidadIds": [
+        "1",
+        "2",
+        "3"
+      ],
+      "seccion": "Chapter 15 SQL; Chapter 16 SQL Data Manipulation Language; Appendix C SQL Lab; Chapter 9 Integrity Rules and Constraints; Chapter 14 Database Users",
+      "minuto": null,
+      "acceso": "sin registro; descarga gratuita declarada",
+      "costo": "sin costo",
+      "licencia": "CC BY 4.0 declarada en la ficha del libro",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado en destino 2026-12-12 (ficha, licencia y aviso de descarga gratuita)"
+    },
+    {
+      "id": "sqlbolt",
+      "url": "https://sqlbolt.com/",
+      "titulo": "SQLBolt: Learn SQL",
+      "autor": "No consta en la portada",
+      "idioma": "en",
+      "tipo": "práctica interactiva",
+      "unidadIds": [
+        "1",
+        "2"
+      ],
+      "seccion": "Lessons 1–5 SELECT; 6–7 JOIN; 9–12 agregados y GROUP BY/HAVING; 13–15 INSERT/UPDATE/DELETE; 16–18 CREATE/ALTER/DROP",
+      "minuto": null,
+      "acceso": "sin registro ni paywall observado",
+      "costo": "sin costo observado en el uso; sin declaración explícita de gratuidad; certificado no consta",
+      "licencia": "no constatada; enlazar",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado en destino 2026-12-12 (índice de lecciones accesible)"
+    },
+    {
+      "id": "mysql-manual",
+      "url": "https://dev.mysql.com/doc/refman/8.4/en/sql-statements.html",
+      "titulo": "MySQL 8.4 Reference Manual, Chapter 15: SQL Statements",
+      "autor": "Oracle / MySQL",
+      "idioma": "en",
+      "tipo": "manual oficial",
+      "unidadIds": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "seccion": "15.1.17 CREATE PROCEDURE/FUNCTION; 15.1.22 CREATE TRIGGER; 15.1.23 CREATE VIEW; 15.2 DML; 15.3 transacciones; 15.6 sintaxis compuesta; 15.7.1 cuentas",
+      "minuto": null,
+      "acceso": "sin registro",
+      "costo": "lectura sin precio observado",
+      "licencia": "no constatada en las páginas abiertas; enlazar, no reutilizar texto",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado en destino 2026-12-12 (capítulo e índice cargados; curl recibió 403)"
+    },
+    {
+      "id": "mslearn-procedure",
+      "url": "https://learn.microsoft.com/es-es/sql/t-sql/statements/create-procedure-transact-sql?view=sql-server-ver16",
+      "titulo": "CREATE PROCEDURE (Transact-SQL)",
+      "autor": "Microsoft Learn",
+      "idioma": "es",
+      "tipo": "manual oficial",
+      "unidadIds": [
+        "3",
+        "5"
+      ],
+      "seccion": "Sintaxis con parámetros, EXECUTE AS, sección Permisos y ejemplos",
+      "minuto": null,
+      "acceso": "sin registro",
+      "costo": "sin precio ni prueba temporal observados",
+      "licencia": "no constatada en la página abierta; enlazar",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado en destino 2026-12-12 (artículo completo en español)"
+    },
+    {
+      "id": "python-sqlite3",
+      "url": "https://docs.python.org/es/3.14/library/sqlite3.html",
+      "titulo": "Módulo sqlite3 de Python: interfaz DB-API 2.0 para SQLite",
+      "autor": "Python Software Foundation",
+      "idioma": "es",
+      "tipo": "manual oficial",
+      "unidadIds": [
+        "4",
+        "6"
+      ],
+      "seccion": "Tutorial (connect, cursor, marcadores ?, :memory:); Explicación (control transaccional, autocommit, isolation_level)",
+      "minuto": null,
+      "acceso": "sin registro",
+      "costo": "sin costo",
+      "licencia": "PSF versión 2 la página y Zero Clause BSD ejemplos/código, según el pie; traducción parcial al español",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado en destino 2026-12-12 (tutorial, referencia y explicación)"
+    }
+  ],
+  "herramienta": {
+    "titulo": "Práctica de consultas SQL en datos locales desechables",
+    "estado": "borrador",
+    "ejemploPrecargado": "Base ficticia en memoria (clientes, pedidos) reiniciable; consulta guiada de ventas por cliente con JOIN y GROUP BY, resultado esperado Ana 900 y Beto 300; editor acotado solo sobre la base desechable, con límite de filas y tiempo, errores específicos conservando el último resultado válido y reinicio total.",
+    "estadoOriginal": "especificada"
+  }
+}

@@ -1,0 +1,1174 @@
+{
+  "clave": "SCC-1005",
+  "nombre": "Cultura Empresarial",
+  "semestre": 3,
+  "creditos": 4,
+  "estado": "borrador",
+  "fuentes": [
+    {
+      "id": "programa",
+      "url": "https://tlahuac.tecnm.mx/PDFs/sistemascompetencias/3_SCC-1005.pdf",
+      "institucion": "TecNM · Tláhuac",
+      "version": "Mayo de 2016 · SATCA 2-2-4",
+      "paginas": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "consulta": "2026-12-12"
+    }
+  ],
+  "competencias": [
+    "Desarrollar y presentar un plan de negocios de base tecnológica, evaluando mercado, operación, organización y viabilidad financiera."
+  ],
+  "previos": [
+    "El PDF exige la competencia de Contabilidad Administrativa, pero indica que su formulación se incorporaría después de revisar esa materia."
+  ],
+  "practicas": [
+    "Sostener una idea emprendedora a lo largo de la materia; elaborar misión, visión y FODA, explorar oferta, demanda y precio; presentar el plan de negocio."
+  ],
+  "unidades": [
+    {
+      "id": "1",
+      "titulo": "Contexto de la empresa",
+      "subtemas": [
+        {
+          "id": "1.1",
+          "paginas": [
+            5
+          ],
+          "resumen": "La cultura empresarial se manifiesta en prácticas, normas y decisiones.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "1.2",
+          "paginas": [
+            5
+          ],
+          "resumen": "Usa prototipos y ejercicios creativos para transformar problemas en alternativas.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "1.3",
+          "paginas": [
+            5
+          ],
+          "resumen": "El nombre comunica identidad y debe distinguir al proyecto.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "1.4",
+          "paginas": [
+            5
+          ],
+          "resumen": "Describe giro, escala y alcance inicial.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "1.5",
+          "paginas": [
+            5
+          ],
+          "resumen": "Explica qué problema atiende el proyecto y por qué vale la pena probarlo.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "1.6",
+          "paginas": [
+            5
+          ],
+          "resumen": "La misión define propósito, la visión rumbo, los objetivos metas y los valores criterios.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "1.7",
+          "paginas": [
+            5
+          ],
+          "resumen": "FODA separa factores internos y externos.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "1.8",
+          "paginas": [
+            5
+          ],
+          "resumen": "Una ventaja competitiva necesita una diferencia que importe a un segmento.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "1.9",
+          "paginas": [
+            5
+          ],
+          "resumen": "Un plan de negocio organiza mercado, operación, equipo, finanzas y riesgos.",
+          "fuenteId": "programa"
+        }
+      ],
+      "aplicacion": "Una solución SaaS puede empezar como hipótesis, no como un producto terminado.",
+      "ejemplo": {
+        "enunciado": "Una agenda para talleres busca reducir ausencias.",
+        "pasos": [
+          "Define como segmento talleres que agendan por mensaje.",
+          "Propón recordatorios y mide cancelaciones actuales.",
+          "Compara contra una agenda compartida antes de desarrollar."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "Escribe una misión para el ejemplo.",
+          "pista": "Nombra usuario y beneficio.",
+          "solucion": "Ayudar a pequeños talleres a confirmar citas con menos trabajo manual."
+        },
+        {
+          "enunciado": "Describe una amenaza y una fortaleza.",
+          "pista": "Separa exterior e interior.",
+          "solucion": "Competidor gratuito: amenaza. Experiencia en talleres: fortaleza."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Qué describe la visión?",
+          "opciones": [
+            {
+              "texto": "Un gasto de hoy",
+              "correcta": false,
+              "retroalimentacion": "Eso pertenece a finanzas."
+            },
+            {
+              "texto": "Una dirección futura",
+              "correcta": true,
+              "retroalimentacion": "Orienta elecciones de largo plazo."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué hace útil una ventaja?",
+          "opciones": [
+            {
+              "texto": "Que el segmento la valore",
+              "correcta": true,
+              "retroalimentacion": "Debe resolver un problema real."
+            },
+            {
+              "texto": "Que suene novedosa",
+              "correcta": false,
+              "retroalimentacion": "La novedad por sí sola no basta."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué conviene hacer antes de desarrollar?",
+          "opciones": [
+            {
+              "texto": "Comprar publicidad",
+              "correcta": false,
+              "retroalimentacion": "No valida el problema."
+            },
+            {
+              "texto": "Probar el supuesto",
+              "correcta": true,
+              "retroalimentacion": "Reduce el riesgo de construir algo innecesario."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "oficial-1",
+        "alternativa"
+      ]
+    },
+    {
+      "id": "2",
+      "titulo": "Análisis de mercado",
+      "subtemas": [
+        {
+          "id": "2.1",
+          "paginas": [
+            5
+          ],
+          "resumen": "Delimita demanda y alternativas con evidencia.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "2.1.1",
+          "paginas": [
+            5
+          ],
+          "resumen": "Distingue el servicio principal de complementos opcionales.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "2.1.2",
+          "paginas": [
+            5
+          ],
+          "resumen": "Decide el criterio de precios y contrástalo con costos y valor percibido.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "2.1.3",
+          "paginas": [
+            5
+          ],
+          "resumen": "Describe a quién se dirige, qué necesita y cuándo compra.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "2.1.4",
+          "paginas": [
+            5
+          ],
+          "resumen": "Estudia evolución y escenarios futuros del mercado.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "2.1.5",
+          "paginas": [
+            5
+          ],
+          "resumen": "Evalúa expansión viable, no solo crecimiento deseado.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "2.1.6",
+          "paginas": [
+            5
+          ],
+          "resumen": "Alinea decisiones comerciales con prioridades estratégicas.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "2.2",
+          "paginas": [
+            5
+          ],
+          "resumen": "Compara actores que resuelven el mismo problema.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "2.2.1",
+          "paginas": [
+            5
+          ],
+          "resumen": "Contrasta alternativas con criterios que afecten al cliente.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "2.2.2",
+          "paginas": [
+            5
+          ],
+          "resumen": "Estima unidades vendidas en un periodo y documenta supuestos.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "2.2.3",
+          "paginas": [
+            6
+          ],
+          "resumen": "La participación compara ventas propias con total del mercado comparable.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "2.2.4",
+          "paginas": [
+            6
+          ],
+          "resumen": "El pronóstico expresa supuestos, escenarios y márgenes de error.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "2.2.5",
+          "paginas": [
+            6
+          ],
+          "resumen": "Busca una necesidad no cubierta y comprueba que sea accesible.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "2.3",
+          "paginas": [
+            6
+          ],
+          "resumen": "El plan de marketing conecta segmento con alcance comercial.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "2.3.1",
+          "paginas": [
+            6
+          ],
+          "resumen": "Define canales para llegar al usuario y entregar el producto.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "2.3.2",
+          "paginas": [
+            6
+          ],
+          "resumen": "Describe relaciones con aliados y clientes.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "2.3.3",
+          "paginas": [
+            6
+          ],
+          "resumen": "Identifica infraestructura disponible para operar.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "2.3.4",
+          "paginas": [
+            6
+          ],
+          "resumen": "Compara ubicación y costos asociados.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "2.3.5",
+          "paginas": [
+            6
+          ],
+          "resumen": "Define cobertura, capacidades y responsabilidades del equipo comercial.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "2.3.6",
+          "paginas": [
+            6
+          ],
+          "resumen": "Compara mensajes y canales de promoción con resultados observables.",
+          "fuenteId": "programa"
+        }
+      ],
+      "aplicacion": "Mide por separado adopción, retención y disposición a pagar.",
+      "ejemplo": {
+        "enunciado": "Tres de cinco talleres entrevistados confirman el problema de citas.",
+        "pasos": [
+          "Registra cómo elegiste la muestra.",
+          "Calcula 3/5=60 % para esos cinco talleres.",
+          "Prueba pago y frecuencia aparte; no generalices al mercado."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "Calcula participación si vendiste 40 de 400 unidades comparables.",
+          "pista": "Divide unidades propias por totales.",
+          "solucion": "10 %."
+        },
+        {
+          "enunciado": "Identifica un competidor no digital.",
+          "pista": "Busca una alternativa al problema.",
+          "solucion": "La libreta, si se usa para recordar citas."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Una muestra pequeña prueba demanda total?",
+          "opciones": [
+            {
+              "texto": "No",
+              "correcta": true,
+              "retroalimentacion": "Solo informa sobre la muestra."
+            },
+            {
+              "texto": "Sí",
+              "correcta": false,
+              "retroalimentacion": "No asegura representatividad."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué permite comparar ventas de competidores?",
+          "opciones": [
+            {
+              "texto": "Solo el nombre de la empresa",
+              "correcta": false,
+              "retroalimentacion": "No normaliza datos."
+            },
+            {
+              "texto": "Mismo periodo y mercado",
+              "correcta": true,
+              "retroalimentacion": "Evita comparar bases incompatibles."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué predice un pronóstico?",
+          "opciones": [
+            {
+              "texto": "Un escenario con supuestos",
+              "correcta": true,
+              "retroalimentacion": "No es certeza."
+            },
+            {
+              "texto": "La cifra exacta futura",
+              "correcta": false,
+              "retroalimentacion": "Siempre existe incertidumbre."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "oficial-2"
+      ]
+    },
+    {
+      "id": "3",
+      "titulo": "Estudio técnico",
+      "subtemas": [
+        {
+          "id": "3.1",
+          "paginas": [
+            6
+          ],
+          "resumen": "Mapea entradas, pasos, salidas y puntos de control.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "3.1.1",
+          "paginas": [
+            6
+          ],
+          "resumen": "Describe cada paso y responsable del proceso.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "3.1.2",
+          "paginas": [
+            6
+          ],
+          "resumen": "Identifica insumos físicos o digitales y sus especificaciones.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "3.1.3",
+          "paginas": [
+            6
+          ],
+          "resumen": "Evalúa recursos de inversión y disponibilidad de trabajo.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "3.2",
+          "paginas": [
+            6
+          ],
+          "resumen": "La tecnología se elige por ajuste al servicio y restricciones.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "3.2.1",
+          "paginas": [
+            6
+          ],
+          "resumen": "Relaciona tecnología con capacidad, calidad y costo.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "3.2.2",
+          "paginas": [
+            6
+          ],
+          "resumen": "Contrasta opciones con requisitos y riesgos.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "3.2.3",
+          "paginas": [
+            6
+          ],
+          "resumen": "Compara cotizaciones y condiciones de adquisición o licencia.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "3.3",
+          "paginas": [
+            6
+          ],
+          "resumen": "El flujo permite visualizar recorridos, actividades y esperas.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "3.3.1",
+          "paginas": [
+            6
+          ],
+          "resumen": "Lista equipo y capacidad necesarios.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "3.3.2",
+          "paginas": [
+            6
+          ],
+          "resumen": "Estima tiempos y espacios para ejecutar.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "3.3.3",
+          "paginas": [
+            6
+          ],
+          "resumen": "Incluye traslado y distancia cuando existan.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "3.3.4",
+          "paginas": [
+            6
+          ],
+          "resumen": "Define cantidades necesarias y reposición.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "3.3.5",
+          "paginas": [
+            6
+          ],
+          "resumen": "Compara métodos y herramientas del proceso.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "3.3.6",
+          "paginas": [
+            6
+          ],
+          "resumen": "Calcula personal necesario y responsabilidades.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "3.4",
+          "paginas": [
+            6
+          ],
+          "resumen": "Identifica y evalúa proveedores por confiabilidad, calidad y costo.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "3.4.1",
+          "paginas": [
+            6
+          ],
+          "resumen": "Revisa origen, entregas y condiciones de abastecimiento.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "3.4.2",
+          "paginas": [
+            6
+          ],
+          "resumen": "Define criterios observables antes de comparar.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "3.4.3",
+          "paginas": [
+            6
+          ],
+          "resumen": "Evalúa alianzas y dependencia respecto de terceros.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "3.5",
+          "paginas": [
+            6
+          ],
+          "resumen": "Comprueba requisitos del contexto y evita dar por hecho los permisos.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "3.5.1",
+          "paginas": [
+            6
+          ],
+          "resumen": "Justifica dimensiones, conectividad y espacio.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "3.5.2",
+          "paginas": [
+            6
+          ],
+          "resumen": "Identifica trámites con autoridad competente.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "3.5.3",
+          "paginas": [
+            6
+          ],
+          "resumen": "Fija etapas, tiempos y criterios de puesta en marcha.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "3.5.4",
+          "paginas": [
+            6
+          ],
+          "resumen": "Considera información clara y trato responsable al consumidor.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "3.5.5",
+          "paginas": [
+            6
+          ],
+          "resumen": "Identifica propiedad industrial y prácticas que distorsionan competencia.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "3.5.6",
+          "paginas": [
+            6
+          ],
+          "resumen": "Limita datos personales y revisa obligaciones aplicables.",
+          "fuenteId": "programa"
+        }
+      ],
+      "aplicacion": "En un servicio de agenda, dibuja el flujo desde reserva hasta envío y confirma la recuperación ante fallos.",
+      "ejemplo": {
+        "enunciado": "Compara plataformas de correo para recordatorios.",
+        "pasos": [
+          "Define volumen esperado y tasa de entregas.",
+          "Compara costo total, soporte y requisitos de datos.",
+          "Ejecuta una prueba con información ficticia antes de elegir."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "Define un criterio de abastecimiento.",
+          "pista": "Usa un término medible.",
+          "solucion": "Plazo de reposición de 48 horas con respaldo."
+        },
+        {
+          "enunciado": "Identifica un dato innecesario para recordar una cita.",
+          "pista": "Piensa en lo indispensable.",
+          "solucion": "La ubicación precisa del cliente suele ser innecesaria."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Qué detecta un diagrama de flujo?",
+          "opciones": [
+            {
+              "texto": "Solo el logotipo",
+              "correcta": false,
+              "retroalimentacion": "No describe diseño visual."
+            },
+            {
+              "texto": "Cuellos de botella",
+              "correcta": true,
+              "retroalimentacion": "Permite seguir pasos y esperas."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Cuándo fijas criterios de proveedor?",
+          "opciones": [
+            {
+              "texto": "Antes de comparar",
+              "correcta": true,
+              "retroalimentacion": "Reduce sesgos."
+            },
+            {
+              "texto": "Después de elegir",
+              "correcta": false,
+              "retroalimentacion": "Solo justificaría la preferencia."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Una cuota barata decide por sí sola?",
+          "opciones": [
+            {
+              "texto": "Sí",
+              "correcta": false,
+              "retroalimentacion": "Ignora viabilidad operativa."
+            },
+            {
+              "texto": "No",
+              "correcta": true,
+              "retroalimentacion": "Incluye costo total, capacidad y riesgos."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "oficial-3"
+      ]
+    },
+    {
+      "id": "4",
+      "titulo": "Organización de la empresa",
+      "subtemas": [
+        {
+          "id": "4.1",
+          "paginas": [
+            6
+          ],
+          "resumen": "Define autoridad, funciones y coordinación.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "4.1.1",
+          "paginas": [
+            6
+          ],
+          "resumen": "Documenta la forma de organización con orientación apropiada.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "4.1.2",
+          "paginas": [
+            7
+          ],
+          "resumen": "El organigrama describe relaciones formales de reporte.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "4.2",
+          "paginas": [
+            7
+          ],
+          "resumen": "Desarrolla competencias y condiciones del equipo.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "4.2.1",
+          "paginas": [
+            7
+          ],
+          "resumen": "Compara capacidades disponibles y requeridas.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "4.2.2",
+          "paginas": [
+            7
+          ],
+          "resumen": "Diseña cómo implementar cambios y evaluar su aceptación.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "4.2.3",
+          "paginas": [
+            7
+          ],
+          "resumen": "Define selección y contratación con criterios transparentes.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "4.2.4",
+          "paginas": [
+            7
+          ],
+          "resumen": "Establece reglas operativas claras.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "4.2.5",
+          "paginas": [
+            7
+          ],
+          "resumen": "Capacita para necesidades observadas y evalúa avances.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "4.2.6",
+          "paginas": [
+            7
+          ],
+          "resumen": "Los incentivos y rutinas consolidan cultura.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "4.2.7",
+          "paginas": [
+            7
+          ],
+          "resumen": "La mentoría transmite experiencia y amplía perspectiva.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "4.2.8",
+          "paginas": [
+            7
+          ],
+          "resumen": "El liderazgo orienta decisiones y responsabiliza al equipo.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "4.2.9",
+          "paginas": [
+            7
+          ],
+          "resumen": "El coaching acompaña objetivos y reflexión mediante preguntas y retroalimentación.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "4.2.10",
+          "paginas": [
+            7
+          ],
+          "resumen": "Documenta responsabilidades y requisitos del puesto.",
+          "fuenteId": "programa"
+        }
+      ],
+      "aplicacion": "Un equipo pequeño necesita explicitar quién atiende incidentes aunque una persona cubra varios roles.",
+      "ejemplo": {
+        "enunciado": "Diseña una guardia de soporte para la agenda.",
+        "pasos": [
+          "Define alcance de la primera respuesta.",
+          "Identifica quién autoriza y ejecuta correcciones.",
+          "Añade respaldo y criterios de escalamiento en un perfil breve."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "Propón un indicador para capacitación.",
+          "pista": "Usa una actividad comprobable.",
+          "solucion": "Resolver un caso simulado sin ayuda y registrar cada paso."
+        },
+        {
+          "enunciado": "Distingue mentoría y perfil de puesto.",
+          "pista": "Separa relación y documento.",
+          "solucion": "La mentoría guía el desarrollo; el perfil define responsabilidades."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Qué debe incluir un perfil de puesto?",
+          "opciones": [
+            {
+              "texto": "Funciones y requisitos",
+              "correcta": true,
+              "retroalimentacion": "Ayuda a selección y evaluación."
+            },
+            {
+              "texto": "Solo el salario",
+              "correcta": false,
+              "retroalimentacion": "No explica el trabajo."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué expresa un organigrama?",
+          "opciones": [
+            {
+              "texto": "Todas las comunicaciones",
+              "correcta": false,
+              "retroalimentacion": "Son más amplias."
+            },
+            {
+              "texto": "Cadena formal",
+              "correcta": true,
+              "retroalimentacion": "No reemplaza procesos."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Cómo compruebas una capacitación?",
+          "opciones": [
+            {
+              "texto": "Con un desempeño observable",
+              "correcta": true,
+              "retroalimentacion": "Mide aplicación."
+            },
+            {
+              "texto": "Solo con asistencia",
+              "correcta": false,
+              "retroalimentacion": "No comprueba aprendizaje."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "oficial-4"
+      ]
+    },
+    {
+      "id": "5",
+      "titulo": "Análisis financiero del proyecto",
+      "subtemas": [
+        {
+          "id": "5.1",
+          "paginas": [
+            7
+          ],
+          "resumen": "Usa estados contables para explicar recursos, resultados y efectivo.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "5.1.1",
+          "paginas": [
+            7
+          ],
+          "resumen": "Distingue entradas y salidas efectivas de lo devengado.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "5.1.2",
+          "paginas": [
+            7
+          ],
+          "resumen": "Proyecta ventas con cantidades y precios plausibles.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "5.1.3",
+          "paginas": [
+            7
+          ],
+          "resumen": "El balance presenta activo, pasivo y capital a una fecha.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "5.1.4",
+          "paginas": [
+            7
+          ],
+          "resumen": "El estado de resultados explica ingresos, costos, gastos y utilidad de un periodo.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "5.2",
+          "paginas": [
+            7
+          ],
+          "resumen": "Evalúa viabilidad con escenarios y riesgo.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "5.2.1",
+          "paginas": [
+            7
+          ],
+          "resumen": "Estima inversión inicial, reinversiones y calendario.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "5.2.2",
+          "paginas": [
+            7
+          ],
+          "resumen": "Razones relacionan cifras para evaluar liquidez y rendimiento.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "5.2.3",
+          "paginas": [
+            7
+          ],
+          "resumen": "Mueve supuestos para identificar qué cambia el resultado.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "5.2.4",
+          "paginas": [
+            7
+          ],
+          "resumen": "El equilibrio en unidades divide costos fijos por margen unitario positivo.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "5.2.5",
+          "paginas": [
+            7
+          ],
+          "resumen": "VPN descuenta flujos; TIR es una tasa que hace el VPN cero, si existe de forma interpretable.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "5.2.6",
+          "paginas": [
+            7
+          ],
+          "resumen": "Identifica riesgos, probabilidad, impacto y respuesta.",
+          "fuenteId": "programa"
+        },
+        {
+          "id": "5.3",
+          "paginas": [
+            7
+          ],
+          "resumen": "Presenta hipótesis, evidencias y resultados reproducibles del negocio.",
+          "fuenteId": "programa"
+        }
+      ],
+      "aplicacion": "Modela costos mensuales y precio por suscripción sin confundir efectivo con utilidad.",
+      "ejemplo": {
+        "enunciado": "Una agenda cobra $100, tiene costo variable $40 y costo fijo mensual $3,000.",
+        "pasos": [
+          "Margen por cliente: $60.",
+          "Divide $3,000 entre $60.",
+          "Equilibrio: 50 clientes mensuales bajo los supuestos."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "Repite si el costo variable sube a $50.",
+          "pista": "Recalcula margen.",
+          "solucion": "60 clientes."
+        },
+        {
+          "enunciado": "¿Qué pasa si el costo variable supera el precio?",
+          "pista": "Margen unitario no positivo.",
+          "solucion": "No hay equilibrio aumentando ventas bajo este modelo."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Qué descuenta el VPN?",
+          "opciones": [
+            {
+              "texto": "Solo unidades vendidas",
+              "correcta": false,
+              "retroalimentacion": "Necesita flujos y tasa."
+            },
+            {
+              "texto": "Flujos futuros",
+              "correcta": true,
+              "retroalimentacion": "Los lleva a valor presente."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué muestra el balance?",
+          "opciones": [
+            {
+              "texto": "Saldos a una fecha",
+              "correcta": true,
+              "retroalimentacion": "No es un flujo del periodo."
+            },
+            {
+              "texto": "Solo efectivo pagado",
+              "correcta": false,
+              "retroalimentacion": "Eso es otra dimensión."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué mide sensibilidad?",
+          "opciones": [
+            {
+              "texto": "Una garantía",
+              "correcta": false,
+              "retroalimentacion": "No elimina incertidumbre."
+            },
+            {
+              "texto": "Efecto de cambiar supuestos",
+              "correcta": true,
+              "retroalimentacion": "Ayuda a priorizar riesgos."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "oficial-5"
+      ]
+    }
+  ],
+  "recursos": [
+    {
+      "id": "oficial-1",
+      "url": "https://tlahuac.tecnm.mx/PDFs/sistemascompetencias/3_SCC-1005.pdf#page=5",
+      "titulo": "Programa oficial · Unidad 1",
+      "autor": "TecNM · Tláhuac",
+      "idioma": "es",
+      "tipo": "programa",
+      "unidad": "1",
+      "seccion": "Temario de la unidad",
+      "acceso": "Consulta pública sin cuenta",
+      "licencia": "Consulta los términos del proveedor",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "oficial-2",
+      "url": "https://tlahuac.tecnm.mx/PDFs/sistemascompetencias/3_SCC-1005.pdf#page=5",
+      "titulo": "Programa oficial · Unidad 2",
+      "autor": "TecNM · Tláhuac",
+      "idioma": "es",
+      "tipo": "programa",
+      "unidad": "2",
+      "seccion": "Temario de la unidad",
+      "acceso": "Consulta pública sin cuenta",
+      "licencia": "Consulta los términos del proveedor",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "oficial-3",
+      "url": "https://tlahuac.tecnm.mx/PDFs/sistemascompetencias/3_SCC-1005.pdf#page=6",
+      "titulo": "Programa oficial · Unidad 3",
+      "autor": "TecNM · Tláhuac",
+      "idioma": "es",
+      "tipo": "programa",
+      "unidad": "3",
+      "seccion": "Temario de la unidad",
+      "acceso": "Consulta pública sin cuenta",
+      "licencia": "Consulta los términos del proveedor",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "oficial-4",
+      "url": "https://tlahuac.tecnm.mx/PDFs/sistemascompetencias/3_SCC-1005.pdf#page=6",
+      "titulo": "Programa oficial · Unidad 4",
+      "autor": "TecNM · Tláhuac",
+      "idioma": "es",
+      "tipo": "programa",
+      "unidad": "4",
+      "seccion": "Temario de la unidad",
+      "acceso": "Consulta pública sin cuenta",
+      "licencia": "Consulta los términos del proveedor",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "oficial-5",
+      "url": "https://tlahuac.tecnm.mx/PDFs/sistemascompetencias/3_SCC-1005.pdf#page=7",
+      "titulo": "Programa oficial · Unidad 5",
+      "autor": "TecNM · Tláhuac",
+      "idioma": "es",
+      "tipo": "programa",
+      "unidad": "5",
+      "seccion": "Temario de la unidad",
+      "acceso": "Consulta pública sin cuenta",
+      "licencia": "Consulta los términos del proveedor",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "alternativa",
+      "url": "https://guias-emprendimiento.unam.mx/",
+      "titulo": "Guías para el emprendimiento profesional",
+      "autor": "UNAM",
+      "idioma": "es",
+      "tipo": "material de apoyo",
+      "unidad": "1",
+      "seccion": "Recursos para formular una iniciativa",
+      "acceso": "Página inicial de consulta pública; no se verificó cada actividad ni el registro para guardar progreso",
+      "licencia": "Consulta las condiciones del proveedor",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    }
+  ],
+  "herramienta": {
+    "titulo": "Poner a prueba una propuesta de valor"
+  }
+}

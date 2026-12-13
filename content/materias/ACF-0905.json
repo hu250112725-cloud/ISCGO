@@ -1,0 +1,939 @@
+{
+  "clave": "ACF-0905",
+  "nombre": "Ecuaciones Diferenciales",
+  "semestre": 4,
+  "creditos": 5,
+  "estado": "borrador",
+  "fuentes": [
+    {
+      "id": "programa",
+      "url": "https://www.cdhidalgo.tecnm.mx/storage/carreras_planes_estudio/Ingenier%C3%ADa%20Bioqu%C3%ADmica/tron_comun/ACF-0905-Ecuaciones%20Diferenciales.pdf",
+      "institucion": "TecNM · Ciudad Hidalgo",
+      "version": "Mayo de 2016",
+      "paginas": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "consulta": "2026-12-12"
+    }
+  ],
+  "competencias": [
+    "Modelar fenómenos dinámicos y resolver ecuaciones diferenciales ordinarias y sistemas mediante métodos analíticos y numéricos."
+  ],
+  "previos": [
+    "Límites y derivadas, cálculo integral, álgebra lineal y cálculo vectorial."
+  ],
+  "practicas": [
+    "Construir y analizar modelos de fenómenos que cambian con el tiempo.",
+    "Usar TIC para resolver EDO y sistemas lineales y visualizar una serie de Fourier."
+  ],
+  "unidades": [
+    {
+      "id": "1",
+      "titulo": "EDO de primer orden",
+      "subtemas": [
+        {
+          "id": "1.1",
+          "resumen": "Identifica incógnita, variable independiente y condiciones antes de buscar una solución.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "1.1.1",
+          "resumen": "El orden es la mayor derivada; el grado se define cuando es polinómica en derivadas; la linealidad exige coeficientes independientes de la incógnita.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "1.1.2",
+          "resumen": "Una solución satisface la ecuación en un intervalo.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "1.1.3",
+          "resumen": "Un valor inicial selecciona una trayectoria entre las posibles.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "1.1.4",
+          "resumen": "Condiciones como continuidad y regularidad local en y permiten justificar existencia y unicidad.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "1.2",
+          "resumen": "Clasifica antes de elegir el método de primer orden.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "1.2.1",
+          "resumen": "Separa las variables cuando la ecuación factoriza de forma adecuada; verifica soluciones constantes perdidas al dividir.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "1.2.2",
+          "resumen": "Para ciertas ecuaciones homogéneas en x,y usa y=vx, distinto de la homogeneidad lineal.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "1.2.3",
+          "resumen": "Una ecuación exacta admite un potencial; verifica derivadas cruzadas en el dominio.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "1.2.4",
+          "resumen": "En y′+p(x)y=q(x), usa un factor integrante en el intervalo válido.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "1.2.5",
+          "resumen": "Bernoulli admite una sustitución de potencia cuando el exponente no es 0 ni 1.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "1.3",
+          "resumen": "Interpreta las soluciones mediante unidades, parámetros y supuestos.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        }
+      ],
+      "aplicacion": "Una magnitud que decrece proporcionalmente a su valor puede modelar enfriamiento normalizado o decaimiento de una señal.",
+      "ejemplo": {
+        "enunciado": "Compara Euler en dos pasos con y′=−y, y(0)=1, hasta t=1.",
+        "pasos": [
+          "Paso h=0.5, actualización yₙ₊₁=yₙ(1−0.5).",
+          "Los dos pasos producen 0.5 y 0.25.",
+          "La solución exacta e⁻¹≈0.367879; error ≈0.117879."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "Resuelve y′=3 con y(0)=2.",
+          "pista": "Integra la constante.",
+          "solucion": "y(t)=3t+2."
+        },
+        {
+          "enunciado": "Calcula el primer paso de Euler con h=0.1 para y′=−2y, y(0)=1.",
+          "pista": "Suma h por la pendiente actual.",
+          "solucion": "0.8."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Cuál es el orden de y″+y′=0?",
+          "opciones": [
+            {
+              "texto": "Primero",
+              "correcta": false,
+              "retroalimentacion": "También aparece y″."
+            },
+            {
+              "texto": "Segundo",
+              "correcta": true,
+              "retroalimentacion": "La derivada mayor es y″."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Euler usa qué pendiente?",
+          "opciones": [
+            {
+              "texto": "La del estado actual",
+              "correcta": true,
+              "retroalimentacion": "Es una aproximación explícita."
+            },
+            {
+              "texto": "La exacta en todo el intervalo",
+              "correcta": false,
+              "retroalimentacion": "No conoce la trayectoria futura."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Una condición inicial garantiza unicidad por sí sola?",
+          "opciones": [
+            {
+              "texto": "Sí",
+              "correcta": false,
+              "retroalimentacion": "Faltan hipótesis."
+            },
+            {
+              "texto": "No",
+              "correcta": true,
+              "retroalimentacion": "Depende también de la ecuación y su regularidad."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "programa-1",
+        "euler"
+      ]
+    },
+    {
+      "id": "2",
+      "titulo": "EDO lineales de orden superior",
+      "subtemas": [
+        {
+          "id": "2.1",
+          "resumen": "Establece el orden, los datos iniciales y el intervalo donde la ecuación está en forma normal.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "2.1.1",
+          "resumen": "Una EDO de orden n relaciona derivadas hasta n.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "2.1.2",
+          "resumen": "El problema inicial de orden n normalmente especifica n datos en un mismo punto.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "2.1.3",
+          "resumen": "Coeficientes continuos en forma normal dan condiciones clásicas de existencia y unicidad.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "2.1.4",
+          "resumen": "La ecuación homogénea tiene forzamiento cero.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "2.1.4.1",
+          "resumen": "Las combinaciones lineales de soluciones homogéneas también son soluciones.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "2.1.5",
+          "resumen": "El wronskiano ayuda a comprobar independencia en el contexto de soluciones de una misma EDO lineal.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "2.1.6",
+          "resumen": "Una base de soluciones genera todas las soluciones homogéneas.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "2.1.6.1",
+          "resumen": "Usa una solución conocida para plantear otra mediante reducción de orden.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "2.2",
+          "resumen": "Con coeficientes constantes, transforma la búsqueda en un polinomio.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "2.2.1",
+          "resumen": "Las raíces características determinan las exponenciales o combinaciones trigonométricas.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "2.3",
+          "resumen": "Suma solución homogénea y una particular en el caso forzado.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "2.3.1",
+          "resumen": "Prueba formas de particular ajustadas al forzamiento y corrige resonancia.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "2.3.2",
+          "resumen": "Variación de parámetros adapta los coeficientes de soluciones fundamentales.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "2.4",
+          "resumen": "Cauchy-Euler equilibra potencias de x con los órdenes de derivación.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "2.5",
+          "resumen": "Modela vibraciones y transitorios con parámetros interpretables.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        }
+      ],
+      "aplicacion": "El modelo de segundo orden describe cómo un sistema vuelve al equilibrio o sigue oscilando.",
+      "ejemplo": {
+        "enunciado": "Resuelve y″−y=0 con y(0)=2, y′(0)=0.",
+        "pasos": [
+          "Característica r²−1=0: r=±1.",
+          "Escribe A eᵗ+B e⁻ᵗ.",
+          "A+B=2 y A−B=0; A=B=1."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "Resuelve la característica de y″+4y=0.",
+          "pista": "Despeja r².",
+          "solucion": "r=±2i."
+        },
+        {
+          "enunciado": "Verifica y=eᵗ en y″−y=0.",
+          "pista": "Deriva dos veces.",
+          "solucion": "Se cancela eᵗ−eᵗ."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Una ecuación homogénea lineal tiene forzamiento?",
+          "opciones": [
+            {
+              "texto": "Cero",
+              "correcta": true,
+              "retroalimentacion": "Así se define la parte homogénea."
+            },
+            {
+              "texto": "Cualquier función",
+              "correcta": false,
+              "retroalimentacion": "Eso sería la no homogénea."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué suma da la solución forzada general?",
+          "opciones": [
+            {
+              "texto": "Dos particulares arbitrarias",
+              "correcta": false,
+              "retroalimentacion": "Sumar dos puede duplicar el forzamiento."
+            },
+            {
+              "texto": "Homogénea más particular",
+              "correcta": true,
+              "retroalimentacion": "La particular aporta el forzamiento."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué determina la característica?",
+          "opciones": [
+            {
+              "texto": "Modos de la ecuación constante",
+              "correcta": true,
+              "retroalimentacion": "Sus raíces guían la solución."
+            },
+            {
+              "texto": "Unidades físicas automáticamente",
+              "correcta": false,
+              "retroalimentacion": "Dependen del modelo."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "programa-2"
+      ]
+    },
+    {
+      "id": "3",
+      "titulo": "Transformada de Laplace",
+      "subtemas": [
+        {
+          "id": "3.1",
+          "resumen": "Modela funciones de tiempo no negativo en otro dominio para simplificar operaciones.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "3.1.1",
+          "resumen": "Integra la función ponderada por e⁻ˢᵗ y usa linealidad donde exista.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "3.1.2",
+          "resumen": "Continuidad por partes y orden exponencial dan condiciones suficientes clásicas.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "3.2",
+          "resumen": "Calcula la transformada mediante definición, tabla o propiedades.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "3.3",
+          "resumen": "Invierte formas conocidas, a veces tras expandir fracciones.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "3.4",
+          "resumen": "El escalón unitario describe cuándo empieza un aporte.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "3.5",
+          "resumen": "Los corrimientos modifican el argumento transformado o multiplican por un factor exponencial.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "3.6",
+          "resumen": "Relaciona multiplicar por potencias de t con derivar en s; dividir por t requiere condiciones adicionales.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "3.7",
+          "resumen": "Transformar una derivada incorpora datos iniciales; derivar la transformada también tiene interpretación temporal.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "3.8",
+          "resumen": "La convolución temporal corresponde al producto de transformadas.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "3.9",
+          "resumen": "Acumular desde cero divide la transformada por s en el dominio válido.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "3.10",
+          "resumen": "Una periodicidad permite separar el primer periodo y sumar sus repeticiones.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "3.11",
+          "resumen": "La delta idealiza un impulso mediante distribuciones.",
+          "fuenteId": "programa",
+          "paginas": [
+            5
+          ]
+        },
+        {
+          "id": "3.12",
+          "resumen": "Aplica las propiedades a sistemas con entradas por tramos.",
+          "fuenteId": "programa",
+          "paginas": [
+            6
+          ]
+        }
+      ],
+      "aplicacion": "Un cambio de entrada programado puede representarse con un escalón para analizar un transitorio.",
+      "ejemplo": {
+        "enunciado": "Transforma y′+y=0 con y(0)=3.",
+        "pasos": [
+          "Usa L(y′)=sY−3.",
+          "Resuelve (s+1)Y=3.",
+          "Invierte para obtener 3e⁻ᵗ."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "Transforma 1 para s>0.",
+          "pista": "Integra e⁻ˢᵗ.",
+          "solucion": "1/s."
+        },
+        {
+          "enunciado": "Invierte 2/(s+4).",
+          "pista": "Usa el par exponencial.",
+          "solucion": "2e⁻⁴ᵗ."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Se pierde el valor inicial al transformar y′?",
+          "opciones": [
+            {
+              "texto": "Sí",
+              "correcta": false,
+              "retroalimentacion": "La regla incluye y(0)."
+            },
+            {
+              "texto": "No",
+              "correcta": true,
+              "retroalimentacion": "Aparece como término separado."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué modelo representa encender una entrada más tarde?",
+          "opciones": [
+            {
+              "texto": "Un escalón desplazado",
+              "correcta": true,
+              "retroalimentacion": "Cambia a partir de un tiempo."
+            },
+            {
+              "texto": "Una constante desde t=0",
+              "correcta": false,
+              "retroalimentacion": "No retrasa la entrada."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Convolución temporal equivale a qué?",
+          "opciones": [
+            {
+              "texto": "Suma",
+              "correcta": false,
+              "retroalimentacion": "El producto es la propiedad correspondiente."
+            },
+            {
+              "texto": "Producto de transformadas",
+              "correcta": true,
+              "retroalimentacion": "Simplifica el cálculo cuando aplica."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "programa-3"
+      ]
+    },
+    {
+      "id": "4",
+      "titulo": "Sistemas diferenciales lineales",
+      "subtemas": [
+        {
+          "id": "4.1",
+          "resumen": "Un sistema describe varias variables que evolucionan de forma acoplada.",
+          "fuenteId": "programa",
+          "paginas": [
+            6
+          ]
+        },
+        {
+          "id": "4.1.1",
+          "resumen": "Escribe el modelo como X′=A(t)X+b(t).",
+          "fuenteId": "programa",
+          "paginas": [
+            6
+          ]
+        },
+        {
+          "id": "4.1.2",
+          "resumen": "Sin entrada externa se obtiene el sistema homogéneo.",
+          "fuenteId": "programa",
+          "paginas": [
+            6
+          ]
+        },
+        {
+          "id": "4.1.3",
+          "resumen": "Combina modos y aplica datos iniciales para elegir una trayectoria particular.",
+          "fuenteId": "programa",
+          "paginas": [
+            6
+          ]
+        },
+        {
+          "id": "4.2",
+          "resumen": "Selecciona autovalores, matriz fundamental u otro método según los coeficientes.",
+          "fuenteId": "programa",
+          "paginas": [
+            6
+          ]
+        },
+        {
+          "id": "4.3",
+          "resumen": "Usa operadores diferenciales para eliminar incógnitas cuando la estructura lo permite.",
+          "fuenteId": "programa",
+          "paginas": [
+            6
+          ]
+        },
+        {
+          "id": "4.4",
+          "resumen": "Laplace transforma las ecuaciones en relaciones algebraicas incorporando los datos iniciales.",
+          "fuenteId": "programa",
+          "paginas": [
+            6
+          ]
+        },
+        {
+          "id": "4.5",
+          "resumen": "Interpreta acoplamientos, estabilidad y unidades del sistema real.",
+          "fuenteId": "programa",
+          "paginas": [
+            6
+          ]
+        }
+      ],
+      "aplicacion": "Varias colas o poblaciones pueden compartir una entrada y cambiar juntas, aunque un modelo lineal solo aproxime parte del comportamiento.",
+      "ejemplo": {
+        "enunciado": "Resuelve x′=−x, y′=−2y con (x₀,y₀)=(2,1).",
+        "pasos": [
+          "El sistema diagonal desacopla las ecuaciones.",
+          "Resuelve cada modelo exponencial.",
+          "X(t)=(2e⁻ᵗ,e⁻²ᵗ)."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "Evalúa x(0) de la solución.",
+          "pista": "Una exponencial en cero vale uno.",
+          "solucion": "2."
+        },
+        {
+          "enunciado": "¿Qué componente decae más rápido por su tasa relativa?",
+          "pista": "Compara exponentes.",
+          "solucion": "y, cuyo coeficiente es −2."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Qué indica una entrada b(t)=0?",
+          "opciones": [
+            {
+              "texto": "Sistema homogéneo",
+              "correcta": true,
+              "retroalimentacion": "No hay término externo."
+            },
+            {
+              "texto": "Sistema vacío",
+              "correcta": false,
+              "retroalimentacion": "Todavía puede haber dinámica."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué forma desacopla en el ejemplo?",
+          "opciones": [
+            {
+              "texto": "Matriz de unos",
+              "correcta": false,
+              "retroalimentacion": "Esa acopla componentes."
+            },
+            {
+              "texto": "Matriz diagonal",
+              "correcta": true,
+              "retroalimentacion": "Cada componente depende de sí misma."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué analizan los modos?",
+          "opciones": [
+            {
+              "texto": "Evolución y estabilidad",
+              "correcta": true,
+              "retroalimentacion": "Permiten interpretar decaimiento u oscilación."
+            },
+            {
+              "texto": "Solo el tamaño de la matriz",
+              "correcta": false,
+              "retroalimentacion": "No determina dinámica."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "programa-4"
+      ]
+    },
+    {
+      "id": "5",
+      "titulo": "Series de Fourier",
+      "subtemas": [
+        {
+          "id": "5.1",
+          "resumen": "La ortogonalidad de funciones trigonométricas permite proyectar una señal periódica.",
+          "fuenteId": "programa",
+          "paginas": [
+            6
+          ]
+        },
+        {
+          "id": "5.2",
+          "resumen": "La serie usa una componente constante y armónicos senoidales con coeficientes obtenidos por integrales.",
+          "fuenteId": "programa",
+          "paginas": [
+            6
+          ]
+        },
+        {
+          "id": "5.3",
+          "resumen": "Extensiones pares o impares dan series de cosenos o senos en medio intervalo.",
+          "fuenteId": "programa",
+          "paginas": [
+            6
+          ]
+        }
+      ],
+      "aplicacion": "El análisis de audio separa una señal en componentes de frecuencia, distinguiendo amplitud de energía.",
+      "ejemplo": {
+        "enunciado": "Identifica los armónicos de f(t)=3+2sen t−cos 2t en [−π,π].",
+        "pasos": [
+          "La componente media es 3.",
+          "El primer seno tiene amplitud con signo 2.",
+          "El segundo coseno tiene coeficiente −1."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "¿Qué simetría produce una extensión par?",
+          "pista": "Cambia t por −t.",
+          "solucion": "La función queda igual y se usan cosenos."
+        },
+        {
+          "enunciado": "Determina la media de sen t en [−π,π].",
+          "pista": "La función es impar.",
+          "solucion": "Cero."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Qué distingue a un armónico?",
+          "opciones": [
+            {
+              "texto": "Un color",
+              "correcta": false,
+              "retroalimentacion": "No pertenece a la definición."
+            },
+            {
+              "texto": "Su frecuencia múltiplo de la fundamental",
+              "correcta": true,
+              "retroalimentacion": "No es solo una amplitud."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué aporta la extensión impar?",
+          "opciones": [
+            {
+              "texto": "Serie de senos",
+              "correcta": true,
+              "retroalimentacion": "Los cosenos se cancelan por simetría."
+            },
+            {
+              "texto": "Solo cosenos",
+              "correcta": false,
+              "retroalimentacion": "Eso corresponde a extensión par."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Cuántos armónicos tiene 2sen t−cos 2t?",
+          "opciones": [
+            {
+              "texto": "Una",
+              "correcta": false,
+              "retroalimentacion": "Los argumentos t y 2t son distintos."
+            },
+            {
+              "texto": "Dos frecuencias",
+              "correcta": true,
+              "retroalimentacion": "Primera y segunda."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "programa-5"
+      ]
+    }
+  ],
+  "recursos": [
+    {
+      "id": "euler",
+      "url": "https://openstax.org/books/c%C3%A1lculo-volumen-2/pages/4-2-campos-de-direcciones-y-metodos-numericos",
+      "titulo": "Campos de direcciones y métodos numéricos",
+      "autor": "OpenStax",
+      "idioma": "es",
+      "tipo": "libro abierto",
+      "unidad": "1",
+      "seccion": "§4.2 de Cálculo, volumen 2",
+      "acceso": "Página pública consultada; no se verificó el seguimiento de ejercicios",
+      "licencia": "Consultar condiciones del editor",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "programa-1",
+      "url": "https://www.cdhidalgo.tecnm.mx/storage/carreras_planes_estudio/Ingenier%C3%ADa%20Bioqu%C3%ADmica/tron_comun/ACF-0905-Ecuaciones%20Diferenciales.pdf#page=4",
+      "titulo": "Programa TecNM · EDO de primer orden",
+      "autor": "TecNM · Ciudad Hidalgo",
+      "idioma": "es",
+      "tipo": "programa",
+      "unidad": "1",
+      "seccion": "Temario",
+      "acceso": "PDF público, sin registro",
+      "licencia": "Consultar condiciones del editor",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "programa-2",
+      "url": "https://www.cdhidalgo.tecnm.mx/storage/carreras_planes_estudio/Ingenier%C3%ADa%20Bioqu%C3%ADmica/tron_comun/ACF-0905-Ecuaciones%20Diferenciales.pdf#page=5",
+      "titulo": "Programa TecNM · EDO lineales de orden superior",
+      "autor": "TecNM · Ciudad Hidalgo",
+      "idioma": "es",
+      "tipo": "programa",
+      "unidad": "2",
+      "seccion": "Temario",
+      "acceso": "PDF público, sin registro",
+      "licencia": "Consultar condiciones del editor",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "programa-3",
+      "url": "https://www.cdhidalgo.tecnm.mx/storage/carreras_planes_estudio/Ingenier%C3%ADa%20Bioqu%C3%ADmica/tron_comun/ACF-0905-Ecuaciones%20Diferenciales.pdf#page=5",
+      "titulo": "Programa TecNM · Transformada de Laplace",
+      "autor": "TecNM · Ciudad Hidalgo",
+      "idioma": "es",
+      "tipo": "programa",
+      "unidad": "3",
+      "seccion": "Temario",
+      "acceso": "PDF público, sin registro",
+      "licencia": "Consultar condiciones del editor",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "programa-4",
+      "url": "https://www.cdhidalgo.tecnm.mx/storage/carreras_planes_estudio/Ingenier%C3%ADa%20Bioqu%C3%ADmica/tron_comun/ACF-0905-Ecuaciones%20Diferenciales.pdf#page=6",
+      "titulo": "Programa TecNM · Sistemas diferenciales lineales",
+      "autor": "TecNM · Ciudad Hidalgo",
+      "idioma": "es",
+      "tipo": "programa",
+      "unidad": "4",
+      "seccion": "Temario",
+      "acceso": "PDF público, sin registro",
+      "licencia": "Consultar condiciones del editor",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "programa-5",
+      "url": "https://www.cdhidalgo.tecnm.mx/storage/carreras_planes_estudio/Ingenier%C3%ADa%20Bioqu%C3%ADmica/tron_comun/ACF-0905-Ecuaciones%20Diferenciales.pdf#page=6",
+      "titulo": "Programa TecNM · Series de Fourier",
+      "autor": "TecNM · Ciudad Hidalgo",
+      "idioma": "es",
+      "tipo": "programa",
+      "unidad": "5",
+      "seccion": "Temario",
+      "acceso": "PDF público, sin registro",
+      "licencia": "Consultar condiciones del editor",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    }
+  ],
+  "herramienta": {
+    "titulo": "Comparar Euler con la solución exacta"
+  }
+}

@@ -1,0 +1,1009 @@
+{
+  "clave": "AEC-1061",
+  "nombre": "Sistemas Operativos",
+  "semestre": 5,
+  "creditos": 4,
+  "estado": "borrador",
+  "fuentes": [
+    {
+      "id": "programa",
+      "url": "https://st03.tepic.tecnm.mx/files/asignaturas/AEC-1061_Sistemas_Operativos_I.pdf",
+      "institucion": "TecNM · Instituto Tecnológico de Tepic",
+      "version": "Mayo de 2016",
+      "paginas": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "consulta": "2026-12-12"
+    },
+    {
+      "id": "referencia-malla",
+      "url": "https://tlahuac.tecnm.mx/PDFs/sistemascompetencias/Sistemas%20Operativos.pdf",
+      "institucion": "TecNM · Instituto Tecnológico de Tláhuac",
+      "version": "Mayo de 2016",
+      "paginas": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "consulta": "2026-12-12"
+    }
+  ],
+  "competencias": [
+    "Comparar políticas de CPU, memoria y acceso y justificar su impacto."
+  ],
+  "previos": [
+    "Programa TecNM, sección 5 (p. 3): Elegir y manipular estructuras de datos considerando el costo de los algoritmos.",
+    "Programa TecNM, sección 5 (p. 3): Interpretar arquitecturas de computadoras y sus decisiones de diseño."
+  ],
+  "practicas": [
+    "Programa TecNM, sección 8 (p. 7): Observar el consumo de memoria de un proceso.",
+    "Programa TecNM, sección 8 (p. 7): Comparar operaciones de entrada y salida.",
+    "Programa TecNM, sección 8 (p. 7): Estudiar la incorporación de una llamada en un núcleo de laboratorio.",
+    "Programa TecNM, sección 8 (p. 7): Crear, leer, escribir y verificar permisos de archivos ficticios.",
+    "Programa TecNM, sección 8 (p. 7): Recompilar un núcleo en un entorno de práctica.",
+    "Programa TecNM, sección 8 (p. 7): Distinguir llamadas e interrupciones en el contexto de los procesos.",
+    "Programa TecNM, sección 8 (p. 7): Representar por simulación un sistema operativo."
+  ],
+  "unidades": [
+    {
+      "id": "1",
+      "titulo": "Arquitectura y propósito del sistema operativo",
+      "subtemas": [
+        {
+          "id": "1.1",
+          "resumen": "Un sistema operativo arbitra recursos y ofrece servicios a programas.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "1.2",
+          "resumen": "Combina abstracción, aislamiento y administración de CPU, memoria y dispositivos.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "1.3",
+          "resumen": "El procesamiento por lotes dio paso a la interacción y al uso compartido del tiempo.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "1.4",
+          "resumen": "Clasifica por finalidad: escritorio, servidor, embebido o tiempo real, entre otros.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "1.5",
+          "resumen": "Las capas delimitan qué servicio puede depender de cuál.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "1.6",
+          "resumen": "El núcleo ejecuta operaciones privilegiadas y controla transiciones entre modos.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        }
+      ],
+      "aplicacion": "Seguir una solicitud de lectura desde una aplicación hasta el sistema de archivos.",
+      "ejemplo": {
+        "enunciado": "Una aplicación quiere leer su configuración.",
+        "pasos": [
+          "La aplicación solicita abrir el archivo mediante una interfaz del sistema.",
+          "El núcleo valida identidad y permisos y devuelve un identificador si procede.",
+          "Una lectura posterior devuelve bytes o un error; la aplicación no manipula el controlador directamente."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "Ordena aplicación, interfaz del sistema y controlador para una lectura.",
+          "pista": "La operación empieza en espacio de usuario.",
+          "solucion": "Aplicación, interfaz, núcleo y controlador si hace falta acceder al dispositivo."
+        },
+        {
+          "enunciado": "¿Qué diferencia un sistema en tiempo real de uno simplemente rápido?",
+          "pista": "Piensa en plazos.",
+          "solucion": "El primero debe satisfacer restricciones temporales definidas; un promedio bajo no garantiza plazos."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Qué componente puede ejecutar una operación privilegiada?",
+          "opciones": [
+            {
+              "texto": "La hoja de estilos.",
+              "correcta": false,
+              "retroalimentacion": "No administra el hardware."
+            },
+            {
+              "texto": "Un archivo de texto.",
+              "correcta": false,
+              "retroalimentacion": "Es un dato pasivo."
+            },
+            {
+              "texto": "El núcleo.",
+              "correcta": true,
+              "retroalimentacion": "Gestiona el acceso privilegiado."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Para qué sirve una llamada de sistema?",
+          "opciones": [
+            {
+              "texto": "Convertir datos en hardware.",
+              "correcta": false,
+              "retroalimentacion": "No cambia la naturaleza de los datos."
+            },
+            {
+              "texto": "Solicitar un servicio controlado.",
+              "correcta": true,
+              "retroalimentacion": "Permite atravesar la frontera de privilegio bajo reglas."
+            },
+            {
+              "texto": "Dar a la aplicación privilegios permanentes.",
+              "correcta": false,
+              "retroalimentacion": "La llamada no concede esos privilegios."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué favorece un diseño por niveles?",
+          "opciones": [
+            {
+              "texto": "Dependencias explícitas.",
+              "correcta": true,
+              "retroalimentacion": "Ayuda a localizar responsabilidades."
+            },
+            {
+              "texto": "Eliminar toda latencia.",
+              "correcta": false,
+              "retroalimentacion": "Una capa también puede añadir costo."
+            },
+            {
+              "texto": "Prohibir controladores.",
+              "correcta": false,
+              "retroalimentacion": "Los controladores pueden pertenecer a una capa."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "programa-1",
+        "mit-os"
+      ]
+    },
+    {
+      "id": "2",
+      "titulo": "Procesos y planificación de CPU",
+      "subtemas": [
+        {
+          "id": "2.1",
+          "resumen": "Un proceso es una instancia en ejecución con estado y recursos propios.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "2.2",
+          "resumen": "Un proceso listo espera CPU; uno bloqueado espera un evento.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "2.3",
+          "resumen": "Los hilos de un proceso comparten su espacio de direcciones pero conservan pilas propias.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "2.4",
+          "resumen": "Concurrencia es progreso solapado; no exige ejecución simultánea.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "2.5",
+          "resumen": "Compara espera, respuesta, retorno, equidad y costo de apropiación.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "2.6",
+          "resumen": "FCFS asigna por llegada y Round Robin limita cada turno a un cuanto.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        }
+      ],
+      "aplicacion": "Comparar cuánto tarda en empezar una interacción cuando una tarea larga llega primero.",
+      "ejemplo": {
+        "enunciado": "A y B llegan en cero con ráfagas 5 y 2.",
+        "pasos": [
+          "FCFS ejecuta A de 0 a 5 y B de 5 a 7; espera media 2.5.",
+          "Con cuanto 2, RR ejecuta A, B, A, A; B termina en 4 y A en 7.",
+          "Espera es retorno menos ráfaga: RR da 2 para ambos, media 2."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "Con A=7 y B=1 al tiempo cero, calcula respuesta de B en FCFS y RR con cuanto 2.",
+          "pista": "Usa el primer instante que toma CPU.",
+          "solucion": "FCFS: 7; RR: 2."
+        },
+        {
+          "enunciado": "Si P llega en 4, ocupa CPU por 3 y acaba en 9, halla retorno y espera sin E/S.",
+          "pista": "Resta la llegada al fin.",
+          "solucion": "Retorno 5 y espera 2."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Qué espera un proceso listo?",
+          "opciones": [
+            {
+              "texto": "Que el programa se compile.",
+              "correcta": false,
+              "retroalimentacion": "Puede estar ejecutando un binario existente."
+            },
+            {
+              "texto": "El turno de CPU.",
+              "correcta": true,
+              "retroalimentacion": "Está en condiciones de correr."
+            },
+            {
+              "texto": "Una lectura pendiente.",
+              "correcta": false,
+              "retroalimentacion": "Eso corresponde a bloqueado."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Cuándo coincide RR con FCFS para ráfagas completas?",
+          "opciones": [
+            {
+              "texto": "Cuando todas caben en un turno, sin eventos adicionales.",
+              "correcta": true,
+              "retroalimentacion": "No se requiere reencolar por cuanto."
+            },
+            {
+              "texto": "Siempre que el cuanto sea uno.",
+              "correcta": false,
+              "retroalimentacion": "Un cuanto de uno puede intercalar procesos."
+            },
+            {
+              "texto": "Solo con CPU de dos núcleos.",
+              "correcta": false,
+              "retroalimentacion": "Estos modelos se pueden comparar en un núcleo."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué comparten dos hilos del mismo proceso?",
+          "opciones": [
+            {
+              "texto": "Su pila necesariamente.",
+              "correcta": false,
+              "retroalimentacion": "Cada hilo tiene su pila."
+            },
+            {
+              "texto": "El mismo contador de programa.",
+              "correcta": false,
+              "retroalimentacion": "Cada hilo tiene su contexto."
+            },
+            {
+              "texto": "Espacio de direcciones.",
+              "correcta": true,
+              "retroalimentacion": "Pueden compartir datos y requieren coordinación."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "programa-2",
+        "ostep"
+      ]
+    },
+    {
+      "id": "3",
+      "titulo": "Memoria física y virtual",
+      "subtemas": [
+        {
+          "id": "3.1",
+          "resumen": "Una política decide cómo asignar, recuperar y aislar memoria con recursos finitos.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "3.2",
+          "resumen": "Los marcos pertenecen a memoria física y se asignan según la organización elegida.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "3.3",
+          "resumen": "Las tablas traducen páginas virtuales a marcos y guardan atributos.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "3.4",
+          "resumen": "Una referencia válida a una página ausente puede traerla; una no permitida se rechaza.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        }
+      ],
+      "aplicacion": "Distinguir un fallo de página gestionable de un acceso que contradice permisos.",
+      "ejemplo": {
+        "enunciado": "Página virtual 3 se traduce al marco 9 con páginas de 4096 bytes.",
+        "pasos": [
+          "Con desplazamiento 17, conserva los 17 bytes dentro del marco.",
+          "Dirección física: 9 × 4096 + 17 = 36881."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "Con páginas de 256 bytes, separa dirección virtual 773.",
+          "pista": "Divide entre el tamaño de página.",
+          "solucion": "Página 3; desplazamiento 5."
+        },
+        {
+          "enunciado": "Si una página presente es de solo lectura, ¿qué ocurre con un intento de escritura?",
+          "pista": "Presencia y protección son condiciones distintas.",
+          "solucion": "Se produce una excepción de protección; traerla de almacenamiento no arregla el permiso."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Qué permanece al traducir página a marco?",
+          "opciones": [
+            {
+              "texto": "El desplazamiento.",
+              "correcta": true,
+              "retroalimentacion": "Con páginas y marcos del mismo tamaño."
+            },
+            {
+              "texto": "El número de página siempre.",
+              "correcta": false,
+              "retroalimentacion": "El marco puede diferir."
+            },
+            {
+              "texto": "Los permisos se vuelven libres.",
+              "correcta": false,
+              "retroalimentacion": "Los atributos se comprueban."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué puede causar un fallo de página válido?",
+          "opciones": [
+            {
+              "texto": "Siempre corrupción del disco.",
+              "correcta": false,
+              "retroalimentacion": "No implica daño físico."
+            },
+            {
+              "texto": "Que el teclado esté desconectado.",
+              "correcta": false,
+              "retroalimentacion": "No es condición para traducir memoria."
+            },
+            {
+              "texto": "Una página aún no residente.",
+              "correcta": true,
+              "retroalimentacion": "El sistema puede cargarla si el acceso está permitido."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué mide el número de marcos?",
+          "opciones": [
+            {
+              "texto": "Cantidad de hilos listos.",
+              "correcta": false,
+              "retroalimentacion": "Eso pertenece al planificador."
+            },
+            {
+              "texto": "Capacidad física en bloques de tamaño de página.",
+              "correcta": true,
+              "retroalimentacion": "Los marcos alojan páginas activas."
+            },
+            {
+              "texto": "Número de archivos abiertos.",
+              "correcta": false,
+              "retroalimentacion": "Es otra estructura."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "programa-3"
+      ]
+    },
+    {
+      "id": "4",
+      "titulo": "Entrada y salida",
+      "subtemas": [
+        {
+          "id": "4.1",
+          "resumen": "Un controlador de software traduce operaciones genéricas a acciones del dispositivo.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "4.2",
+          "resumen": "Interrupciones, sondeo y DMA ofrecen formas distintas de atender transferencias.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "4.3",
+          "resumen": "Colas, descriptores y búferes registran solicitudes y su estado.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "4.4",
+          "resumen": "La operación puede esperar o completar de modo asíncrono según la interfaz.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        }
+      ],
+      "aplicacion": "Dimensionar un búfer y explicar qué se ve cuando el consumidor se retrasa.",
+      "ejemplo": {
+        "enunciado": "Un productor agrega 3 bloques por segundo y un consumidor procesa 2.",
+        "pasos": [
+          "Durante 4 s de tasas constantes se acumulan 4 bloques si parte vacío.",
+          "Un búfer de 3 no alcanza para todo el intervalo sin bloquear, descartar o aumentar consumo."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "¿Cuál es la cola tras 5 s si entran 6/s y salen 4/s desde vacío?",
+          "pista": "Multiplica la diferencia por el tiempo.",
+          "solucion": "10 bloques, sin límites intermedios."
+        },
+        {
+          "enunciado": "¿Por qué DMA no elimina todo trabajo de CPU?",
+          "pista": "Separa configuración, transferencia y finalización.",
+          "solucion": "La CPU prepara descriptores y puede atender una notificación al final."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Para qué sirve un búfer?",
+          "opciones": [
+            {
+              "texto": "Hacer infinito el almacenamiento.",
+              "correcta": false,
+              "retroalimentacion": "Un búfer también se llena."
+            },
+            {
+              "texto": "Evitar redactar controladores.",
+              "correcta": false,
+              "retroalimentacion": "No sustituye al controlador."
+            },
+            {
+              "texto": "Absorber diferencias temporales de ritmo.",
+              "correcta": true,
+              "retroalimentacion": "Su capacidad es finita."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué consulta activamente si un dispositivo terminó?",
+          "opciones": [
+            {
+              "texto": "Una ruta absoluta.",
+              "correcta": false,
+              "retroalimentacion": "Identifica un archivo, no realiza espera."
+            },
+            {
+              "texto": "Sondeo.",
+              "correcta": true,
+              "retroalimentacion": "Lee el estado periódicamente."
+            },
+            {
+              "texto": "Interrupción.",
+              "correcta": false,
+              "retroalimentacion": "El dispositivo notifica un evento."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué indica una interfaz asíncrona?",
+          "opciones": [
+            {
+              "texto": "La terminación puede informarse después.",
+              "correcta": true,
+              "retroalimentacion": "El solicitante no tiene que esperar ahí."
+            },
+            {
+              "texto": "La operación nunca acaba.",
+              "correcta": false,
+              "retroalimentacion": "Puede completar correctamente."
+            },
+            {
+              "texto": "Los errores se hacen imposibles.",
+              "correcta": false,
+              "retroalimentacion": "Se pueden notificar al completar."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "programa-4"
+      ]
+    },
+    {
+      "id": "5",
+      "titulo": "Archivos y recuperación",
+      "subtemas": [
+        {
+          "id": "5.1",
+          "resumen": "Un sistema de archivos nombra, organiza y conserva datos y metadatos.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "5.2",
+          "resumen": "Una interfaz de archivo también puede exponer información generada, sin archivo regular en disco.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "5.3",
+          "resumen": "Superbloques, entradas de directorio y metadatos coordinan la ubicación de datos.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "5.4",
+          "resumen": "La ruta lógica no indica los bloques físicos.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "5.5",
+          "resumen": "El acceso puede ser secuencial o por posición.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "5.6",
+          "resumen": "Mapas de bits o listas registran espacio disponible.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "5.7",
+          "resumen": "Una jerarquía permite recorrer de la raíz a cada entrada.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "5.8",
+          "resumen": "Un diario ayuda a recuperar consistencia estructural; el respaldo resuelve otro problema.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        }
+      ],
+      "aplicacion": "Comprobar qué puede recuperar un diario y qué requiere una copia independiente.",
+      "ejemplo": {
+        "enunciado": "Una actualización creó un nombre y falló antes de cerrar la transacción.",
+        "pasos": [
+          "Después de reiniciar, el diario permite repetir o descartar cambios según el protocolo.",
+          "Todavía se necesita un respaldo para recuperar un documento eliminado legítimamente."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "¿Cuántos bytes requiere un mapa de 32 bloques si usa un bit por bloque?",
+          "pista": "Cada byte contiene ocho bits.",
+          "solucion": "4 bytes."
+        },
+        {
+          "enunciado": "¿Qué acceso conviene para saltar a un registro fijo número 7, numerado desde cero, de 16 bytes?",
+          "pista": "Multiplica índice por tamaño.",
+          "solucion": "Acceso por posición a partir del byte 112."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Qué contiene un directorio en el modelo habitual?",
+          "opciones": [
+            {
+              "texto": "El orden de ejecución de procesos.",
+              "correcta": false,
+              "retroalimentacion": "Es información del planificador."
+            },
+            {
+              "texto": "Asociaciones entre nombres y metadatos.",
+              "correcta": true,
+              "retroalimentacion": "Los datos pueden estar en otros bloques."
+            },
+            {
+              "texto": "Todas las contraseñas en claro.",
+              "correcta": false,
+              "retroalimentacion": "Eso no es función del directorio."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué recupera un respaldo separado?",
+          "opciones": [
+            {
+              "texto": "El estado de datos guardado en la copia.",
+              "correcta": true,
+              "retroalimentacion": "Depende de cuándo se hizo y de su integridad."
+            },
+            {
+              "texto": "Todo cambio posterior sin registro.",
+              "correcta": false,
+              "retroalimentacion": "La copia no contiene el futuro."
+            },
+            {
+              "texto": "Solo la memoria de la CPU.",
+              "correcta": false,
+              "retroalimentacion": "Puede guardar archivos y metadatos."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué describe una ruta absoluta?",
+          "opciones": [
+            {
+              "texto": "Un bloque de hardware fijo.",
+              "correcta": false,
+              "retroalimentacion": "Puede cambiar sin cambiar la ruta."
+            },
+            {
+              "texto": "Un certificado criptográfico.",
+              "correcta": false,
+              "retroalimentacion": "Son conceptos distintos."
+            },
+            {
+              "texto": "Ubicación lógica desde la raíz.",
+              "correcta": true,
+              "retroalimentacion": "No expresa posiciones en disco."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "programa-5"
+      ]
+    },
+    {
+      "id": "6",
+      "titulo": "Protección y seguridad operativa",
+      "subtemas": [
+        {
+          "id": "6.1",
+          "resumen": "La protección delimita acciones y la seguridad considera objetivos de confidencialidad, integridad y disponibilidad.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "6.2",
+          "resumen": "Identifica activos y distingue errores, accesos no autorizados y fallos de disponibilidad.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "6.3",
+          "resumen": "Autenticación comprueba identidad; autorización determina acciones permitidas.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "6.4",
+          "resumen": "La matriz cruza sujetos con recursos y derechos; una ACL guarda la vista por recurso.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "6.5",
+          "resumen": "Tipos, memoria segura y entornos restringidos reducen clases de errores.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "6.6",
+          "resumen": "Valida identidad y entradas, registra decisiones y prevé pruebas defensivas en un entorno propio.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        },
+        {
+          "id": "6.7",
+          "resumen": "El cifrado protege confidencialidad; la autenticación del mensaje protege frente a cambios no detectados.",
+          "fuenteId": "programa",
+          "paginas": [
+            4
+          ]
+        }
+      ],
+      "aplicacion": "Aplicar privilegio mínimo en una carpeta de entregas sin dar permisos de administración.",
+      "ejemplo": {
+        "enunciado": "Ana lee entregas y Luis las califica.",
+        "pasos": [
+          "Define sujetos Ana y Luis, recurso entregas, acciones lectura y escritura.",
+          "Concede lectura a ambos y escritura a Luis únicamente si su trabajo lo requiere.",
+          "Comprueba el acceso con usuarios de prueba autorizados y revisa eventos."
+        ]
+      },
+      "ejercicios": [
+        {
+          "enunciado": "Convierte a ACL: Ana lee informes; Luis lee y escribe informes.",
+          "pista": "Usa la columna del recurso.",
+          "solucion": "Informes: Ana lectura; Luis lectura y escritura."
+        },
+        {
+          "enunciado": "¿Puede el cifrado impedir que un administrador autorizado borre el archivo?",
+          "pista": "Separa confidencialidad de disponibilidad.",
+          "solucion": "No; hacen falta controles para borrar, respaldos y recuperación."
+        }
+      ],
+      "preguntas": [
+        {
+          "enunciado": "¿Qué comprueba que alguien es quien declara?",
+          "opciones": [
+            {
+              "texto": "Autenticación.",
+              "correcta": true,
+              "retroalimentacion": "Después se evalúan permisos."
+            },
+            {
+              "texto": "Autorización.",
+              "correcta": false,
+              "retroalimentacion": "Responde qué puede hacer la identidad."
+            },
+            {
+              "texto": "Compresión.",
+              "correcta": false,
+              "retroalimentacion": "Cambia la representación de datos."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué significa privilegio mínimo?",
+          "opciones": [
+            {
+              "texto": "Conceder todos los derechos a cada usuario.",
+              "correcta": false,
+              "retroalimentacion": "Aumenta el alcance de incidentes."
+            },
+            {
+              "texto": "No dar permisos ni a los procesos del sistema.",
+              "correcta": false,
+              "retroalimentacion": "El trabajo exige permisos proporcionados."
+            },
+            {
+              "texto": "Conceder solo derechos necesarios.",
+              "correcta": true,
+              "retroalimentacion": "Limita consecuencias de errores y abusos."
+            }
+          ]
+        },
+        {
+          "enunciado": "¿Qué prueba comprobaría protección de una carpeta de clase?",
+          "opciones": [
+            {
+              "texto": "Ver únicamente que la carpeta existe.",
+              "correcta": false,
+              "retroalimentacion": "No verifica acceso."
+            },
+            {
+              "texto": "Una cuenta de laboratorio sin permiso recibe denegación.",
+              "correcta": true,
+              "retroalimentacion": "Es una comprobación defensiva sobre un recurso autorizado."
+            },
+            {
+              "texto": "Borrar archivos reales de otras cuentas.",
+              "correcta": false,
+              "retroalimentacion": "No es necesario ni seguro."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "programa-6"
+      ]
+    }
+  ],
+  "recursos": [
+    {
+      "id": "programa-1",
+      "url": "https://st03.tepic.tecnm.mx/files/asignaturas/AEC-1061_Sistemas_Operativos_I.pdf#page=4",
+      "titulo": "Programa TecNM: Arquitectura y propósito del sistema operativo",
+      "autor": "Tecnológico Nacional de México",
+      "idioma": "es",
+      "tipo": "programa oficial",
+      "unidad": "1",
+      "seccion": "Temario, unidad 1",
+      "acceso": "PDF público",
+      "licencia": "Licencia de redistribución no constatada; enlace al original.",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "programa-2",
+      "url": "https://st03.tepic.tecnm.mx/files/asignaturas/AEC-1061_Sistemas_Operativos_I.pdf#page=4",
+      "titulo": "Programa TecNM: Procesos y planificación de CPU",
+      "autor": "Tecnológico Nacional de México",
+      "idioma": "es",
+      "tipo": "programa oficial",
+      "unidad": "2",
+      "seccion": "Temario, unidad 2",
+      "acceso": "PDF público",
+      "licencia": "Licencia de redistribución no constatada; enlace al original.",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "programa-3",
+      "url": "https://st03.tepic.tecnm.mx/files/asignaturas/AEC-1061_Sistemas_Operativos_I.pdf#page=4",
+      "titulo": "Programa TecNM: Memoria física y virtual",
+      "autor": "Tecnológico Nacional de México",
+      "idioma": "es",
+      "tipo": "programa oficial",
+      "unidad": "3",
+      "seccion": "Temario, unidad 3",
+      "acceso": "PDF público",
+      "licencia": "Licencia de redistribución no constatada; enlace al original.",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "programa-4",
+      "url": "https://st03.tepic.tecnm.mx/files/asignaturas/AEC-1061_Sistemas_Operativos_I.pdf#page=4",
+      "titulo": "Programa TecNM: Entrada y salida",
+      "autor": "Tecnológico Nacional de México",
+      "idioma": "es",
+      "tipo": "programa oficial",
+      "unidad": "4",
+      "seccion": "Temario, unidad 4",
+      "acceso": "PDF público",
+      "licencia": "Licencia de redistribución no constatada; enlace al original.",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "programa-5",
+      "url": "https://st03.tepic.tecnm.mx/files/asignaturas/AEC-1061_Sistemas_Operativos_I.pdf#page=4",
+      "titulo": "Programa TecNM: Archivos y recuperación",
+      "autor": "Tecnológico Nacional de México",
+      "idioma": "es",
+      "tipo": "programa oficial",
+      "unidad": "5",
+      "seccion": "Temario, unidad 5",
+      "acceso": "PDF público",
+      "licencia": "Licencia de redistribución no constatada; enlace al original.",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "programa-6",
+      "url": "https://st03.tepic.tecnm.mx/files/asignaturas/AEC-1061_Sistemas_Operativos_I.pdf#page=4",
+      "titulo": "Programa TecNM: Protección y seguridad operativa",
+      "autor": "Tecnológico Nacional de México",
+      "idioma": "es",
+      "tipo": "programa oficial",
+      "unidad": "6",
+      "seccion": "Temario, unidad 6",
+      "acceso": "PDF público",
+      "licencia": "Licencia de redistribución no constatada; enlace al original.",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "ostep",
+      "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched.pdf",
+      "titulo": "Operating Systems: Three Easy Pieces · Scheduling Introduction",
+      "autor": "Remzi y Andrea Arpaci-Dusseau",
+      "idioma": "en",
+      "tipo": "capítulo de libro",
+      "unidad": "2",
+      "seccion": "Scheduling, métricas y Round Robin",
+      "acceso": "Contenido abierto sin sesión en la URL indicada",
+      "licencia": "Licencia específica no constatada; enlace al original.",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "mit-os",
+      "url": "https://ocw.mit.edu/courses/6-828-operating-system-engineering-fall-2012/",
+      "titulo": "Operating System Engineering",
+      "autor": "MIT OpenCourseWare",
+      "idioma": "en",
+      "tipo": "curso abierto",
+      "unidad": "1",
+      "seccion": "Descripción y enlaces a notas de clase",
+      "acceso": "Contenido abierto sin sesión en la URL indicada",
+      "licencia": "Licencia específica no constatada; enlace al original.",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    }
+  ],
+  "herramienta": {
+    "titulo": "Comparar planificación FCFS y Round Robin con tiempos de espera"
+  }
+}
