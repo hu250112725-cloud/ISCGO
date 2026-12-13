@@ -1,6 +1,6 @@
 export type EstadoFicha = 'pendiente'|'borrador'|'revisada';
 export type Etiqueta = 'oficial'|'propio'|'pendiente';
-export interface Fuente {id:string;url:string;institucion:string;version:string;paginas:number[];consulta:string}
+export interface Fuente {id:string;url:string;institucion:string;version:string;paginas:number[];paginasTexto?:string;consulta:string}
 export interface Recurso {id:string;url:string;titulo:string;autor:string;idioma:string;tipo:string;unidad?:string;unidadIds?:string[];seccion:string;minuto?:number|null;acceso:string;costo?:string|null;licencia:string;consulta:string;estado:'verificado'|'pendiente'|'retirado'}
 export interface Subtema {id:string;titulo?:string;resumen?:string;fuenteId?:string;paginas?:number[];etiqueta?:Etiqueta}
 export interface Unidad {
