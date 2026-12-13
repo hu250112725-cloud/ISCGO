@@ -231,10 +231,7 @@
         {
           "id": "3.1",
           "resumen": "Una cuenta agrupa cambios del mismo tipo de recurso, obligación, patrimonio, ingreso o gasto.",
-          "fuenteId": "tecnm",
-          "paginas": [
-            3
-          ]
+          "titulo": "Cuenta contable"
         },
         {
           "id": "3.2",
@@ -268,13 +265,21 @@
           "Carga Bancos y abona Capital por $10,000.",
           "Carga Equipo y abona Bancos por $3,000; luego carga Equipo y abona Proveedores por $2,000.",
           "Los movimientos suman $15,000 por lado. La balanza de saldos suma $12,000 por lado: Bancos $7,000 y Equipo $5,000 frente a Capital $10,000 y Proveedores $2,000."
+        ],
+        "pruebaEscritorio": [
+          "Después de la aportación: Debe y Haber $10,000.",
+          "Después de ambas compras: Debe y Haber $15,000.",
+          "Al comparar saldos: $12,000 en cada lado."
         ]
       },
       "ejercicios": [
         {
           "enunciado": "Paga $500 a Proveedores con Bancos. Registra los dos lados.",
           "pista": "Disminuye un pasivo y un activo.",
-          "solucion": "Debe Proveedores $500; Haber Bancos $500."
+          "solucion": "Debe Proveedores $500; Haber Bancos $500.",
+          "rubrica": [
+            "Identifica las dos cuentas y registra lados y montos correctos."
+          ]
         },
         {
           "enunciado": "En la última compra del ejemplo, el abono capturado es $1,999.99. ¿Se registra?",
@@ -330,7 +335,15 @@
         }
       ],
       "recursoIds": [
-        "manual"
+        "manual",
+        "unam-partida"
+      ],
+      "objetivo": "Registrar y verificar operaciones mediante la partida doble.",
+      "estado": "borrador",
+      "resumen": "Una transacción puede cambiar varias cuentas. El registro es consistente si cada línea tiene cuenta y monto, y los dos lados se equilibran.",
+      "fuenteId": "tecnm",
+      "paginas": [
+        3
       ]
     },
     {
@@ -563,59 +576,64 @@
   "recursos": [
     {
       "id": "curso",
-      "url": "https://recursoseducativos.unam.mx/handle/123456789/18685",
-      "titulo": "Contabilidad Básica I",
-      "autor": "UNAM",
+      "url": "https://dmd.unadmexico.mx/contenidos/DCSA/BLOQUE2/GAP/01/GICO/U1/descargables/ICO_U1_Contenido_2022-1.pdf#page=4",
+      "titulo": "Introducción a la contabilidad: unidad 1",
+      "autor": "UnADM",
       "idioma": "es",
-      "tipo": "curso",
+      "tipo": "material de curso",
       "unidad": "1",
-      "seccion": "Naturaleza de la contaduría e información financiera",
-      "acceso": "Ficha abierta; no se probó el recorrido completo del curso",
-      "licencia": "No indicada",
+      "seccion": "Contexto y fundamentos de contabilidad; solo unidad abierta, no inscripción ni certificado",
+      "acceso": "Lectura sin iniciar sesión en la URL indicada.",
+      "licencia": "Licencia específica de redistribución no constatada. Se enlaza a la institución.",
       "consulta": "2026-12-12",
-      "estado": "pendiente"
+      "estado": "verificado"
     },
     {
       "id": "estados",
-      "url": "https://rua2024.unam.mx/portal/recursos/ficha/4712/balance-general-y-estado-de-resultados",
-      "titulo": "Balance general y resultados",
-      "autor": "UNAM",
+      "url": "https://dmd.unadmexico.mx/contenidos/DCSA/BLOQUE2/GAP/01/GICO/U3/descargables/ICO_U3_Contenido_2022-1.pdf#page=6",
+      "titulo": "Introducción a la contabilidad: unidad 3",
+      "autor": "UnADM",
       "idioma": "es",
-      "tipo": "lección",
+      "tipo": "material de curso",
       "unidad": "2",
       "seccion": "Balance general y estado de resultados",
-      "acceso": "Ficha pública; acceso al material enlazado no verificado",
-      "licencia": "No indicada",
+      "acceso": "Lectura sin iniciar sesión en la URL indicada.",
+      "licencia": "Licencia específica de redistribución no constatada. Se enlaza a la institución.",
       "consulta": "2026-12-12",
-      "estado": "pendiente"
+      "estado": "verificado"
     },
     {
       "id": "manual",
-      "url": "https://www.unamenlinea.unam.mx/recurso/82250-contabilidad-i",
-      "titulo": "Apuntes de Contabilidad I",
-      "autor": "UNAM",
+      "url": "https://dmd.unadmexico.mx/contenidos/DCSA/BLOQUE2/GAP/01/GICO/U2/descargables/ICO_U2_Contenido_2022-1.pdf#page=11",
+      "titulo": "Introducción a la contabilidad: cuenta y partida doble",
+      "autor": "UnADM",
       "idioma": "es",
-      "tipo": "manual",
+      "tipo": "material de curso",
       "unidad": "3",
-      "seccion": "La cuenta y la partida doble",
-      "acceso": "Ficha pública; acceso al material enlazado no verificado",
-      "licencia": "No indicada",
+      "seccion": "Teoría de la partida doble y catálogo de cuentas",
+      "acceso": "Lectura sin iniciar sesión en la URL indicada.",
+      "licencia": "Licencia específica de redistribución no constatada. Se enlaza a la institución.",
       "consulta": "2026-12-12",
-      "estado": "pendiente"
+      "estado": "verificado",
+      "unidadIds": [
+        "3"
+      ],
+      "minuto": null,
+      "costo": "Sin costo de acceso al PDF"
     },
     {
       "id": "registro",
-      "url": "https://rua2024.unam.mx/portal/recursos/ficha/4734/registro-contable",
-      "titulo": "Registro contable",
-      "autor": "UNAM",
+      "url": "https://dmd.unadmexico.mx/contenidos/DCSA/BLOQUE2/GAP/01/GICO/U2/descargables/ICO_U2_Contenido_2022-1.pdf#page=17",
+      "titulo": "Introducción a la contabilidad: registros contables",
+      "autor": "UnADM",
       "idioma": "es",
-      "tipo": "lección",
+      "tipo": "material de curso",
       "unidad": "4",
-      "seccion": "Sistemas de registro",
-      "acceso": "Ficha pública; acceso al material enlazado no verificado",
-      "licencia": "No indicada",
+      "seccion": "Registros contables y libros de diario y mayor; uso didáctico",
+      "acceso": "Lectura sin iniciar sesión en la URL indicada.",
+      "licencia": "Licencia específica de redistribución no constatada. Se enlaza a la institución.",
       "consulta": "2026-12-12",
-      "estado": "pendiente"
+      "estado": "verificado"
     },
     {
       "id": "analisis",
@@ -630,9 +648,25 @@
       "licencia": "No indicada",
       "consulta": "2026-12-12",
       "estado": "verificado"
+    },
+    {
+      "id": "unam-partida",
+      "url": "https://fcaenlinea.unam.mx/apuntes/interiores/docs/2011/contaduria/1/contabilidad_i.pdf#page=141",
+      "titulo": "Contabilidad I",
+      "autor": "Facultad de Contaduría y Administración · UNAM",
+      "idioma": "es",
+      "tipo": "apuntes de curso",
+      "unidad": "3",
+      "seccion": "Partida doble y cargos/abonos. Texto didáctico histórico; no usar para normativa contable o fiscal vigente.",
+      "acceso": "Lectura pública sin iniciar sesión.",
+      "licencia": "No verificada para redistribución; se enlaza al original.",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
     }
   ],
   "herramienta": {
-    "titulo": "Abrir laboratorio de cuentas T"
-  }
+    "titulo": "Abrir laboratorio de cuentas T",
+    "estado": "borrador"
+  },
+  "satca": "2-2-4"
 }

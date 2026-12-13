@@ -1,0 +1,1286 @@
+{
+  "clave": "AED-1026",
+  "nombre": "Estructura de Datos",
+  "semestre": 3,
+  "creditos": 5,
+  "satca": "2-3-5",
+  "estado": "borrador",
+  "competencias": [
+    "[Oficial] Conoce, comprende y aplica eficientemente estructuras de datos, métodos de ordenamiento y búsqueda para la optimización del rendimiento de soluciones a problemas del mundo real (competencia específica, programa §4 p. 4).",
+    "[Oficial] Conocer y comprender las estructuras de datos, su clasificación y su manipulación para resolver problemas de la manera más eficiente (competencia del tema 1, programa p. 5, resumen propio).",
+    "[Oficial] Aplicar la recursividad valorando su pertinencia y el uso eficaz de recursos (competencia del tema 2, programa pp. 5-6, resumen propio).",
+    "[Oficial] Comprender y aplicar estructuras lineales para resolver problemas (competencia del tema 3, programa p. 6, resumen propio).",
+    "[Oficial] Comprender y aplicar estructuras no lineales para resolver problemas (competencia del tema 4, programa p. 6, resumen propio).",
+    "[Oficial] Conocer, comprender y aplicar los algoritmos de ordenamiento en aplicaciones que solucionen problemas del entorno (competencia del tema 5, programa p. 7, resumen propio).",
+    "[Oficial] Conocer, comprender y aplicar los algoritmos de búsqueda en aplicaciones que solucionen problemas del entorno (competencia del tema 6, programa p. 7, resumen propio)."
+  ],
+  "previos": [
+    "[Oficial] Comprende y aplica conceptos básicos de lógica matemática, relaciones, grafos y árboles para modelos computacionales, y aplica un lenguaje orientado a objetos para la solución de problemas (competencias previas, programa §5 p. 4). La caracterización añade programación, interpretación de algoritmos y paradigma orientado a objetos (§2, p. 1). No se infieren prerrequisitos formales de la posición en la retícula."
+  ],
+  "pendientes": [
+    "[Pendiente] Revisión cruzada de Dot: ninguna unidad está «revisada».",
+    "[Pendiente] Cotejar el PDF inicial de Zongolica cuando responda; programa TSJ/TecMM y versión posterior a mayo 2016 no localizados.",
+    "[Pendiente] Ordenamiento externo (5.2) sin sección verificada en el libro Runestone ni en Khan; apoyo en la lista UAM sin confirmar tema por tema. Práctica interactiva de pilas/colas en español no localizada (VisuAlgo y Python Tutor en inglés). Curso universitario mexicano en español, completo y con licencia clara no localizado.",
+    "[Pendiente] Licencias no constatadas de Khan, UAM, CS50x y Python Tutor; licencia ambigua UNAM UAPA; versión CC BY de Morin no constatada. Revalidar enlaces y acceso en sesión privada antes del PR (Runestone 403 por curl; atajos VisuAlgo con registro); minutos de video no comprobados (minuto: null)."
+  ],
+  "fuentes": [
+    {
+      "id": "programa-aed-1026-tepic",
+      "url": "https://st03.tepic.tecnm.mx/files/asignaturas/AED-1026_Estructura_de_Datos.pdf",
+      "institucion": "Tecnológico Nacional de México (alojado por el Instituto Tecnológico de Tepic, enlazado desde su índice ISC)",
+      "version": "©TecNM mayo 2016",
+      "paginas": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "paginasTexto": "1-9",
+      "consulta": "2026-12-12",
+      "tipo": "programa-oficial",
+      "estadoVerificacion": "verificado-fuente-principal"
+    },
+    {
+      "id": "programa-aed-1026-corroboracion",
+      "url": "https://suryucatan.tecnm.mx/wp-content/uploads/2020/06/Temario-3er-Semestre.pdf",
+      "institucion": "Instituto Tecnológico Superior del Sur del Estado de Yucatán (paquete de temarios 3er semestre ISIC-2010-224, pp. 15-23 del paquete; texto idéntico al de Tepic)",
+      "version": "©TecNM mayo 2016",
+      "paginas": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "paginasTexto": "15-23 del paquete (1-9 del programa)",
+      "consulta": "2026-12-12",
+      "tipo": "programa-oficial",
+      "estadoVerificacion": "verificado-corroboracion",
+      "urlOriginal": "http://suryucatan.tecnm.mx/wp-content/uploads/2020/06/Temario-3er-Semestre.pdf"
+    },
+    {
+      "id": "indice-tepic-isc",
+      "url": "https://www.tepic.tecnm.mx/ofertaeducativa/licenciatura/ingenieria-en-sistemas-computacionales",
+      "institucion": "Instituto Tecnológico de Tepic",
+      "version": "índice web consultado",
+      "paginas": [],
+      "paginasTexto": "web",
+      "consulta": "2026-12-12",
+      "tipo": "indice-oficial",
+      "estadoVerificacion": "verificado"
+    },
+    {
+      "id": "reticula-tecmm-isc",
+      "url": "https://tecmm.edu.mx/api/documents/12/Folleto-Ingenieria-en-Sistemas-Computacionales.pdf",
+      "institucion": "Tecnológico Superior de Jalisco (TecMM)",
+      "version": "retícula ISIC-2010-224",
+      "paginas": [],
+      "paginasTexto": "folleto",
+      "consulta": "2026-12-12",
+      "tipo": "reticula-oficial",
+      "estadoVerificacion": "verificado-semestre-solo"
+    },
+    {
+      "id": "referencia-inicial-zongolica",
+      "url": "https://zongolica.tecnm.mx/wordpress/wp-content/uploads/2024/01/AED-1026-Estructura-de-datos.pdf",
+      "institucion": "Instituto Tecnológico Superior de Zongolica (referencia inicial de MALLA.md)",
+      "version": "no comprobada: el servidor cerró la conexión sin código HTTP el 2026-12-12",
+      "paginas": [],
+      "paginasTexto": "no comprobadas",
+      "consulta": "2026-12-12",
+      "tipo": "programa-oficial",
+      "estadoVerificacion": "pendiente-no-abrio"
+    }
+  ],
+  "fuentesVariantesHttp": [
+    {
+      "id": "variante-chilpancingo-2010",
+      "url": "http://chilpancingo.tecnm.mx/PDF/temarios/Ingenieria_Informatica/Programas%20IINF-2010-220/Tercer_Semestre/AE-26%20Estructura%20de%20Datos.pdf",
+      "institucion": "Instituto Tecnológico de Chilpancingo (versión anterior, 13 pp., siete unidades; antecedente histórico, no temario)",
+      "version": "2010 (metadatos de creación 6 de julio de 2010)",
+      "paginas": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "paginasTexto": "1-13",
+      "consulta": "2026-12-12",
+      "tipo": "programa-oficial",
+      "estadoVerificacion": "verificado-variante-anterior"
+    }
+  ],
+  "unidades": [
+    {
+      "id": "1",
+      "titulo": "Introducción a las estructuras de datos",
+      "objetivo": "[Oficial] Conocer y comprender las estructuras de datos, su clasificación y su manipulación para resolver problemas de la manera más eficiente (competencia del tema 1, programa p. 5, resumen propio).",
+      "resumen": "[Propio] Una estructura de datos organiza los datos para que las operaciones que necesitas sean baratas. Se clasifican, entre otros criterios, en lineales (cada elemento tiene a lo más un antecesor y un sucesor: arreglos, listas, pilas, colas) y no lineales (árboles y grafos). Un tipo de dato abstracto (TDA) define qué operaciones ofrece y qué significan, sin decir cómo se guarda por dentro: una pila promete push, pop y peek con disciplina LIFO, y puede implementarse con un arreglo o con nodos enlazados. La memoria estática reserva un tamaño fijo al compilar o crear el arreglo: acceso directo por índice, pero capacidad limitada y espacio desperdiciado si sobra. La memoria dinámica pide nodos según se necesitan y los libera al terminar: crece sin capacidad previa, a cambio de guardar referencias y perder el acceso directo. El análisis de algoritmos compara cómo crecen el tiempo y el espacio cuando crece n, con notación O: no mide segundos de una máquina, mide la tendencia dominante bajo supuestos declarados.",
+      "estado": "borrador",
+      "fuenteId": "programa-aed-1026-tepic",
+      "paginas": [
+        4,
+        5
+      ],
+      "paginasTexto": "temario p. 4; competencia y actividades p. 5",
+      "subtemas": [
+        {
+          "id": "1.1",
+          "titulo": "Clasificación de las estructuras de datos"
+        },
+        {
+          "id": "1.2",
+          "titulo": "Tipos de datos abstractos (TDA)"
+        },
+        {
+          "id": "1.3",
+          "titulo": "Ejemplos de TDA's"
+        },
+        {
+          "id": "1.4",
+          "titulo": "Manejo de memoria"
+        },
+        {
+          "id": "1.4.1",
+          "titulo": "Memoria estática"
+        },
+        {
+          "id": "1.4.2",
+          "titulo": "Memoria dinámica"
+        },
+        {
+          "id": "1.5",
+          "titulo": "Análisis de algoritmos"
+        },
+        {
+          "id": "1.5.1",
+          "titulo": "Complejidad en el tiempo"
+        },
+        {
+          "id": "1.5.2",
+          "titulo": "Complejidad en el espacio"
+        },
+        {
+          "id": "1.5.3",
+          "titulo": "Eficiencia de los algoritmos"
+        }
+      ],
+      "aplicacion": "[Propio] En sistemas, elegir estructura es elegir costos: un historial de navegación necesita deshacer lo último (pila), una fila de impresión atender en orden (cola), un índice de usuarios buscar por clave (hash o árbol) y una red de rutas explorar conexiones (grafo). Declarar el TDA antes que la implementación permite cambiar el arreglo por nodos sin reescribir el programa que lo usa.",
+      "ejemplo": {
+        "titulo": "Insertar en un arreglo y el costo de desplazar",
+        "etiqueta": "propio",
+        "enunciado": "Un arreglo con capacidad 6 guarda [10, 20, 30, 40] (4 elementos). Inserta 25 en el índice 2 manteniendo el orden, y luego elimina el elemento del índice 0. Cuenta los desplazamientos. Supón enteros de 4 bytes y, para comparar, nodos dinámicos de 4 bytes de dato más una referencia de 8 bytes (supuesto declarado, no una medida de tu lenguaje).",
+        "pasos": [
+          "Insertar en el índice 2 exige abrir hueco: desplaza 40 del índice 3 al 4 y 30 del 2 al 3. Son 2 desplazamientos. Queda [10, 20, 25, 30, 40], con 5 de 6 posiciones usadas.",
+          "Eliminar el índice 0 (el 10) exige cerrar el hueco: desplaza 20, 25, 30 y 40 una posición a la izquierda. Son 4 desplazamientos. Queda [20, 25, 30, 40].",
+          "Memoria estática reservada: 6 × 4 = 24 bytes aunque solo se usen 4 × 4 = 16 bytes al final. El acceso por índice es directo: leer el índice 2 no recorre a los demás.",
+          "Con nodos dinámicos, 4 elementos ocuparían 4 × (4 + 8) = 48 bytes bajo el supuesto declarado, pero insertar o eliminar junto a un nodo ya localizado solo reescribe referencias, sin desplazar a los demás.",
+          "Conclusión con supuestos: en un arreglo, insertar/eliminar en una posición intermedia cuesta O(n) desplazamientos en el peor caso; en una lista enlazada cuesta O(1) si ya tienes localizado el nodo, pero localizarlo recorriendo desde el inicio cuesta O(n). Ninguna gana en todo."
+        ],
+        "pruebaEscritorio": [
+          "Comprobación: tras insertar hay 5 elementos y tras eliminar 4, en orden creciente. Desplazamientos 2 + 4 = 6. Bytes: 24 reservados en estática frente a 48 en dinámica bajo el supuesto de referencia de 8 bytes."
+        ]
+      },
+      "ejercicios": [
+        {
+          "id": "aed-1026-u1-e1",
+          "titulo": "Clasifica y elige",
+          "enunciado": "Clasifica como lineal o no lineal: (a) la fila de trabajos de una impresora, (b) el organigrama de una empresa, (c) el historial de páginas visitadas, (d) las rutas entre ciudades. Di qué estructura usarías en cada caso.",
+          "pista": "Pregunta si cada elemento tiene a lo más un antecesor y un sucesor, o si se ramifica/conecta con varios.",
+          "solucion": "(a) Lineal: cola FIFO. (b) No lineal: árbol (cada puesto depende de un jefe y puede tener varios subordinados). (c) Lineal: pila LIFO. (d) No lineal: grafo (una ciudad conecta con varias y puede haber ciclos)."
+        },
+        {
+          "id": "aed-1026-u1-e2",
+          "titulo": "Costo de insertar al inicio",
+          "enunciado": "Con n = 100 elementos, ¿cuántos desplazamientos hace un arreglo al insertar un elemento al inicio si hay capacidad? ¿Y una lista simplemente enlazada si insertas al frente? ¿Qué cambia si la inserción es al final en cada una?",
+          "pista": "En el arreglo todos los elementos deben moverse una posición; en la lista solo cambia la referencia de la cabeza. Para el final, pregunta si conoces el último nodo.",
+          "solucion": "Arreglo al inicio: 100 desplazamientos, O(n). Lista al frente: 0 desplazamientos, solo crear el nodo y apuntar la cabeza a él, O(1). Al final: el arreglo con capacidad y tamaño conocido escribe en la posición 100 sin desplazar, O(1); la lista sin referencia a la cola debe recorrer los 100 nodos, O(n), y con referencia a la cola baja a O(1). El costo depende de la operación y de qué referencias guardes, no solo del nombre de la estructura."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "aed-1026-u1-q1",
+          "enunciado": "¿Qué define a un tipo de dato abstracto (TDA)?",
+          "opciones": [
+            {
+              "texto": "Su implementación interna con arreglos.",
+              "correcta": false,
+              "retroalimentacion": "Eso es una implementación posible, no la definición: el TDA no se compromete con ella."
+            },
+            {
+              "texto": "Las operaciones que ofrece y su significado, sin fijar la implementación.",
+              "correcta": true,
+              "retroalimentacion": "Correcto: pila promete push/pop/peek LIFO; por dentro puede ser arreglo o nodos."
+            },
+            {
+              "texto": "El lenguaje de programación en que se escribe.",
+              "correcta": false,
+              "retroalimentacion": "Un mismo TDA se implementa en cualquier lenguaje."
+            }
+          ]
+        },
+        {
+          "id": "aed-1026-u1-q2",
+          "enunciado": "¿Cuál es el costo típico de insertar al inicio de un arreglo con n elementos y capacidad disponible?",
+          "opciones": [
+            {
+              "texto": "O(1), porque solo se escribe una posición.",
+              "correcta": false,
+              "retroalimentacion": "Escribir el nuevo es O(1), pero antes hay que desplazar a los n existentes."
+            },
+            {
+              "texto": "O(n), porque hay que desplazar los n elementos una posición.",
+              "correcta": true,
+              "retroalimentacion": "Correcto: con n = 100 son 100 desplazamientos."
+            },
+            {
+              "texto": "O(log n), porque se parte el arreglo a la mitad.",
+              "correcta": false,
+              "retroalimentacion": "Partir a la mitad es de la búsqueda binaria, no de insertar desplazando."
+            }
+          ]
+        },
+        {
+          "id": "aed-1026-u1-q3",
+          "enunciado": "¿Qué afirma correctamente la notación O sobre un algoritmo?",
+          "opciones": [
+            {
+              "texto": "Los segundos exactos que tardará en tu computadora.",
+              "correcta": false,
+              "retroalimentacion": "Depende de la máquina; O describe crecimiento, no segundos."
+            },
+            {
+              "texto": "Cómo crece su costo dominante cuando crece n, bajo supuestos declarados.",
+              "correcta": true,
+              "retroalimentacion": "Correcto: por eso hay que declarar el caso y la representación al afirmar un O."
+            },
+            {
+              "texto": "Que siempre es más rápido que cualquier algoritmo con un O mayor para todo n.",
+              "correcta": false,
+              "retroalimentacion": "Para n pequeño las constantes pueden invertir el orden; O habla de la tendencia."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "libro-runestone-python-es",
+        "curso-uam-azcapotzalco-aed",
+        "curso-cs50-semana5"
+      ],
+      "etiquetas": {
+        "objetivo": "oficial",
+        "temario": "oficial",
+        "resumen": "propio",
+        "aplicacion": "propio",
+        "ejemplo": "propio",
+        "ejercicios": "propio",
+        "preguntas": "propio"
+      }
+    },
+    {
+      "id": "2",
+      "titulo": "Recursividad",
+      "objetivo": "[Oficial] Aplicar la recursividad valorando su pertinencia y el uso eficaz de recursos (competencia del tema 2, programa pp. 5-6, resumen propio).",
+      "resumen": "[Propio] Un procedimiento recursivo se llama a sí mismo con un problema más pequeño y necesita dos piezas: un caso base que responde sin llamarse y un paso recursivo que reduce el problema hacia ese caso. Cada llamada en espera ocupa un marco en la pila de llamadas, así que la profundidad máxima es memoria: factorial(n) apila n marcos antes de multiplicar al regresar. La recursividad brilla cuando el problema ya es recursivo por naturaleza (árboles, divide y vencerás, Torres de Hanoi), pero puede repetir subproblemas: Fibonacci ingenuo recalcula los mismos valores y su número de llamadas crece exponencialmente, mientras que guardar resultados (memoización) o iterar lo vuelve lineal. Antes de escribirla, pregúntate: ¿cuál es el caso base?, ¿cada llamada acerca a él?, ¿cuántas llamadas totales y qué profundidad máxima habrá?",
+      "estado": "borrador",
+      "fuenteId": "programa-aed-1026-tepic",
+      "paginas": [
+        4,
+        5,
+        6
+      ],
+      "paginasTexto": "temario p. 4; competencia y actividades pp. 5-6",
+      "subtemas": [
+        {
+          "id": "2.1",
+          "titulo": "Definición"
+        },
+        {
+          "id": "2.2",
+          "titulo": "Procedimientos recursivos"
+        },
+        {
+          "id": "2.3",
+          "titulo": "Ejemplos de casos recursivos"
+        }
+      ],
+      "aplicacion": "[Propio] En sistemas, la recursividad aparece al recorrer carpetas, árboles de sintaxis, menús anidados y estructuras jerárquicas; también es la causa clásica del desbordamiento de pila cuando falta el caso base o la profundidad crece con datos no acotados. Saber contar llamadas y profundidad permite decidir entre recursión, iteración con pila explícita o memoización.",
+      "ejemplo": {
+        "titulo": "Factorial, Fibonacci y el costo de repetir",
+        "etiqueta": "propio",
+        "enunciado": "Traza factorial(5) con caso base factorial(0) = 1, cuenta las llamadas de Fibonacci ingenuo fib(5) con fib(0) = 0 y fib(1) = 1, y calcula los movimientos mínimos de las Torres de Hanoi con 4 discos.",
+        "pasos": [
+          "factorial(5) llama a factorial(4), que llama a factorial(3), 2, 1 y 0: se apilan 6 marcos (del 5 al 0) antes de que el caso base responda 1.",
+          "Al regresar se multiplica: 1×1 = 1, 2×1 = 2, 3×2 = 6, 4×6 = 24, 5×24 = 120. Profundidad máxima 6 marcos: memoria O(n) para factorial(n).",
+          "Fibonacci ingenuo: si C(n) es el número de llamadas, C(0) = C(1) = 1 y C(n) = 1 + C(n−1) + C(n−2). Entonces C(2) = 3, C(3) = 5, C(4) = 9 y C(5) = 15 llamadas para un solo valor, porque fib(3) y fib(2) se recalculan varias veces.",
+          "Hanoi: mover n discos exige mover n−1, mover el mayor y mover n−1 otra vez: M(n) = 2·M(n−1) + 1, con M(1) = 1. Así M(2) = 3, M(3) = 7 y M(4) = 15 = 2⁴ − 1 movimientos.",
+          "Lectura: factorial y Hanoi hacen trabajo proporcional a sus llamadas; Fibonacci ingenuo desperdicia llamadas repitiendo subproblemas, y con memoización fib(5) se calcula con una pasada lineal guardando resultados."
+        ],
+        "pruebaEscritorio": [
+          "Comprobación: 5! = 120. C(5) = 15 llamadas contando la inicial. Hanoi M(4) = 2⁴ − 1 = 15."
+        ]
+      },
+      "ejercicios": [
+        {
+          "id": "aed-1026-u2-e1",
+          "titulo": "Suma recursiva y profundidad",
+          "enunciado": "Define suma(n) = n + suma(n−1) con suma(0) = 0. Calcula suma(6), la profundidad máxima de marcos y compárala con un ciclo que acumule en una variable: ¿qué memoria extra usa cada versión?",
+          "pista": "Desenrolla: suma(6) = 6 + 5 + … + 0. Cuenta marcos del 6 al 0 inclusive.",
+          "solucion": "suma(6) = 21. Se apilan 7 marcos (6, 5, 4, 3, 2, 1, 0): memoria extra O(n). El ciclo usa un acumulador y un contador: memoria extra O(1). El resultado es el mismo; cambia el recurso que consumes y el riesgo de desbordar la pila con n grande."
+        },
+        {
+          "id": "aed-1026-u2-e2",
+          "titulo": "Hanoi crece rápido",
+          "enunciado": "¿Cuántos movimientos mínimos requieren las Torres de Hanoi con 10 discos? Si hicieras un movimiento por segundo sin parar, ¿cuánto tardarías aproximadamente?",
+          "pista": "M(n) = 2ⁿ − 1. Convierte segundos a minutos.",
+          "solucion": "M(10) = 2¹⁰ − 1 = 1023 movimientos. A uno por segundo son 1023 s ≈ 17.05 minutos. Cada disco extra duplica el trabajo: por eso un algoritmo exponencial se vuelve inviable aunque n parezca pequeño."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "aed-1026-u2-q1",
+          "enunciado": "¿Qué ocurre si un procedimiento recursivo no tiene caso base alcanzable?",
+          "opciones": [
+            {
+              "texto": "Termina de inmediato devolviendo cero.",
+              "correcta": false,
+              "retroalimentacion": "Nada lo detiene: sigue llamándose."
+            },
+            {
+              "texto": "Las llamadas se apilan hasta agotar la pila (desbordamiento).",
+              "correcta": true,
+              "retroalimentacion": "Correcto: cada llamada añade un marco sin que ninguna regrese."
+            },
+            {
+              "texto": "El compilador lo convierte solo en un ciclo.",
+              "correcta": false,
+              "retroalimentacion": "No hay tal conversión automática garantizada."
+            }
+          ]
+        },
+        {
+          "id": "aed-1026-u2-q2",
+          "enunciado": "¿Por qué Fibonacci recursivo ingenuo es tan lento al crecer n?",
+          "opciones": [
+            {
+              "texto": "Porque usa demasiadas variables.",
+              "correcta": false,
+              "retroalimentacion": "Usa pocas; el problema es otro."
+            },
+            {
+              "texto": "Porque recalcula los mismos subproblemas muchas veces y las llamadas crecen exponencialmente.",
+              "correcta": true,
+              "retroalimentacion": "Correcto: fib(5) ya hace 15 llamadas; memoizar o iterar lo vuelve lineal."
+            },
+            {
+              "texto": "Porque la suma de enteros es lenta.",
+              "correcta": false,
+              "retroalimentacion": "La suma es barata; lo caro es repetirla."
+            }
+          ]
+        },
+        {
+          "id": "aed-1026-u2-q3",
+          "enunciado": "¿Cuándo es especialmente natural usar recursividad?",
+          "opciones": [
+            {
+              "texto": "Cuando el problema se descompone en subproblemas de la misma forma, como recorrer un árbol.",
+              "correcta": true,
+              "retroalimentacion": "Correcto: la estructura del problema ya es recursiva."
+            },
+            {
+              "texto": "Siempre que haya un ciclo en el programa.",
+              "correcta": false,
+              "retroalimentacion": "Muchos ciclos son más claros y baratos iterando."
+            },
+            {
+              "texto": "Solo para calcular factoriales.",
+              "correcta": false,
+              "retroalimentacion": "Factorial es un ejemplo, no el único uso."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "curso-khan-algoritmos",
+        "libro-runestone-python-es",
+        "practica-python-tutor"
+      ],
+      "etiquetas": {
+        "objetivo": "oficial",
+        "temario": "oficial",
+        "resumen": "propio",
+        "aplicacion": "propio",
+        "ejemplo": "propio",
+        "ejercicios": "propio",
+        "preguntas": "propio"
+      }
+    },
+    {
+      "id": "3",
+      "titulo": "Estructuras lineales",
+      "objetivo": "[Oficial] Comprender y aplicar estructuras lineales para resolver problemas (competencia del tema 3, programa p. 6, resumen propio).",
+      "resumen": "[Propio] Las tres estructuras lineales se distinguen por dónde se puede insertar y extraer. La pila solo trabaja por la cima: push, pop y peek, disciplina LIFO. La cola inserta por el final y extrae por el frente: enqueue y dequeue, disciplina FIFO; la cola circular reutiliza las posiciones liberadas con índices módulo capacidad, y la bicola (deque) permite insertar y extraer por ambos extremos. La lista permite insertar, eliminar y buscar en cualquier posición: en la simplemente enlazada cada nodo apunta al siguiente, en la doblemente enlazada también al anterior (recorrer hacia atrás y eliminar un nodo conocido sin buscar su antecesor) y en la circular el último apunta al primero. Representadas con arreglo acotado, pila y cola detectan desbordamiento al llenarse y subdesbordamiento al extraer de vacías; con nodos dinámicos crecen según se necesite. Con índices de cima/frente/final, push/pop/enqueue/dequeue son O(1) porque nadie se desplaza; si la cola desplazara el arreglo al extraer, dequeue sería O(n).",
+      "estado": "borrador",
+      "fuenteId": "programa-aed-1026-tepic",
+      "paginas": [
+        4,
+        6
+      ],
+      "paginasTexto": "temario p. 4; competencia y actividades p. 6",
+      "subtemas": [
+        {
+          "id": "3.1",
+          "titulo": "Pilas"
+        },
+        {
+          "id": "3.1.1",
+          "titulo": "Representación en memoria"
+        },
+        {
+          "id": "3.1.2",
+          "titulo": "Operaciones básicas"
+        },
+        {
+          "id": "3.1.3",
+          "titulo": "Aplicaciones"
+        },
+        {
+          "id": "3.2",
+          "titulo": "Colas"
+        },
+        {
+          "id": "3.2.1",
+          "titulo": "Representación en memoria"
+        },
+        {
+          "id": "3.2.2",
+          "titulo": "Operaciones básicas"
+        },
+        {
+          "id": "3.2.3",
+          "titulo": "Tipos de colas: simples, circulares y bicolas"
+        },
+        {
+          "id": "3.2.4",
+          "titulo": "Aplicaciones"
+        },
+        {
+          "id": "3.3",
+          "titulo": "Listas"
+        },
+        {
+          "id": "3.3.1",
+          "titulo": "Operaciones básicas"
+        },
+        {
+          "id": "3.3.2",
+          "titulo": "Tipos de listas: simplemente enlazadas, doblemente enlazadas y circulares"
+        },
+        {
+          "id": "3.3.3",
+          "titulo": "Aplicaciones"
+        }
+      ],
+      "aplicacion": "[Propio] Pilas: historial del navegador, deshacer en un editor, llamadas a funciones y evaluación de expresiones. Colas: trabajos de impresión, tareas por atender, mensajes y recorridos por niveles. Listas: colecciones que crecen y cambian en el interior, como una lista de reproducción editable. Las prácticas oficiales lo aterrizan: mesas de restaurante, historial del navegador, llamadas a funciones y salida de aviones con colas de prioridad (esta última es aplicación mencionada en el programa, sin subtema numerado propio).",
+      "ejemplo": {
+        "titulo": "La misma secuencia en pila y en cola",
+        "etiqueta": "propio",
+        "enunciado": "Inserta 10, 20 y 30 en una pila y en una cola vacías, consulta cima y frente sin extraer, y extrae tres veces de cada una. Después, en una lista simplemente enlazada [10 → 20 → 30], inserta 15 entre 10 y 20.",
+        "pasos": [
+          "Tras insertar: pila [10, 20, 30] con cima 30; cola [10, 20, 30] con frente 10 y final 30. Mismo contenido, distinto elemento accesible.",
+          "Peek no retira nada: la pila muestra 30 y la cola muestra 10; ambas siguen con 3 elementos.",
+          "Extracciones de la pila: sale 30, luego 20, luego 10 (orden inverso al de llegada, LIFO).",
+          "Extracciones de la cola: sale 10, luego 20, luego 30 (orden de llegada, FIFO).",
+          "Lista: para insertar 15 tras el 10 se crea el nodo 15, se apunta 15 → 20 y después 10 → 15. El orden de esos dos apuntes importa: si primero se cambia 10 → 15, se pierde la referencia al 20 y con él al resto de la lista. Queda [10 → 15 → 20 → 30] sin desplazar a nadie."
+        ],
+        "pruebaEscritorio": [
+          "Comprobación: pila entrega 30, 20, 10; cola entrega 10, 20, 30. La lista final recorre 10, 15, 20, 30."
+        ]
+      },
+      "ejercicios": [
+        {
+          "id": "aed-1026-u3-e1",
+          "titulo": "Cola circular con índices",
+          "enunciado": "Una cola circular en arreglo tiene capacidad 5 e índices frente = 3 y final = 3 con 5 elementos (llena). Extrae dos elementos e inserta uno nuevo: ¿qué valores toman frente y final si ambos avanzan módulo 5? ¿Cómo distingues llena de vacía si frente = final en ambos casos?",
+          "pista": "Avanzar es (índice + 1) mod 5. Para distinguir, guarda también el tamaño o deja una posición sin usar.",
+          "solucion": "Extraer dos: frente pasa 3 → 4 → 0. Insertar uno: final pasa 3 → 4. Quedan 4 elementos con frente = 0 y final = 4. Frente = final ocurre tanto llena como vacía, así que se guarda un contador de tamaño (o se sacrifica una posición y se declara llena cuando el siguiente final alcanzaría al frente). Sin ese dato extra, el estado es ambiguo."
+        },
+        {
+          "id": "aed-1026-u3-e2",
+          "titulo": "Eliminar en lista doble",
+          "enunciado": "En una lista doblemente enlazada [A ⇄ B ⇄ C ⇄ D] ya tienes localizado el nodo C. Describe los apuntes para eliminarlo y di por qué en una simplemente enlazada necesitarías recorrer desde la cabeza aunque ya tengas localizado C.",
+          "pista": "En la doble, C conoce a su anterior y a su siguiente. En la simple, ¿quién apunta a C?",
+          "solucion": "Se hace B.siguiente = D y D.anterior = B; C queda fuera y se libera. Es O(1) porque C conoce a ambos vecinos. En la simplemente enlazada nadie dentro de C dice quién lo apunta: hay que recorrer desde la cabeza hasta encontrar el nodo cuyo siguiente es C, O(n) en el peor caso, para poder saltarlo."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "aed-1026-u3-q1",
+          "enunciado": "Insertas 1, 2, 3 en una pila y extraes una vez. ¿Qué sale?",
+          "opciones": [
+            {
+              "texto": "El 1, porque fue el primero en entrar.",
+              "correcta": false,
+              "retroalimentacion": "Eso sería una cola FIFO."
+            },
+            {
+              "texto": "El 3, porque la pila extrae por la cima (LIFO).",
+              "correcta": true,
+              "retroalimentacion": "Correcto: el último en entrar es el primero en salir."
+            },
+            {
+              "texto": "El 2, porque está en el centro.",
+              "correcta": false,
+              "retroalimentacion": "La pila no da acceso al centro."
+            }
+          ]
+        },
+        {
+          "id": "aed-1026-u3-q2",
+          "enunciado": "¿Para qué sirve que una cola sea circular en un arreglo?",
+          "opciones": [
+            {
+              "texto": "Para guardar el doble de elementos.",
+              "correcta": false,
+              "retroalimentacion": "La capacidad es la misma."
+            },
+            {
+              "texto": "Para reutilizar las posiciones liberadas al frente sin desplazar a los demás.",
+              "correcta": true,
+              "retroalimentacion": "Correcto: frente y final avanzan módulo capacidad y dequeue sigue O(1)."
+            },
+            {
+              "texto": "Para extraer también por el final.",
+              "correcta": false,
+              "retroalimentacion": "Eso es una bicola (deque), otro tipo de cola."
+            }
+          ]
+        },
+        {
+          "id": "aed-1026-u3-q3",
+          "enunciado": "¿Qué ventaja da la lista doblemente enlazada frente a la simple?",
+          "opciones": [
+            {
+              "texto": "Ocupa menos memoria por nodo.",
+              "correcta": false,
+              "retroalimentacion": "Ocupa más: guarda una referencia extra."
+            },
+            {
+              "texto": "Permite recorrer hacia atrás y eliminar un nodo localizado sin buscar su antecesor.",
+              "correcta": true,
+              "retroalimentacion": "Correcto: cada nodo conoce a su anterior y a su siguiente."
+            },
+            {
+              "texto": "Da acceso directo por índice como un arreglo.",
+              "correcta": false,
+              "retroalimentacion": "Sigue habiendo que recorrer nodo a nodo."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "practica-visualgo-lista",
+        "libro-runestone-python-es",
+        "material-unam-uapa-pilas-colas",
+        "curso-uam-azcapotzalco-aed"
+      ],
+      "etiquetas": {
+        "objetivo": "oficial",
+        "temario": "oficial",
+        "resumen": "propio",
+        "aplicacion": "propio",
+        "ejemplo": "propio",
+        "ejercicios": "propio",
+        "preguntas": "propio"
+      }
+    },
+    {
+      "id": "4",
+      "titulo": "Estructuras no lineales",
+      "objetivo": "[Oficial] Comprender y aplicar estructuras no lineales para resolver problemas (competencia del tema 4, programa p. 6, resumen propio).",
+      "resumen": "[Propio] Un árbol es una jerarquía sin ciclos: una raíz, nodos con hijos y hojas sin hijos. En un árbol binario cada nodo tiene a lo más hijo izquierdo y derecho; en un árbol binario de búsqueda (ABB) todo lo del subárbol izquierdo es menor que el nodo y todo lo del derecho es mayor, lo que permite buscar descartando medio árbol en cada paso si está razonablemente balanceado, y degenerar a una lista si se insertan datos ya ordenados. Los recorridos clásicos visitan en distinto orden: preorden (raíz, izquierdo, derecho), inorden (izquierdo, raíz, derecho; en un ABB entrega los valores ordenados) y postorden (izquierdo, derecho, raíz). Un grafo generaliza: vértices unidos por aristas, dirigidas o no, con peso o sin él, y puede tener ciclos. Se representa con matriz de adyacencia (consulta de arista directa, memoria O(n²)) o con listas de adyacencia (memoria proporcional a vértices más aristas, recorrer vecinos barato). Recorridos, camino mínimo con Dijkstra y el problema del viajero aparecen en el programa como aplicaciones y prácticas, sin subtema numerado propio.",
+      "estado": "borrador",
+      "fuenteId": "programa-aed-1026-tepic",
+      "paginas": [
+        4,
+        5,
+        6
+      ],
+      "paginasTexto": "temario pp. 4-5; competencia y actividades p. 6",
+      "subtemas": [
+        {
+          "id": "4.1",
+          "titulo": "Árboles"
+        },
+        {
+          "id": "4.1.1",
+          "titulo": "Clasificación de árboles"
+        },
+        {
+          "id": "4.1.2",
+          "titulo": "Operaciones básicas sobre árboles binarios"
+        },
+        {
+          "id": "4.1.3",
+          "titulo": "Aplicaciones"
+        },
+        {
+          "id": "4.2",
+          "titulo": "Grafos"
+        },
+        {
+          "id": "4.2.1",
+          "titulo": "Representación de grafos"
+        },
+        {
+          "id": "4.2.2",
+          "titulo": "Operaciones básicas"
+        }
+      ],
+      "aplicacion": "[Propio] Árboles: carpetas y archivos, organigramas, árboles de sintaxis e índices de bases de datos. Grafos: rutas y mapas, redes de computadoras, dependencias entre tareas y recomendaciones. Elegir representación importa: una red social dispersa pide listas de adyacencia; consultar si existe arista entre dos vértices todo el tiempo puede pedir matriz.",
+      "ejemplo": {
+        "titulo": "Insertar en un árbol binario de búsqueda y recorrerlo",
+        "etiqueta": "propio",
+        "enunciado": "Inserta en un ABB vacío, en este orden: 50, 30, 70, 20, 40, 60, 80. Dibuja el árbol, da los recorridos preorden, inorden y postorden, y busca el 40 contando comparaciones.",
+        "pasos": [
+          "50 queda de raíz. 30 < 50 va a la izquierda; 70 > 50 a la derecha.",
+          "20 < 50 y < 30: hijo izquierdo de 30. 40 < 50 y > 30: hijo derecho de 30. 60 > 50 y < 70: izquierdo de 70. 80 > 50 y > 70: derecho de 70.",
+          "Preorden (raíz, izquierdo, derecho): 50, 30, 20, 40, 70, 60, 80.",
+          "Inorden (izquierdo, raíz, derecho): 20, 30, 40, 50, 60, 70, 80. Sale ordenado, como promete un ABB.",
+          "Postorden (izquierdo, derecho, raíz): 20, 40, 30, 60, 80, 70, 50.",
+          "Buscar 40: comparo con 50 (40 < 50, bajo a la izquierda), con 30 (40 > 30, a la derecha) y con 40: encontrado en 3 comparaciones, sin visitar el subárbol derecho de 50. La altura es 2 aristas de la raíz a la hoja más profunda."
+        ],
+        "pruebaEscritorio": [
+          "Comprobación: inorden creciente confirma la propiedad del ABB. 7 nodos, altura 2 aristas; buscar 40 costó 3 comparaciones frente a hasta 7 en una lista."
+        ]
+      },
+      "ejercicios": [
+        {
+          "id": "aed-1026-u4-e1",
+          "titulo": "Camino mínimo con Dijkstra",
+          "enunciado": "Grafo no dirigido con pesos: A-B = 2, A-C = 5, B-C = 1, B-D = 4, C-D = 1. Encuentra el camino más corto de A a D y su costo, comparando las rutas candidatas.",
+          "pista": "Enumera rutas simples de A a D y suma pesos; Dijkstra confirma la menor explorando por costo acumulado creciente.",
+          "solucion": "Rutas: A-C-D = 5 + 1 = 6; A-B-D = 2 + 4 = 6; A-B-C-D = 2 + 1 + 1 = 4. La más corta es A-B-C-D con costo 4, aunque usa más aristas: en grafos con peso manda la suma, no el número de saltos. Dijkstra la encuentra fijando primero B con 2, luego C con 3 vía B y por último D con 4 vía C."
+        },
+        {
+          "id": "aed-1026-u4-e2",
+          "titulo": "Matriz o listas de adyacencia",
+          "enunciado": "Un grafo no dirigido tiene 100 vértices y 150 aristas. ¿Cuántas celdas reserva su matriz de adyacencia? ¿Cuántas entradas de vecino guardan en total las listas de adyacencia? ¿Cuál representación conviene y qué operación seguiría siendo más barata con matriz?",
+          "pista": "Matriz: n × n. En listas, cada arista no dirigida aparece en la lista de sus dos extremos.",
+          "solucion": "Matriz: 100 × 100 = 10 000 celdas. Listas: 2 × 150 = 300 entradas de vecino, más las 100 cabeceras. Para un grafo disperso así convienen las listas por memoria y por recorrer vecinos. La matriz sigue ganando en consultar en O(1) si existe arista entre dos vértices dados; en listas hay que buscar en la lista de vecinos de uno de ellos."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "aed-1026-u4-q1",
+          "enunciado": "¿Qué recorrido de un árbol binario de búsqueda entrega los valores ordenados?",
+          "opciones": [
+            {
+              "texto": "Preorden.",
+              "correcta": false,
+              "retroalimentacion": "Preorden empieza por la raíz: sirve para copiar el árbol, no ordena."
+            },
+            {
+              "texto": "Inorden.",
+              "correcta": true,
+              "retroalimentacion": "Correcto: izquierdo, raíz, derecho respeta la propiedad del ABB y sale creciente."
+            },
+            {
+              "texto": "Postorden.",
+              "correcta": false,
+              "retroalimentacion": "Postorden deja la raíz al final; útil para borrar o evaluar expresiones."
+            }
+          ]
+        },
+        {
+          "id": "aed-1026-u4-q2",
+          "enunciado": "¿Qué puede tener un grafo que un árbol no admite?",
+          "opciones": [
+            {
+              "texto": "Nodos con datos.",
+              "correcta": false,
+              "retroalimentacion": "Ambos guardan datos en sus nodos o vértices."
+            },
+            {
+              "texto": "Ciclos y varias rutas entre dos vértices.",
+              "correcta": true,
+              "retroalimentacion": "Correcto: el árbol es jerarquía sin ciclos y con ruta única desde la raíz."
+            },
+            {
+              "texto": "Aristas con peso.",
+              "correcta": false,
+              "retroalimentacion": "Un árbol también puede ponderar sus aristas."
+            }
+          ]
+        },
+        {
+          "id": "aed-1026-u4-q3",
+          "enunciado": "Si insertas en un ABB los valores ya ordenados 10, 20, 30, 40, 50, ¿qué pasa?",
+          "opciones": [
+            {
+              "texto": "El árbol se balancea solo.",
+              "correcta": false,
+              "retroalimentacion": "Un ABB simple no se rebalancea; para eso existen variantes balanceadas."
+            },
+            {
+              "texto": "Degenera en una cadena: cada nodo solo tiene hijo derecho y buscar cuesta O(n).",
+              "correcta": true,
+              "retroalimentacion": "Correcto: sin balanceo, el peor caso del ABB es el de una lista."
+            },
+            {
+              "texto": "Los valores se rechazan por estar ordenados.",
+              "correcta": false,
+              "retroalimentacion": "Se insertan sin problema; el costo es la forma resultante."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "libro-runestone-python-es",
+        "curso-uam-azcapotzalco-aed",
+        "curso-mit-6006"
+      ],
+      "etiquetas": {
+        "objetivo": "oficial",
+        "temario": "oficial",
+        "resumen": "propio",
+        "aplicacion": "propio",
+        "ejemplo": "propio",
+        "ejercicios": "propio",
+        "preguntas": "propio"
+      }
+    },
+    {
+      "id": "5",
+      "titulo": "Métodos de ordenamiento",
+      "objetivo": "[Oficial] Conocer, comprender y aplicar los algoritmos de ordenamiento en aplicaciones que solucionen problemas del entorno (competencia del tema 5, programa p. 7, resumen propio).",
+      "resumen": "[Propio] Ordenar prepara los datos para buscar, agrupar y comparar. Los métodos internos trabajan en memoria principal: burbuja compara vecinos e intercambia si están al revés, simple pero O(n²) comparaciones; Quicksort elige un pivote, particiona en menores y mayores y ordena cada parte recursivamente, con promedio O(n log n) y peor caso O(n²) si los pivotes salen extremos una y otra vez; Shellsort compara elementos separados por una brecha que se reduce, moviendo valores lejos más rápido que burbuja; Radix no compara: reparte por dígitos de menos a más significativo en pasadas estables, útil con claves enteras de ancho acotado. Los métodos externos ordenan cuando los datos no caben en memoria: se ordenan bloques que sí caben y luego se intercalan (mezcla) leyendo secuencialmente; la mezcla directa usa corridas de tamaño fijo creciente y la natural aprovecha las corridas ya ordenadas que traiga el archivo. Comparar métodos exige declarar datos, caso y qué se cuenta: comparaciones, intercambios, pasadas o memoria extra.",
+      "estado": "borrador",
+      "fuenteId": "programa-aed-1026-tepic",
+      "paginas": [
+        5,
+        7
+      ],
+      "paginasTexto": "temario p. 5; competencia y actividades p. 7",
+      "subtemas": [
+        {
+          "id": "5.1",
+          "titulo": "Algoritmos de ordenamiento internos"
+        },
+        {
+          "id": "5.1.1",
+          "titulo": "Burbuja"
+        },
+        {
+          "id": "5.1.2",
+          "titulo": "Quicksort"
+        },
+        {
+          "id": "5.1.3",
+          "titulo": "ShellSort"
+        },
+        {
+          "id": "5.1.4",
+          "titulo": "Radix"
+        },
+        {
+          "id": "5.2",
+          "titulo": "Algoritmos de ordenamiento externos"
+        },
+        {
+          "id": "5.2.1",
+          "titulo": "Intercalación"
+        },
+        {
+          "id": "5.2.2",
+          "titulo": "Mezcla Directa"
+        },
+        {
+          "id": "5.2.3",
+          "titulo": "Mezcla Natural"
+        }
+      ],
+      "aplicacion": "[Propio] Ordenar aparece al presentar resultados, preparar una búsqueda binaria, detectar duplicados y generar reportes; el ordenamiento externo sigue vivo cuando un archivo de registros supera la memoria disponible y hay que mezclar bloques desde disco. La práctica oficial pide comparar tiempos con datos aleatorios, ordenados e inversos: el mismo método cambia mucho según el caso.",
+      "ejemplo": {
+        "titulo": "Burbuja paso a paso contando comparaciones",
+        "etiqueta": "propio",
+        "enunciado": "Ordena [29, 10, 14, 37, 13] con burbuja: en cada pasada compara vecinos de izquierda a derecha e intercambia si el izquierdo es mayor, dejando el mayor al final. Cuenta comparaciones e intercambios.",
+        "pasos": [
+          "Pasada 1: 29>10 intercambia → [10, 29, 14, 37, 13]; 29>14 intercambia → [10, 14, 29, 37, 13]; 29<37 no; 37>13 intercambia → [10, 14, 29, 13, 37]. El 37 ya quedó al final. 4 comparaciones, 3 intercambios.",
+          "Pasada 2 sobre los primeros 4: 10<14 no; 14<29 no; 29>13 intercambia → [10, 14, 13, 29, 37]. 3 comparaciones, 1 intercambio.",
+          "Pasada 3 sobre los primeros 3: 10<14 no; 14>13 intercambia → [10, 13, 14, 29, 37]. 2 comparaciones, 1 intercambio.",
+          "Pasada 4 sobre los primeros 2: 10<13 no. 1 comparación, 0 intercambios. Arreglo ordenado.",
+          "Totales: 4 + 3 + 2 + 1 = 10 comparaciones = n(n−1)/2 con n = 5, y 5 intercambios. Las comparaciones no bajan aunque los datos casi estén ordenados si no se añade la mejora de parar tras una pasada sin intercambios."
+        ],
+        "pruebaEscritorio": [
+          "Comprobación: resultado [10, 13, 14, 29, 37] creciente. Comparaciones 10, intercambios 5."
+        ]
+      },
+      "ejercicios": [
+        {
+          "id": "aed-1026-u5-e1",
+          "titulo": "Partición de Quicksort",
+          "enunciado": "Con pivote igual al último elemento, particiona [33, 10, 55, 71, 29, 3, 25] dejando menores que el pivote a la izquierda y mayores a la derecha, y di dónde queda el pivote y qué subproblemas siguen.",
+          "pista": "Pivote 25. Recorre y separa: menores que 25 son 10, 3; mayores: 33, 55, 71, 29 (el orden interno depende del esquema de partición que declares).",
+          "solucion": "Menores que 25: 10 y 3. Mayores: 33, 55, 71 y 29. Una partición válida: [10, 3, 25, 33, 55, 71, 29], con el pivote 25 ya en su posición final (índice 2, porque hay exactamente 2 menores). Siguen dos subproblemas independientes: ordenar [10, 3] y ordenar [33, 55, 71, 29]. El pivote ya no se mueve en las llamadas siguientes."
+        },
+        {
+          "id": "aed-1026-u5-e2",
+          "titulo": "Radix por unidades",
+          "enunciado": "Aplica la primera pasada de Radix LSD (dígito de unidades, reparto estable) a [170, 45, 75, 90, 802, 24, 2, 66] y escribe el orden resultante. ¿Por qué debe ser estable el reparto?",
+          "pista": "Agrupa por unidad 0-9 conservando el orden de llegada dentro de cada grupo: unidades son 0, 5, 5, 0, 2, 4, 2, 6.",
+          "solucion": "Grupos: unidad 0 → 170, 90; 2 → 802, 2; 4 → 24; 5 → 45, 75; 6 → 66. Orden tras la pasada: [170, 90, 802, 2, 24, 45, 75, 66]. Debe ser estable para no destruir el orden logrado por dígitos menos significativos en pasadas posteriores: si dos números empatan en decenas, manda el orden que ya traían por unidades."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "aed-1026-u5-q1",
+          "enunciado": "¿Cuál es el peor caso clásico de Quicksort y cuándo ocurre?",
+          "opciones": [
+            {
+              "texto": "O(n log n), cuando el pivote es la mediana.",
+              "correcta": false,
+              "retroalimentacion": "Ese es el buen caso: particiones equilibradas."
+            },
+            {
+              "texto": "O(n²), cuando los pivotes salen extremos una y otra vez, p. ej. datos ordenados con pivote en un extremo.",
+              "correcta": true,
+              "retroalimentacion": "Correcto: cada partición deja un lado vacío y se hacen n niveles de trabajo lineal."
+            },
+            {
+              "texto": "O(n), cuando los datos ya están ordenados.",
+              "correcta": false,
+              "retroalimentacion": "Con pivote extremo, datos ordenados es justo el peor caso."
+            }
+          ]
+        },
+        {
+          "id": "aed-1026-u5-q2",
+          "enunciado": "¿Qué distingue a Radix de burbuja y Quicksort?",
+          "opciones": [
+            {
+              "texto": "Usa más memoria que todos siempre.",
+              "correcta": false,
+              "retroalimentacion": "Usa cubetas auxiliares, pero no es su rasgo definitorio."
+            },
+            {
+              "texto": "No compara elementos entre sí: reparte por dígitos en pasadas estables.",
+              "correcta": true,
+              "retroalimentacion": "Correcto: su costo depende de dígitos y base, no de comparaciones."
+            },
+            {
+              "texto": "Solo funciona con datos ya ordenados.",
+              "correcta": false,
+              "retroalimentacion": "Funciona con cualquier orden inicial de claves enteras acotadas."
+            }
+          ]
+        },
+        {
+          "id": "aed-1026-u5-q3",
+          "enunciado": "¿Cuándo se recurre al ordenamiento externo con intercalación?",
+          "opciones": [
+            {
+              "texto": "Cuando los datos caben de sobra en memoria.",
+              "correcta": false,
+              "retroalimentacion": "Ahí basta un método interno."
+            },
+            {
+              "texto": "Cuando los datos no caben en memoria: se ordenan bloques y se mezclan leyéndolos secuencialmente.",
+              "correcta": true,
+              "retroalimentacion": "Correcto: mezcla directa y natural son variantes de esa idea."
+            },
+            {
+              "texto": "Cuando se quiere evitar comparar elementos.",
+              "correcta": false,
+              "retroalimentacion": "La intercalación sí compara los frentes de cada corrida."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "curso-khan-algoritmos",
+        "libro-runestone-python-es",
+        "curso-uam-azcapotzalco-aed"
+      ],
+      "etiquetas": {
+        "objetivo": "oficial",
+        "temario": "oficial",
+        "resumen": "propio",
+        "aplicacion": "propio",
+        "ejemplo": "propio",
+        "ejercicios": "propio",
+        "preguntas": "propio"
+      }
+    },
+    {
+      "id": "6",
+      "titulo": "Métodos de búsqueda",
+      "objetivo": "[Oficial] Conocer, comprender y aplicar los algoritmos de búsqueda en aplicaciones que solucionen problemas del entorno (competencia del tema 6, programa p. 7, resumen propio).",
+      "resumen": "[Propio] Buscar es localizar un valor o su ausencia pagando comparaciones. La búsqueda secuencial recorre en orden: no exige datos ordenados, cuesta 1 comparación si el valor está al inicio y n si está al final o no está, con promedio cercano a n/2 para búsquedas exitosas uniformes. La búsqueda binaria exige datos ordenados y acceso directo al centro: cada comparación descarta la mitad, así que con n elementos bastan unas log₂(n) comparaciones, pero mantener el orden cuesta al insertar. La búsqueda por función hash calcula la posición desde la clave, h(clave) módulo el tamaño de la tabla, y resuelve colisiones (dos claves en la misma posición) con encadenamiento en listas o con sondeo de posiciones siguientes; bien dimensionada y con una función que reparta, el costo promedio se acerca a constante, pero si todas las claves colisionan degenera a recorrer una lista. Elegir método es declarar supuestos: ¿datos ordenados?, ¿muchas búsquedas o muchas inserciones?, ¿memoria disponible?",
+      "estado": "borrador",
+      "fuenteId": "programa-aed-1026-tepic",
+      "paginas": [
+        5,
+        7
+      ],
+      "paginasTexto": "temario p. 5; competencia y actividades p. 7",
+      "subtemas": [
+        {
+          "id": "6.1",
+          "titulo": "Búsqueda secuencial"
+        },
+        {
+          "id": "6.2",
+          "titulo": "Búsqueda binaria"
+        },
+        {
+          "id": "6.3",
+          "titulo": "Búsqueda por funciones de HASH"
+        }
+      ],
+      "aplicacion": "[Propio] Índices de bases de datos, diccionarios y conjuntos de un lenguaje, cachés y tablas de símbolos de un compilador viven de buscar rápido: por eso el hash aparece en cada diccionario y el árbol balanceado en cada índice ordenado. La práctica oficial pide aplicar los métodos a n datos, medir eficiencia y hasta elaborar un método propio.",
+      "ejemplo": {
+        "titulo": "Búsqueda binaria contando comparaciones",
+        "etiqueta": "propio",
+        "enunciado": "En el arreglo ordenado [3, 7, 11, 18, 23, 31, 42, 56, 67, 78, 90] (índices 0 a 10) busca 42 y luego busca 50, que no está, contando comparaciones en cada caso.",
+        "pasos": [
+          "Buscar 42: intervalo [0, 10], centro índice 5 → 31. Como 42 > 31, descarto la mitad izquierda: intervalo [6, 10]. (1 comparación)",
+          "Centro índice 8 → 67. Como 42 < 67, intervalo [6, 7]. (2 comparaciones)",
+          "Centro índice 6 → 42. Encontrado en 3 comparaciones. En secuencial habría costado 7, recorriendo 3, 7, 11, 18, 23, 31, 42.",
+          "Buscar 50: centro 31 (50 > 31, intervalo [6, 10]); centro 67 (50 < 67, intervalo [6, 7]); centro 42 (50 > 42, intervalo [7, 7]); centro 56 (50 < 56, intervalo vacío). No está: 4 comparaciones y la certeza de ausencia sin recorrer todo.",
+          "Con n = 11, el peor caso binario es 4 comparaciones (2⁴ = 16 ≥ 11); el secuencial peor es 11. La ventaja crece con n, pero exige mantener el arreglo ordenado."
+        ],
+        "pruebaEscritorio": [
+          "Comprobación: 42 está en el índice 6, hallado en 3 comparaciones. 50 no está, confirmado en 4."
+        ]
+      },
+      "ejercicios": [
+        {
+          "id": "aed-1026-u6-e1",
+          "titulo": "Colisiones hash",
+          "enunciado": "Con h(clave) = clave mod 7 y tabla de 7 posiciones con encadenamiento, inserta 10, 17, 24 y 31. ¿En qué posición cae cada una y qué pasa al buscar 24? ¿Qué problema tiene esta función con claves que difieren en múltiplos de 7?",
+          "pista": "10 mod 7 = 3. Calcula los demás residuos y observa el patrón.",
+          "solucion": "10 mod 7 = 3, 17 mod 7 = 3, 24 mod 7 = 3 y 31 mod 7 = 3: las cuatro caen en la posición 3 y forman una cadena [10 → 17 → 24 → 31]. Buscar 24 recorre la cadena comparando 10, 17 y 24: 3 comparaciones. Claves que difieren en múltiplos del tamaño de la tabla siempre colisionan con esta función; por eso el tamaño suele elegirse primo y la función debe mezclar los bits de la clave, no solo tomar su residuo ingenuo."
+        },
+        {
+          "id": "aed-1026-u6-e2",
+          "titulo": "Secuencial contra binaria al crecer",
+          "enunciado": "Para n = 1 000 000 de datos ordenados, ¿cuántas comparaciones hace en el peor caso la búsqueda secuencial y cuántas la binaria? ¿Qué costo previo pagaste para poder usar la binaria?",
+          "pista": "Binaria: log₂(1 000 000) ≈ 20 porque 2²⁰ = 1 048 576.",
+          "solucion": "Secuencial peor caso: 1 000 000 de comparaciones. Binaria peor caso: unas 20 comparaciones. El costo previo es ordenar los datos (y mantener el orden al insertar): la binaria no es gratis, traslada el trabajo a la preparación. Si buscarás una sola vez en datos desordenados, ordenar primero puede salir más caro que una pasada secuencial."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "aed-1026-u6-q1",
+          "enunciado": "¿Qué condición exige la búsqueda binaria?",
+          "opciones": [
+            {
+              "texto": "Que los datos estén ordenados y haya acceso directo al centro.",
+              "correcta": true,
+              "retroalimentacion": "Correcto: sin orden no se puede descartar la mitad con una comparación."
+            },
+            {
+              "texto": "Que los datos sean números enteros.",
+              "correcta": false,
+              "retroalimentacion": "Funciona con cualquier clave comparable ordenada."
+            },
+            {
+              "texto": "Que la tabla sea de tamaño primo.",
+              "correcta": false,
+              "retroalimentacion": "Eso es una recomendación para hash, no para binaria."
+            }
+          ]
+        },
+        {
+          "id": "aed-1026-u6-q2",
+          "enunciado": "En una tabla hash bien dimensionada, ¿de qué depende que buscar sea casi constante en promedio?",
+          "opciones": [
+            {
+              "texto": "De que nunca haya colisiones.",
+              "correcta": false,
+              "retroalimentacion": "Las colisiones existen; importa que sean pocas y cortas."
+            },
+            {
+              "texto": "De que la función reparta las claves y la tabla no esté saturada, para que las cadenas sean cortas.",
+              "correcta": true,
+              "retroalimentacion": "Correcto: si todo colisiona en una posición, degenera a búsqueda secuencial."
+            },
+            {
+              "texto": "De que las claves estén ordenadas.",
+              "correcta": false,
+              "retroalimentacion": "El hash no usa orden; calcula la posición desde la clave."
+            }
+          ]
+        },
+        {
+          "id": "aed-1026-u6-q3",
+          "enunciado": "¿Cuándo puede convenir la búsqueda secuencial frente a la binaria?",
+          "opciones": [
+            {
+              "texto": "Nunca: la binaria siempre gana.",
+              "correcta": false,
+              "retroalimentacion": "La binaria exige orden previo, que también cuesta."
+            },
+            {
+              "texto": "Con pocos datos, datos desordenados o una sola búsqueda, donde ordenar primero cuesta más que recorrer.",
+              "correcta": true,
+              "retroalimentacion": "Correcto: el método barato depende del escenario completo, no solo de buscar."
+            },
+            {
+              "texto": "Cuando los datos son textos en vez de números.",
+              "correcta": false,
+              "retroalimentacion": "Ambas funcionan con claves comparables."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "curso-khan-algoritmos",
+        "libro-runestone-python-es",
+        "curso-mit-6006",
+        "curso-cs50-semana5"
+      ],
+      "etiquetas": {
+        "objetivo": "oficial",
+        "temario": "oficial",
+        "resumen": "propio",
+        "aplicacion": "propio",
+        "ejemplo": "propio",
+        "ejercicios": "propio",
+        "preguntas": "propio"
+      }
+    }
+  ],
+  "recursos": [
+    {
+      "id": "libro-runestone-python-es",
+      "url": "https://runestone.academy/ns/books/published/pythoned/index.html",
+      "titulo": "Solución de problemas con algoritmos y estructuras de datos usando Python",
+      "autor": "Brad Miller y David Ranum (Luther College); traducción de Mauricio Orozco-Alzate (Universidad Nacional de Colombia); Runestone Academy",
+      "idioma": "es",
+      "tipo": "libro-abierto-interactivo",
+      "unidadIds": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "seccion": "U3: cap. 3 estructuras lineales (3.3-3.9 pila, 3.10-3.14 cola, 3.15-3.18 cola doble, 3.19-3.23 listas); U2: cap. 4 recursividad; U6: cap. 5 búsqueda y 5.5 hashing; U5: 5.6-5.12 ordenamiento interno (sin ordenamiento externo localizado en el índice); U4: cap. 6 árboles/AVL y cap. 7 grafos (BFS/DFS, Dijkstra, Prim); U1: apoyo general del libro",
+      "minuto": null,
+      "acceso": "índice y capítulos abiertos sin registro observado; no se comprobó si guardar progreso exige cuenta; curl -I devolvió 403 (probable antibots) aunque el texto abrió: revalidar en sesión privada",
+      "costo": "gratuito; el libro declara la versión interactiva disponible libremente",
+      "licencia": "CC BY-NC-SA 4.0 declarada al pie del índice",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado-con-salvedad"
+    },
+    {
+      "id": "curso-khan-algoritmos",
+      "url": "https://es.khanacademy.org/computing/computer-science/algorithms",
+      "titulo": "Algoritmos",
+      "autor": "Khan Academy, con Tom Cormen y Devin Balkcom (Dartmouth College)",
+      "idioma": "es",
+      "tipo": "curso",
+      "unidadIds": [
+        "2",
+        "4",
+        "5",
+        "6"
+      ],
+      "seccion": "U2: «Algoritmos recursivos»; U5: ordenamiento por mezcla y rápido (también selección/inserción); U6: búsqueda binaria; U4: representación de grafos y búsqueda en anchura. Sin pilas, colas, listas, árboles ni hash en el índice revisado",
+      "minuto": null,
+      "acceso": "índice abierto sin registro en la comprobación; cuenta gratuita opcional para progreso",
+      "costo": "gratuito; Khan Academy declara gratuidad para estudiantes, maestros y familias; sin certificado",
+      "licencia": "no consta en las páginas abiertas; enlazar, no copiar",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado"
+    },
+    {
+      "id": "curso-uam-azcapotzalco-aed",
+      "url": "https://academicos.azc.uam.mx/franz/aed/2025o/",
+      "titulo": "Algoritmos y Estructuras de Datos 1151042 (trimestre 2025 Otoño)",
+      "autor": "Dr. Francisco Javier Zaragoza Martínez, Universidad Autónoma Metropolitana, Unidad Azcapotzalco",
+      "idioma": "es",
+      "tipo": "lista-de-clases-material",
+      "unidadIds": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "seccion": "Calendario semanas 1-11 con diapositivas por tema: TAD y estructuras dinámicas, recursividad y eficiencia, listas, pilas en arreglos (semana 5), colas y colas dobles, pilas y colas en listas enlazadas (semana 7), árboles binarios de búsqueda y AVL, gráficas DFS/BFS, búsqueda y ordenamiento internos; sin hash localizado",
+      "minuto": null,
+      "acceso": "página y material enlazado abiertos sin registro; evaluación solo para alumnado inscrito",
+      "costo": "consulta sin pago observado; la página no declara gratuidad formal",
+      "licencia": "no consta",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado-con-salvedad"
+    },
+    {
+      "id": "practica-visualgo-lista",
+      "url": "https://visualgo.net/en/list",
+      "titulo": "Linked List (Single, Doubly), Stack, Queue, Deque",
+      "autor": "Steven Halim y equipo, National University of Singapore (VisuAlgo)",
+      "idioma": "en",
+      "tipo": "practica-interactiva",
+      "unidadIds": [
+        "3"
+      ],
+      "seccion": "Módulo «list» completo: listas simples/dobles y variantes pila, cola y deque con inserciones/extracciones animadas; sin español. Los atajos /en/stack y /en/queue exigen registro y haber leído la lección, y /en/list abre un modo aleatorio de los cinco",
+      "minuto": null,
+      "acceso": "sin registro para e-Lecture/exploración; cuenta opcional; recomienda pantalla ≥1366×768, versión móvil lite con subconjunto",
+      "costo": "gratuito; sus términos lo ofrecen «at no cost» a la comunidad mundial de ciencias de la computación",
+      "licencia": "no abierta: capturas/videos citando la URL; prohibido descargar/alojar sus archivos o crear variantes; enlazar, no replicar",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado"
+    },
+    {
+      "id": "curso-mit-6006",
+      "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/",
+      "titulo": "6.006 Introduction to Algorithms (Spring 2020)",
+      "autor": "Erik Demaine, Jason Ku y Justin Solomon, MIT OpenCourseWare",
+      "idioma": "en",
+      "tipo": "curso",
+      "unidadIds": [
+        "1",
+        "4",
+        "5",
+        "6"
+      ],
+      "seccion": "Lecture 2 estructuras de datos y arreglos dinámicos; 3 conjuntos y ordenamiento; 4 hashing; 6-7 árboles binarios/AVL; 9-10 BFS/DFS y caminos mínimos; nivel más teórico que la materia",
+      "minuto": null,
+      "acceso": "sin registro para consultar materiales; sin crédito ni certificado",
+      "costo": "gratuito y abierto según MIT OCW",
+      "licencia": "CC BY-NC-SA 4.0 según términos de MIT OCW",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado"
+    },
+    {
+      "id": "curso-cs50-semana5",
+      "url": "https://cs50.harvard.edu/x/weeks/5/",
+      "titulo": "CS50x 2026, Week 5: Data Structures",
+      "autor": "Harvard University (CS50)",
+      "idioma": "en",
+      "tipo": "curso",
+      "unidadIds": [
+        "1",
+        "3",
+        "4",
+        "6"
+      ],
+      "seccion": "Semana 5: TAD, colas, pilas, listas enlazadas, árboles y ABB, tablas hash y tries; Shorts 4 «Stacks», 5 «Queues», 6 «Hash Tables»; subtítulos, transcripción y video en español enlazados; ordenamiento/búsqueda/recursividad en semanas anteriores",
+      "minuto": null,
+      "acceso": "materiales de la semana abiertos sin registro; edX solo para certificado",
+      "costo": "curso y certificado CS50 gratuitos (free/audit en edX); certificado verificado de edX de pago opcional, precio no comprobado",
+      "licencia": "no consta en la página ni en la FAQ abiertas; enlazar, no copiar",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado"
+    },
+    {
+      "id": "material-unam-uapa-pilas-colas",
+      "url": "https://uapa.cuaed.unam.mx/node/469",
+      "titulo": "Pilas y colas",
+      "autor": "Germán Ignacio Cervantes González; Facultad de Contaduría y Administración y CUAED, UNAM (UAPA)",
+      "idioma": "es",
+      "tipo": "material-didactico",
+      "unidadIds": [
+        "3"
+      ],
+      "seccion": "Material completo «Pilas y colas»: definición, características y código en C; pilas LIFO, colas FIFO y bicolas. El índice de la asignatura lista además arreglos, listas y tres materiales de ordenamiento",
+      "minuto": null,
+      "acceso": "ficha abierta sin registro; contenido enlazado no abierto en profundidad en la comprobación",
+      "costo": "sin pago observado; la ficha no usa la palabra «gratis»",
+      "licencia": "uso sin fines de lucro citando la fuente y sin alterar la obra; mención a Creative Commons sin versión ni variante: licencia ambigua, enlazar y citar, no adaptar",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado-con-salvedad"
+    },
+    {
+      "id": "libro-open-data-structures",
+      "url": "https://opendatastructures.org/ods-java.pdf",
+      "titulo": "Open Data Structures (in Java), Edition 0.1G",
+      "autor": "Pat Morin (Carleton University)",
+      "idioma": "en",
+      "tipo": "libro-abierto",
+      "unidadIds": [
+        "1",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "seccion": "Interfaces cola/pila/deque (1.2.1), listas en arreglos y enlazadas, tablas hash (cap. 5), árboles binarios y de búsqueda, ordenamiento (cap. 11) y grafos (cap. 12); análisis más avanzado que la materia",
+      "minuto": null,
+      "acceso": "descarga directa sin registro",
+      "costo": "gratuito; el libro declara liberar al alumnado de pagar por un libro introductorio",
+      "licencia": "Creative Commons Attribution (CC BY) según el libro, sin versión constatada; atribución con aviso/enlace a opendatastructures.org",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado"
+    },
+    {
+      "id": "practica-python-tutor",
+      "url": "https://pythontutor.com/",
+      "titulo": "Python Tutor",
+      "autor": "Philip J. Guo y equipo",
+      "idioma": "en",
+      "tipo": "practica-interactiva",
+      "unidadIds": [
+        "2",
+        "3"
+      ],
+      "seccion": "Visualizador de ejecución paso a paso (Python, Java, C/C++, JavaScript): variables, objetos, referencias y marcos de pila; para trazar recursividad e implementaciones propias de pila/cola/lista",
+      "minuto": null,
+      "acceso": "sin registro observado; el código se envía al servidor y según su aviso se registran código, interacciones e IP con fines de investigación: no pegar información confidencial",
+      "costo": "gratuito según sus términos indexados («as-is»)",
+      "licencia": "no consta en la página principal abierta; enlazar, no copiar",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado-con-salvedad"
+    }
+  ],
+  "herramienta": {
+    "titulo": "Animador de pilas y colas",
+    "estado": "borrador",
+    "ejemploPrecargado": "Capacidad 5; insertar 10, 20, 30 en pila y cola y extraer tres veces: la pila entrega 30, 20, 10 (LIFO) y la cola 10, 20, 30 (FIFO), con estado antes/después en texto y errores de desbordamiento/subdesbordamiento conservando el último estado válido.",
+    "estadoOriginal": "especificada-sin-implementar"
+  }
+}

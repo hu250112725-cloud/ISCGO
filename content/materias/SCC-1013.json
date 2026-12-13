@@ -1,0 +1,987 @@
+{
+  "clave": "SCC-1013",
+  "nombre": "Investigación de Operaciones",
+  "semestre": 3,
+  "creditos": 4,
+  "satca": "2-2-4",
+  "estado": "borrador",
+  "competencias": [
+    "[Oficial] Formula soluciones óptimas para generar una mejor alternativa para la toma de decisiones aplicando conceptos de los modelos matemáticos, técnicas y algoritmos (competencia específica, programa §4 p. 4).",
+    "[Oficial] Resolver problemas de programación lineal para generar la solución óptima aplicando conceptos, técnicas y algoritmos del método simplex (competencia del tema 1, programa p. 7, resumen propio).",
+    "[Oficial] Aplicar los métodos de solución de problemas de redes para tomar la mejor decisión con los modelos de transporte y asignación, y aplicar métodos de administración de proyectos con PERT-CPM y camino crítico (competencias del tema 2, programa p. 8, resumen propio).",
+    "[Oficial] Resolver problemas propuestos para encontrar máximos y mínimos de los problemas no lineales restringidos (competencia del tema 3, programa pp. 8–9, resumen propio).",
+    "[Oficial] Resolver problemas de manejo de inventarios para equilibrar los costos de conservación, preparación y déficit empleando los modelos determinísticos (competencia del tema 4, programa p. 9, resumen propio).",
+    "[Oficial] Utilizar los modelos de líneas de espera para identificar, representar y analizar tipos de modelos y los costos asociados (competencia del tema 5, programa pp. 9–10, resumen propio)."
+  ],
+  "previos": [
+    "[Oficial] Lógica matemática, relaciones, grafos y árboles; matrices y sistemas de ecuaciones lineales y espacios vectoriales; función de una variable y derivada; integral; modelos probabilísticos e inferencia estadística (competencias previas, programa §5 p. 5). No se infieren prerrequisitos formales de la posición en la retícula."
+  ],
+  "pendientes": [
+    "[Pendiente] Revisión cruzada de Dot: ninguna unidad está «revisada».",
+    "[Pendiente] La referencia inicial de Tlalnepantla redirige a HTML de la carrera (2026-12-12); programa TSJ/TecMM y versión posterior a mayo 2016 no localizados; índice de Tepic consultado como pista sin localizar SCC-1013 en búsqueda.",
+    "[Pendiente] Curso completo en español que cubra las cinco unidades no localizado (MIT 15.053 en inglés cubre U1–U3; inventarios y colas con material universitario en español por unidad). Práctica interactiva de transporte/asignación/PERT en español no localizada; GeoGebra cubre el método gráfico.",
+    "[Pendiente] Licencias por cerrar: versión CC exacta de MIT OCW y del libro UdeA, material GeoGebra, UVQ, LibreTexts por sección, UPCT, UPC y Bookdown. Revalidar enlaces y acceso en sesión privada antes del PR; minutos de video no comprobados (minuto: null)."
+  ],
+  "fuentes": [
+    {
+      "id": "programa-scc-1013-suryucatan",
+      "url": "https://suryucatan.tecnm.mx/wp-content/uploads/2020/06/Temario-3er-Semestre.pdf",
+      "institucion": "Tecnológico Nacional de México (paquete de temarios del Instituto Tecnológico Superior del Sur del Estado de Yucatán, ISIC-2010-224)",
+      "version": "©TecNM mayo 2016",
+      "paginas": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        1013
+      ],
+      "paginasTexto": "programa SCC-1013 pp. 1–12 dentro del paquete",
+      "consulta": "2026-12-12",
+      "tipo": "programa-oficial",
+      "estadoVerificacion": "verificado-fuente-principal",
+      "urlOriginal": "http://suryucatan.tecnm.mx/wp-content/uploads/2020/06/Temario-3er-Semestre.pdf"
+    },
+    {
+      "id": "referencia-inicial-tlalnepantla",
+      "url": "https://www.tlalnepantla.tecnm.mx/archivo/carreras/ISC/temarios/SCC-1013.pdf",
+      "institucion": "Instituto Tecnológico de Tlalnepantla (TecNM)",
+      "version": "no consta: redirige a página HTML de la carrera",
+      "paginas": [],
+      "paginasTexto": "sin páginas",
+      "consulta": "2026-12-12",
+      "tipo": "referencia-inicial-malla",
+      "estadoVerificacion": "pendiente-cotejar"
+    }
+  ],
+  "fuentesVariantesHttp": [
+    {
+      "id": "programa-scc-1013-chilpancingo",
+      "url": "http://chilpancingo.tecnm.mx/PDF/temarios/Sistemas_Computacionales/Programas ISIC-2010-224/Tercer_Semestre/O ISIC-2010-224 Invest de Operaciones.pdf",
+      "institucion": "Instituto Tecnológico de Chilpancingo (TecNM)",
+      "version": "versión anterior al formato ©TecNM mayo 2016 (historia curricular 2009–2010)",
+      "paginas": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "paginasTexto": "1–11",
+      "consulta": "2026-12-12",
+      "tipo": "programa-oficial-variante",
+      "estadoVerificacion": "verificado-variante"
+    }
+  ],
+  "unidades": [
+    {
+      "id": "1",
+      "titulo": "Programación Lineal",
+      "objetivo": "[Oficial] Resolver problemas de programación lineal para generar la solución óptima aplicando conceptos, técnicas y algoritmos del método simplex (competencia del tema 1, programa p. 7, resumen propio).",
+      "resumen": "[Propio] Un modelo de programación lineal (PL) decide cantidades x₁,…,xₙ para maximizar o minimizar una función objetivo lineal, sujeto a restricciones lineales y, por lo general, no negatividad. Formular es traducir: variables con unidades, objetivo con sentido (max/min) y cada recurso o requisito como desigualdad. Un punto es factible si cumple todas las restricciones; la región factible de dos variables se dibuja como intersección de semiplanos y, si el óptimo existe, se alcanza en un vértice o en toda una arista (óptimos múltiples). El método gráfico evalúa los vértices; el simplex hace lo mismo algebraicamente recorriendo soluciones básicas factibles vecinas, y por eso escala a muchas variables. Antes de declarar un óptimo hay que verificar factibilidad y descartar región vacía (infactible) o mejora sin cota (no acotado).",
+      "estado": "borrador",
+      "fuenteId": "programa-scc-1013-suryucatan",
+      "paginas": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "paginasTexto": "temario p. 6; competencia y actividades pp. 7–10",
+      "subtemas": [
+        {
+          "id": "1.1",
+          "titulo": "Definición, desarrollo y tipos de modelos de investigación de operaciones"
+        },
+        {
+          "id": "1.2",
+          "titulo": "Formulación de modelos"
+        },
+        {
+          "id": "1.3",
+          "titulo": "Problemas por método gráfico"
+        },
+        {
+          "id": "1.4",
+          "titulo": "Problemas por el método simplex"
+        },
+        {
+          "id": "1.5",
+          "titulo": "Aplicaciones diversas de programación lineal"
+        }
+      ],
+      "aplicacion": "[Propio] En sistemas: repartir capacidad de servidores entre servicios, asignar horas de desarrollo a módulos con beneficio distinto o mezclar recursos de nube con presupuesto, siempre declarando unidades y si las cantidades deben ser enteras (eso ya es programación entera, no PL pura).",
+      "ejemplo": {
+        "titulo": "Método gráfico con verificación de vértices",
+        "etiqueta": "propio",
+        "enunciado": "Maximizar Z = 3x + 2y (miles de pesos de utilidad) sujeto a x + y ≤ 4, 2x + y ≤ 5, x ≥ 0, y ≥ 0, donde x e y son lotes semanales de dos productos (se admiten fracciones de lote en este modelo).",
+        "pasos": [
+          "Las rectas x+y=4 y 2x+y=5 se cortan restando: x=1, y=3.",
+          "Vértices factibles: (0,0), (2.5,0) [corte de 2x+y=5 con y=0], (1,3) y (0,4). Cada uno cumple ambas restricciones.",
+          "Evalúa Z: Z(0,0)=0; Z(2.5,0)=7.5; Z(1,3)=3+6=9; Z(0,4)=8.",
+          "El máximo es Z=9 en (1,3). Es único porque ningún otro vértice empata y la arista óptima no es paralela a la función objetivo.",
+          "Holguras en el óptimo: x+y=4 y 2x+y=5, ambas restricciones activas (holgura 0); por eso el vértice está determinado por su intersección."
+        ],
+        "pruebaEscritorio": [
+          "Comprobación: (1,3) cumple 1+3=4≤4 y 2+3=5≤5. Mover a (0,4) baja Z a 8 y a (2.5,0) baja a 7.5; el simplex llegaría al mismo vértice (1,3)."
+        ]
+      },
+      "ejercicios": [
+        {
+          "id": "scc-1013-u1-e1",
+          "titulo": "Otro vértice óptimo",
+          "enunciado": "Maximiza Z=5x+4y sujeto a x+2y≤6, 2x+y≤6, x,y≥0. Lista los vértices y el óptimo.",
+          "pista": "El corte de ambas rectas se obtiene sumando y restando las ecuaciones.",
+          "solucion": "Rectas se cortan en (2,2). Vértices: (0,0) Z=0; (3,0) Z=15; (2,2) Z=18; (0,3) Z=12. Óptimo único (2,2) con Z=18."
+        },
+        {
+          "id": "scc-1013-u1-e2",
+          "titulo": "Infactible o no acotado",
+          "enunciado": "Clasifica: (a) maximizar x+y con x+y≤1 y x+y≥3, x,y≥0. (b) maximizar x+y con x−y≤1, x,y≥0.",
+          "pista": "Pregunta primero si existe algún punto factible; después si Z puede crecer sin límite dentro de la región.",
+          "solucion": "(a) Infactible: ningún punto cumple a la vez ≤1 y ≥3. (b) No acotado: (t,t) es factible para todo t≥0 y Z=2t crece sin cota; no hay óptimo."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "scc-1013-u1-q1",
+          "enunciado": "¿Qué hace factible a un punto en un modelo de PL?",
+          "opciones": [
+            {
+              "texto": "Que maximice la función objetivo.",
+              "correcta": false,
+              "retroalimentacion": "Eso lo haría óptimo, no solo factible."
+            },
+            {
+              "texto": "Que cumpla todas las restricciones, incluida la no negatividad.",
+              "correcta": true,
+              "retroalimentacion": "Correcto: factibilidad es cumplir el sistema completo."
+            },
+            {
+              "texto": "Que esté en un vértice.",
+              "correcta": false,
+              "retroalimentacion": "Hay puntos factibles interiores que no son vértices."
+            }
+          ]
+        },
+        {
+          "id": "scc-1013-u1-q2",
+          "enunciado": "Si dos vértices adyacentes empatan con el mejor Z, entonces…",
+          "opciones": [
+            {
+              "texto": "El problema es infactible.",
+              "correcta": false,
+              "retroalimentacion": "Hay puntos factibles; el empate habla de optimalidad."
+            },
+            {
+              "texto": "Toda la arista entre ellos es óptima: hay óptimos múltiples.",
+              "correcta": true,
+              "retroalimentacion": "Correcto: Z es lineal, así que vale lo mismo en todo el segmento."
+            },
+            {
+              "texto": "El simplex no puede resolverlo.",
+              "correcta": false,
+              "retroalimentacion": "El simplex encuentra uno de los óptimos; el empate se detecta en la tabla."
+            }
+          ]
+        },
+        {
+          "id": "scc-1013-u1-q3",
+          "enunciado": "¿Por qué el simplex escala mejor que el método gráfico?",
+          "opciones": [
+            {
+              "texto": "Porque no necesita restricciones.",
+              "correcta": false,
+              "retroalimentacion": "Trabaja precisamente con las restricciones en forma de tabla."
+            },
+            {
+              "texto": "Porque recorre vértices algebraicamente sin dibujar, con cualquier número de variables.",
+              "correcta": true,
+              "retroalimentacion": "Correcto: el gráfico se limita en la práctica a dos variables."
+            },
+            {
+              "texto": "Porque siempre da soluciones enteras.",
+              "correcta": false,
+              "retroalimentacion": "La PL admite fracciones; lo entero exige otro modelo."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "mit-15053",
+        "libro-udea-optimizacion",
+        "geogebra-pl-ejercicios",
+        "uvq-programacion-lineal",
+        "libretexts-simplex"
+      ],
+      "etiquetas": [
+        "oficial",
+        "propio",
+        "pendiente-revision"
+      ]
+    },
+    {
+      "id": "2",
+      "titulo": "Análisis de Redes",
+      "objetivo": "[Oficial] Aplicar los métodos de solución de problemas de redes para tomar la mejor decisión con los modelos de transporte y asignación, y aplicar métodos de administración de proyectos con PERT-CPM y camino crítico (competencias del tema 2, programa p. 8, resumen propio).",
+      "resumen": "[Propio] Una red modela nodos y arcos con costos, capacidades o duraciones. El problema de transporte envía unidades de orígenes con oferta a destinos con demanda minimizando costo total; si oferta y demanda totales no coinciden, se balancea con un origen o destino ficticio de costo cero y se interpreta qué significa. La asignación es el caso uno a uno: cada tarea a una persona, con variables binarias. La ruta más corta busca el camino de costo mínimo entre dos nodos (Dijkstra exige pesos no negativos). En PERT-CPM cada actividad tiene duración y precedencias: la ruta crítica es la cadena más larga, marca la duración mínima del proyecto y sus actividades tienen holgura cero; retrasar una crítica retrasa el proyecto, retrasar una no crítica solo consume su holgura.",
+      "estado": "borrador",
+      "fuenteId": "programa-scc-1013-suryucatan",
+      "paginas": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "paginasTexto": "temario p. 6; competencia y actividades pp. 7–10",
+      "subtemas": [
+        {
+          "id": "2.1",
+          "titulo": "Conceptos Básicos"
+        },
+        {
+          "id": "2.2",
+          "titulo": "Problema de transporte"
+        },
+        {
+          "id": "2.3",
+          "titulo": "Problema de asignación"
+        },
+        {
+          "id": "2.4",
+          "titulo": "Problema de la ruta más corta"
+        },
+        {
+          "id": "2.5",
+          "titulo": "Programación de proyectos (PERT-CPM)"
+        }
+      ],
+      "aplicacion": "[Propio] En sistemas: asignar tareas a desarrolladores o máquinas virtuales a hosts, elegir rutas de red de menor latencia, y planear un proyecto de software con dependencias entre módulos identificando qué cadena de tareas no puede atrasarse.",
+      "ejemplo": {
+        "titulo": "Transporte balanceado con prueba de optimalidad",
+        "etiqueta": "propio",
+        "enunciado": "Dos almacenes A1 y A2 ofrecen 20 y 30 unidades; dos clientes B1 y B2 demandan 25 y 25. Costos por unidad: A1→B1 $4, A1→B2 $6, A2→B1 $5, A2→B2 $3. Minimiza el costo total de envío.",
+        "pasos": [
+          "Oferta total 50 = demanda total 50: problema balanceado, no hace falta ficticio.",
+          "Propuesta: enviar A1→B1 20, A2→B1 5 y A2→B2 25. Cumple ofertas (20 y 30) y demandas (25 y 25).",
+          "Costo: 20·4 + 5·5 + 25·3 = 80 + 25 + 75 = $180.",
+          "Optimalidad por potenciales: con u₁=0, de las celdas básicas u₁+v₁=4 → v₁=4; u₂+v₁=5 → u₂=1; u₂+v₂=3 → v₂=2.",
+          "La única celda no básica A1→B2 tiene costo reducido 6 − (u₁+v₂) = 6 − 2 = 4 ≥ 0: meterla encarecería, así que la solución es óptima."
+        ],
+        "pruebaEscritorio": [
+          "Alternativa intuitiva A1→B1 20, A1→B2 0… cualquier envío por A1→B2 ($6) desplaza envíos de $3–$5 y sube el total; el costo reducido +4 por unidad lo confirma."
+        ]
+      },
+      "ejercicios": [
+        {
+          "id": "scc-1013-u2-e1",
+          "titulo": "Ruta más corta",
+          "enunciado": "Arcos con costo: A→B 2, A→C 5, B→C 1, B→D 4, C→D 2. Encuentra la ruta más corta de A a D y su costo.",
+          "pista": "Compara las rutas completas o aplica Dijkstra desde A.",
+          "solucion": "Rutas: A-B-D=6, A-C-D=7, A-B-C-D=2+1+2=5. La más corta es A→B→C→D con costo 5."
+        },
+        {
+          "id": "scc-1013-u2-e2",
+          "titulo": "Ruta crítica y holgura",
+          "enunciado": "Actividades: A dura 3; B dura 4 tras A; C dura 2 tras A; D dura 5 tras B y C. Duración del proyecto, ruta crítica y holgura de C.",
+          "pista": "Calcula fin más temprano por cadena y el inicio más tardío de C sin retrasar D.",
+          "solucion": "Cadenas: A-B-D=3+4+5=12; A-C-D=3+2+5=10. Proyecto 12, ruta crítica A-B-D. D inicia en 7; C puede terminar hasta 7, su fin temprano es 5: holgura 2."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "scc-1013-u2-q1",
+          "enunciado": "Si la oferta total supera a la demanda total en transporte, ¿qué se hace?",
+          "opciones": [
+            {
+              "texto": "Se descarta el problema.",
+              "correcta": false,
+              "retroalimentacion": "Se balancea y se interpreta el excedente."
+            },
+            {
+              "texto": "Se añade un destino ficticio con costo cero que absorbe el excedente.",
+              "correcta": true,
+              "retroalimentacion": "Correcto: lo enviado al ficticio es oferta no utilizada."
+            },
+            {
+              "texto": "Se suben los costos hasta igualar.",
+              "correcta": false,
+              "retroalimentacion": "Los costos no balancean cantidades."
+            }
+          ]
+        },
+        {
+          "id": "scc-1013-u2-q2",
+          "enunciado": "En asignación, cada variable xᵢⱼ vale…",
+          "opciones": [
+            {
+              "texto": "La cantidad enviada, cualquier real ≥ 0.",
+              "correcta": false,
+              "retroalimentacion": "Eso describe transporte; asignación es uno a uno."
+            },
+            {
+              "texto": "1 si la tarea j se asigna a i y 0 en caso contrario.",
+              "correcta": true,
+              "retroalimentacion": "Correcto: variables binarias, una por pareja."
+            },
+            {
+              "texto": "El costo de la pareja.",
+              "correcta": false,
+              "retroalimentacion": "El costo es un dato cᵢⱼ, no la variable."
+            }
+          ]
+        },
+        {
+          "id": "scc-1013-u2-q3",
+          "enunciado": "Una actividad con holgura 2 en CPM significa que…",
+          "opciones": [
+            {
+              "texto": "Puede retrasarse 2 sin retrasar el proyecto, si nada más cambia.",
+              "correcta": true,
+              "retroalimentacion": "Correcto: consume holgura antes de volverse crítica."
+            },
+            {
+              "texto": "Dura 2 menos de lo planeado.",
+              "correcta": false,
+              "retroalimentacion": "La holgura es margen de inicio/fin, no duración."
+            },
+            {
+              "texto": "Está en la ruta crítica.",
+              "correcta": false,
+              "retroalimentacion": "Las críticas tienen holgura cero."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "mit-15053",
+        "libro-udea-optimizacion"
+      ],
+      "etiquetas": [
+        "oficial",
+        "propio",
+        "pendiente-revision"
+      ]
+    },
+    {
+      "id": "3",
+      "titulo": "Programación no lineal",
+      "objetivo": "[Oficial] Resolver problemas propuestos para encontrar máximos y mínimos de los problemas no lineales restringidos (competencia del tema 3, programa pp. 8–9, resumen propio).",
+      "resumen": "[Propio] En programación no lineal la función objetivo o alguna restricción es no lineal: curvas de nivel curvas, óptimos que pueden estar en el interior y no solo en vértices. La optimización clásica busca puntos críticos donde el gradiente se anula (en una variable, f′=0) y clasifica con la segunda derivada o la matriz hessiana: definida positiva sugiere mínimo local, definida negativa máximo local, indefinida punto silla. Un punto de inflexión es donde la concavidad cambia de signo, no necesariamente un extremo. Con restricciones, el óptimo puede caer en la frontera aunque el punto crítico interior sea mejor pero infactible; ahí mandan las condiciones de optimalidad con multiplicadores (Lagrange/KKT) y la comparación con la frontera. Si el problema es convexo (minimizar convexa sobre región convexa), todo mínimo local es global; sin convexidad hay que comparar candidatos.",
+      "estado": "borrador",
+      "fuenteId": "programa-scc-1013-suryucatan",
+      "paginas": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "paginasTexto": "temario p. 6; competencia y actividades pp. 7–10",
+      "subtemas": [
+        {
+          "id": "3.1",
+          "titulo": "Conceptos básicos de problemas de programación no lineal"
+        },
+        {
+          "id": "3.2",
+          "titulo": "Ilustración grafica de problemas de programación no lineal"
+        },
+        {
+          "id": "3.3",
+          "titulo": "Tipos de problemas de programación no lineal"
+        },
+        {
+          "id": "3.4",
+          "titulo": "Optimización clásica"
+        },
+        {
+          "id": "3.4.1",
+          "titulo": "Puntos de inflexión"
+        },
+        {
+          "id": "3.4.2",
+          "titulo": "Máximos y mínimos"
+        }
+      ],
+      "aplicacion": "[Propio] En sistemas: ajustar parámetros de un modelo con error cuadrático, elegir tamaño de lote o de caché con costos curvos, o balancear latencia y costo donde el beneficio marginal decrece; el óptimo interior aparece cuando el beneficio marginal iguala al costo marginal.",
+      "ejemplo": {
+        "titulo": "Óptimo interior y óptimo en la frontera",
+        "etiqueta": "propio",
+        "enunciado": "Maximiza f(x,y) = 10 − (x−2)² − (y−1)². Después resuelve el mismo problema con la restricción adicional x + y ≤ 2.",
+        "pasos": [
+          "Sin restricción: ∂f/∂x = −2(x−2)=0 → x=2; ∂f/∂y = −2(y−1)=0 → y=1.",
+          "La hessiana es −2I, definida negativa: (2,1) es máximo, y como f es cóncava es global, con f=10.",
+          "Con x+y≤2, el punto (2,1) suma 3: es infactible. El óptimo cae en la frontera x+y=2.",
+          "Sobre la frontera, el punto más cercano a (2,1) es su proyección (1.5, 0.5): cumple 1.5+0.5=2.",
+          "f(1.5,0.5) = 10 − 0.25 − 0.25 = 9.5. La restricción cuesta 0.5 respecto al máximo libre."
+        ],
+        "pruebaEscritorio": [
+          "Comprobación: cualquier otro punto de la recta, p. ej. (2,0), da f=10−0−1=9 < 9.5; (1,1) da 10−1−0=9 < 9.5. La proyección gana."
+        ]
+      },
+      "ejercicios": [
+        {
+          "id": "scc-1013-u3-e1",
+          "titulo": "Críticos e inflexión",
+          "enunciado": "Para f(x)=x³−3x encuentra puntos críticos, clasifícalos y halla el punto de inflexión.",
+          "pista": "Deriva dos veces: f′=3x²−3, f″=6x.",
+          "solucion": "f′=0 en x=±1. f″(−1)=−6<0: máximo local f(−1)=2. f″(1)=6>0: mínimo local f(1)=−2. f″ cambia de signo en x=0: inflexión en (0,0), que no es extremo."
+        },
+        {
+          "id": "scc-1013-u3-e2",
+          "titulo": "La frontera manda",
+          "enunciado": "Minimiza f(x)=(x−3)²+4 sujeto a x≥5.",
+          "pista": "El vértice libre está en x=3; revisa si es factible.",
+          "solucion": "El mínimo libre x=3 con f=4 es infactible (3<5). f crece para x>3, así que el mínimo factible está en la frontera x=5: f=4+4=8."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "scc-1013-u3-q1",
+          "enunciado": "En un problema convexo de minimización, un mínimo local es…",
+          "opciones": [
+            {
+              "texto": "Solo válido cerca del punto.",
+              "correcta": false,
+              "retroalimentacion": "La convexidad da la garantía global."
+            },
+            {
+              "texto": "También mínimo global.",
+              "correcta": true,
+              "retroalimentacion": "Correcto: en convexo no hay mínimos locales espurios."
+            },
+            {
+              "texto": "Siempre un punto de inflexión.",
+              "correcta": false,
+              "retroalimentacion": "Inflexión es cambio de concavidad, otro concepto."
+            }
+          ]
+        },
+        {
+          "id": "scc-1013-u3-q2",
+          "enunciado": "Un punto de inflexión se caracteriza porque…",
+          "opciones": [
+            {
+              "texto": "La primera derivada vale cero.",
+              "correcta": false,
+              "retroalimentacion": "Eso es punto crítico; puede no haber inflexión."
+            },
+            {
+              "texto": "La concavidad cambia de signo.",
+              "correcta": true,
+              "retroalimentacion": "Correcto: f″ cambia de signo al cruzarlo."
+            },
+            {
+              "texto": "Es el máximo global.",
+              "correcta": false,
+              "retroalimentacion": "Una inflexión no tiene por qué ser extremo."
+            }
+          ]
+        },
+        {
+          "id": "scc-1013-u3-q3",
+          "enunciado": "Si el punto crítico interior es infactible en un problema restringido, el óptimo…",
+          "opciones": [
+            {
+              "texto": "No existe.",
+              "correcta": false,
+              "retroalimentacion": "Puede existir sobre la frontera factible."
+            },
+            {
+              "texto": "Se busca entre los candidatos de la frontera (condiciones tipo KKT).",
+              "correcta": true,
+              "retroalimentacion": "Correcto: la restricción activa determina el óptimo."
+            },
+            {
+              "texto": "Es el punto crítico aunque viole la restricción.",
+              "correcta": false,
+              "retroalimentacion": "Un óptimo debe ser factible por definición."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "mit-15053",
+        "upct-optimizacion-no-lineal"
+      ],
+      "etiquetas": [
+        "oficial",
+        "propio",
+        "pendiente-revision"
+      ]
+    },
+    {
+      "id": "4",
+      "titulo": "Teoría de inventarios",
+      "objetivo": "[Oficial] Resolver problemas de manejo de inventarios para equilibrar los costos de conservación, preparación y déficit empleando los modelos determinísticos (competencia del tema 4, programa p. 9, resumen propio).",
+      "resumen": "[Propio] Un sistema de inventarios decide cuánto pedir y cuándo. En el modelo determinístico básico (EOQ sin déficit) la demanda D por año es constante y conocida, cada pedido cuesta K fijo, conservar una unidad un año cuesta h y no se permiten faltantes. Pedir lotes grandes baja el costo anual de pedidos (K·D/Q) pero sube el de conservación (h·Q/2, con inventario promedio Q/2). Igualando ambos se obtiene Q* = √(2KD/h), donde costo de pedir y de conservar anuales coinciden. Con déficit permitido y costo de faltante p por unidad-año, conviene pedir más y aceptar faltantes planeados: Q* crece por el factor √((h+p)/p). En lote de producción el inventario se repone a tasa finita P mientras se consume a tasa D, así que el inventario máximo es Q(1−D/P) y Q* = √(2KD/(h(1−D/P))), válido si P>D. Todos suponen demanda constante: con demanda variable hacen falta modelos probabilísticos y stock de seguridad, fuera de este temario determinístico.",
+      "estado": "borrador",
+      "fuenteId": "programa-scc-1013-suryucatan",
+      "paginas": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "paginasTexto": "temario p. 6; competencia y actividades pp. 7–10",
+      "subtemas": [
+        {
+          "id": "4.1",
+          "titulo": "Sistemas de administración y control"
+        },
+        {
+          "id": "4.2",
+          "titulo": "Modelos determinísticos"
+        },
+        {
+          "id": "4.2.1",
+          "titulo": "Lotes económicos sin déficit"
+        },
+        {
+          "id": "4.2.2",
+          "titulo": "Lotes económicos con déficit"
+        },
+        {
+          "id": "4.3",
+          "titulo": "Lote económico de producción"
+        }
+      ],
+      "aplicacion": "[Propio] En sistemas: tamaño de lote de despliegues o de respaldos, cuánto precargar en caché, pedidos de equipo y licencias; el mismo equilibrio entre costo fijo por operación y costo de mantener existencias o datos.",
+      "ejemplo": {
+        "titulo": "EOQ sin déficit paso a paso",
+        "etiqueta": "propio",
+        "enunciado": "Demanda constante D=1 200 unidades/año, costo por pedido K=$50, costo de conservación h=$2 por unidad-año, sin faltantes permitidos. Encuentra el lote económico, pedidos por año, duración del ciclo y costo relevante anual (sin costo de compra).",
+        "pasos": [
+          "Q* = √(2KD/h) = √(2·50·1200/2) = √60 000 ≈ 244.9, es decir pedir unas 245 unidades.",
+          "Pedidos por año: D/Q* = 1200/244.9 ≈ 4.90 pedidos/año.",
+          "Ciclo: Q*/D ≈ 0.204 años ≈ 74.5 días entre pedidos.",
+          "Costo anual de pedir: K·D/Q* = 50·4.90 ≈ $244.95. Costo de conservar: h·Q*/2 = 2·244.9/2 ≈ $244.95. Coinciden, como manda el óptimo.",
+          "Costo relevante total ≈ $489.90/año. El costo de compra D·c no depende de Q y no cambia el lote óptimo si el precio unitario es fijo."
+        ],
+        "pruebaEscritorio": [
+          "Comprobación: con Q=200, pedir cuesta 50·6=300 y conservar 200, total 500 > 489.90. Con Q=300, pedir 200 y conservar 300, total 500. El mínimo está entre ambos, cerca de 245."
+        ]
+      },
+      "ejercicios": [
+        {
+          "id": "scc-1013-u4-e1",
+          "titulo": "EOQ con déficit planeado",
+          "enunciado": "Con los datos del ejemplo (D=1200, K=50, h=2) ahora se permite déficit con costo p=$8 por unidad-año de faltante. Calcula Q*, inventario máximo y déficit máximo.",
+          "pista": "Q* = √(2KD/h)·√((h+p)/p); el inventario máximo es Q*·p/(h+p).",
+          "solucion": "Q* = 244.9·√(10/8) ≈ 273.9. Inventario máximo ≈ 273.9·8/10 ≈ 219.1 unidades; déficit máximo ≈ 273.9·2/10 ≈ 54.8 unidades. Permitir faltante aumenta el lote."
+        },
+        {
+          "id": "scc-1013-u4-e2",
+          "titulo": "Lote de producción",
+          "enunciado": "Se produce a P=3 600 unidades/año y se consume D=1 200/año, con K=$50 por corrida y h=$2. Calcula el lote económico de producción y el inventario máximo.",
+          "pista": "Usa Q* = √(2KD/(h(1−D/P))) y máximo Q(1−D/P).",
+          "solucion": "1−D/P = 1−1/3 = 2/3. Q* = √(60 000/(2/3)) = √90 000 = 300 unidades. Inventario máximo = 300·2/3 = 200 unidades, porque durante la corrida también se consume."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "scc-1013-u4-q1",
+          "enunciado": "En el EOQ óptimo sin déficit, ¿qué relación cumplen los costos anuales?",
+          "opciones": [
+            {
+              "texto": "El de conservar es el doble del de pedir.",
+              "correcta": false,
+              "retroalimentacion": "En el óptimo se igualan."
+            },
+            {
+              "texto": "Costo de pedir = costo de conservar.",
+              "correcta": true,
+              "retroalimentacion": "Correcto: es la condición que define Q*."
+            },
+            {
+              "texto": "Ambos valen cero.",
+              "correcta": false,
+              "retroalimentacion": "Solo si pedir y guardar fueran gratis."
+            }
+          ]
+        },
+        {
+          "id": "scc-1013-u4-q2",
+          "enunciado": "¿Cuál es un supuesto del EOQ básico?",
+          "opciones": [
+            {
+              "texto": "Demanda constante y conocida, sin faltantes.",
+              "correcta": true,
+              "retroalimentacion": "Correcto: es el modelo determinístico sin déficit."
+            },
+            {
+              "texto": "Demanda aleatoria con stock de seguridad.",
+              "correcta": false,
+              "retroalimentacion": "Eso es un modelo probabilístico, otro tema."
+            },
+            {
+              "texto": "Precio con descuentos por volumen.",
+              "correcta": false,
+              "retroalimentacion": "Los descuentos modifican el modelo básico."
+            }
+          ]
+        },
+        {
+          "id": "scc-1013-u4-q3",
+          "enunciado": "Permitir déficit planeado (con costo de faltante) hace que Q*…",
+          "opciones": [
+            {
+              "texto": "Disminuya.",
+              "correcta": false,
+              "retroalimentacion": "Al contrario: se pide más por ciclo."
+            },
+            {
+              "texto": "Aumente respecto al EOQ sin déficit.",
+              "correcta": true,
+              "retroalimentacion": "Correcto: crece por el factor √((h+p)/p) > 1."
+            },
+            {
+              "texto": "No cambie.",
+              "correcta": false,
+              "retroalimentacion": "El faltante cambia el equilibrio de costos."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "upc-stocks-eoq"
+      ],
+      "etiquetas": [
+        "oficial",
+        "propio",
+        "pendiente-revision"
+      ]
+    },
+    {
+      "id": "5",
+      "titulo": "Líneas de Espera",
+      "objetivo": "[Oficial] Utilizar los modelos de líneas de espera para identificar, representar y analizar tipos de modelos y los costos asociados (competencia del tema 5, programa pp. 9–10, resumen propio).",
+      "resumen": "[Propio] Una línea de espera se describe con tasa de llegadas λ, tasa de servicio μ por servidor, número de servidores y disciplina (p. ej. FIFO); la notación de Kendall M/M/1 indica llegadas Poisson, servicio exponencial y un servidor. El proceso de nacimiento-muerte cuenta clientes en el sistema: nacen al llegar y mueren al salir servidos. En M/M/1 con utilización ρ=λ/μ<1 hay estado estacionario: probabilidad de sistema vacío P₀=1−ρ, clientes promedio en el sistema L=λ/(μ−λ), en cola Lq=ρ²/(1−ρ), y por la ley de Little W=L/λ y Wq=Lq/λ. Si ρ≥1 la cola crece sin cota y las fórmulas estacionarias no aplican. Con varios servidores (M/M/s) la espera cae mucho, pero cada servidor cuesta; el análisis de costos compara costo de servicio contra costo de espera para elegir s. Todo supone llegadas Poisson, servicio exponencial, capacidad y población infinitas salvo que se declare otra cosa.",
+      "estado": "borrador",
+      "fuenteId": "programa-scc-1013-suryucatan",
+      "paginas": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "paginasTexto": "temario p. 6; competencia y actividades pp. 7–10",
+      "subtemas": [
+        {
+          "id": "5.1",
+          "titulo": "Definiciones, características y suposiciones"
+        },
+        {
+          "id": "5.2",
+          "titulo": "Terminología y notación"
+        },
+        {
+          "id": "5.3",
+          "titulo": "Proceso de nacimiento o muerte"
+        },
+        {
+          "id": "5.4",
+          "titulo": "Modelos Poisson"
+        },
+        {
+          "id": "5.4.1",
+          "titulo": "Un servidor"
+        },
+        {
+          "id": "5.4.2",
+          "titulo": "Multiples servidores"
+        },
+        {
+          "id": "5.5",
+          "titulo": "Análisis de costos"
+        }
+      ],
+      "aplicacion": "[Propio] En sistemas: dimensionar servidores web, hilos o agentes de soporte; con λ y μ medidos se estima espera promedio y se decide si un servidor extra se paga con la espera que ahorra.",
+      "ejemplo": {
+        "titulo": "M/M/1 con análisis de costos",
+        "etiqueta": "propio",
+        "enunciado": "Un servidor atiende peticiones que llegan como proceso Poisson con λ=8 por hora; el servicio es exponencial con μ=10 por hora, FIFO, capacidad infinita. Calcula ρ, P₀, L, Lq, W y Wq. Después compara costos: cada servidor cuesta $100/hora y la espera en el sistema cuesta $20 por cliente-hora; con 2 servidores iguales, L≈0.95 clientes.",
+        "pasos": [
+          "Utilización ρ = λ/μ = 8/10 = 0.8 < 1: hay estado estacionario.",
+          "P₀ = 1 − ρ = 0.2: el servidor está ocioso 20 % del tiempo.",
+          "L = λ/(μ−λ) = 8/2 = 4 clientes en promedio en el sistema; Lq = ρ²/(1−ρ) = 0.64/0.2 = 3.2 esperando.",
+          "Ley de Little: W = L/λ = 4/8 = 0.5 h = 30 min en el sistema; Wq = 3.2/8 = 0.4 h = 24 min en cola (30 = 24 + 6 de servicio promedio).",
+          "Costo con 1 servidor: 100 + 20·L = 100 + 80 = $180/hora. Con 2: 200 + 20·0.95 ≈ $219/hora. Con estos costos conviene 1 servidor, aunque la espera sea mayor; si la espera costara más, la decisión se invierte."
+        ],
+        "pruebaEscritorio": [
+          "Comprobación M/M/2: a=λ/μ=0.8, P₀=[1+0.8+0.8²/(2!(1−0.4))]⁻¹≈0.429 y Lq≈0.15, L=Lq+a≈0.95. La espera en cola baja a ≈1.1 min, pero el segundo servidor cuesta $100/hora extra."
+        ]
+      },
+      "ejercicios": [
+        {
+          "id": "scc-1013-u5-e1",
+          "titulo": "Otro M/M/1",
+          "enunciado": "λ=6 clientes/hora, μ=10/hora, M/M/1. Calcula ρ, L y W en minutos.",
+          "pista": "ρ=λ/μ, L=λ/(μ−λ), W=L/λ.",
+          "solucion": "ρ=0.6. L=6/4=1.5 clientes. W=1.5/6=0.25 h=15 min en el sistema."
+        },
+        {
+          "id": "scc-1013-u5-e2",
+          "titulo": "Sistema inestable",
+          "enunciado": "λ=12/hora y un servidor con μ=10/hora. ¿Aplican las fórmulas de estado estacionario? ¿Qué opciones hay?",
+          "pista": "Compara ρ con 1 antes de sustituir en cualquier fórmula.",
+          "solucion": "ρ=1.2 ≥ 1: la cola crece sin cota, no hay estado estacionario y L=λ/(μ−λ) daría un absurdo negativo. Opciones: servidor más rápido (μ>12), un segundo servidor, o reducir llegadas."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "scc-1013-u5-q1",
+          "enunciado": "En M/M/1, la condición de estabilidad es…",
+          "opciones": [
+            {
+              "texto": "λ > μ.",
+              "correcta": false,
+              "retroalimentacion": "Eso satura el sistema: la cola crece sin cota."
+            },
+            {
+              "texto": "ρ = λ/μ < 1.",
+              "correcta": true,
+              "retroalimentacion": "Correcto: el servicio debe superar en promedio a las llegadas."
+            },
+            {
+              "texto": "λ = μ exactamente.",
+              "correcta": false,
+              "retroalimentacion": "Con ρ=1 tampoco hay estado estacionario finito."
+            }
+          ]
+        },
+        {
+          "id": "scc-1013-u5-q2",
+          "enunciado": "La ley de Little relaciona…",
+          "opciones": [
+            {
+              "texto": "L = λ·W: clientes promedio, tasa de llegada y tiempo promedio en el sistema.",
+              "correcta": true,
+              "retroalimentacion": "Correcto: vale para sistemas estables en general."
+            },
+            {
+              "texto": "El costo del servidor con el de espera.",
+              "correcta": false,
+              "retroalimentacion": "Eso es el análisis de costos, no Little."
+            },
+            {
+              "texto": "ρ con el número de servidores.",
+              "correcta": false,
+              "retroalimentacion": "ρ=λ/(sμ) es utilización, otra relación."
+            }
+          ]
+        },
+        {
+          "id": "scc-1013-u5-q3",
+          "enunciado": "La notación M/M/2 significa…",
+          "opciones": [
+            {
+              "texto": "Dos colas separadas con un servidor cada una.",
+              "correcta": false,
+              "retroalimentacion": "Es una cola con dos servidores en paralelo."
+            },
+            {
+              "texto": "Llegadas Poisson, servicio exponencial y dos servidores.",
+              "correcta": true,
+              "retroalimentacion": "Correcto: las dos M son Markov (Poisson/exponencial) y 2 es s."
+            },
+            {
+              "texto": "Memoria de dos clientes como máximo.",
+              "correcta": false,
+              "retroalimentacion": "La capacidad sería el cuarto símbolo de Kendall."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "bookdown-colas"
+      ],
+      "etiquetas": [
+        "oficial",
+        "propio",
+        "pendiente-revision"
+      ]
+    }
+  ],
+  "recursos": [
+    {
+      "id": "mit-15053",
+      "url": "https://ocw.mit.edu/courses/15-053-optimization-methods-in-management-science-spring-2013/pages/lecture-notes/",
+      "titulo": "Optimization Methods in Management Science (15.053) — Lecture Notes",
+      "autor": "James Orlin y Ebrahim Nasrabadi, MIT Sloan / MIT OpenCourseWare",
+      "idioma": "en",
+      "tipo": "curso-notas-de-clase",
+      "unidadIds": [
+        "1",
+        "2",
+        "3"
+      ],
+      "seccion": "L1 introducción; L2 formulación lineal y no lineal; L3 geometría de PL; L4–L5 simplex; L15 ruta más corta; L16 flujos en redes y asignación",
+      "minuto": null,
+      "acceso": "notas abiertas sin registro observado en la página de la lista de clases",
+      "costo": "gratuito (OCW)",
+      "licencia": "Creative Commons según pie de OCW; versión exacta por confirmar en la página de licencia",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado-con-salvedad"
+    },
+    {
+      "id": "libro-udea-optimizacion",
+      "url": "https://libros.udea.edu.co/index.php/editorial_udea/catalog/book/670",
+      "titulo": "Modelado matemático para la optimización: Proceso y ejemplos",
+      "autor": "Juan Guillermo Villegas Ramírez, Pablo Andrés Maya Duque y Karin Julieth Aguilar, Editorial Universidad de Antioquia (2025)",
+      "idioma": "es",
+      "tipo": "libro-abierto",
+      "unidadIds": [
+        "1",
+        "2"
+      ],
+      "seccion": "modelación de optimización lineal (y entera) paso a paso con software libre y aplicaciones; capítulos exactos por confirmar en el PDF",
+      "minuto": null,
+      "acceso": "página del libro abierta; el sitio declara acceso abierto",
+      "costo": "gratuito según acceso abierto declarado",
+      "licencia": "CC BY-NC-SA según pie del sitio editorial; confirmar en la página legal del libro",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado-con-salvedad"
+    },
+    {
+      "id": "geogebra-pl-ejercicios",
+      "url": "https://www.geogebra.org/m/bWk84gFJ",
+      "titulo": "3.- Programación lineal: ejercicios",
+      "autor": "Pilar (autora del material en GeoGebra; apellido no consta en la página)",
+      "idioma": "es",
+      "tipo": "practica-interactiva",
+      "unidadIds": [
+        "1"
+      ],
+      "seccion": "método gráfico: región factible, vértices y evaluación de la función objetivo, con dos ejercicios",
+      "minuto": null,
+      "acceso": "material abierto sin registro observado; guardar progreso puede exigir cuenta",
+      "costo": "gratuito en el destino comprobado; GeoGebra declara uso no comercial gratuito en su licencia general",
+      "licencia": "licencia del material no constatada en la página",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado-con-salvedad"
+    },
+    {
+      "id": "uvq-programacion-lineal",
+      "url": "https://static.uvq.edu.ar/mdm/matematica/unidad-6.html",
+      "titulo": "Matemáticas — Unidad 6: Programación lineal",
+      "autor": "Universidad Nacional de Quilmes, Dirección de Materiales Didácticos",
+      "idioma": "es",
+      "tipo": "lectura-curso",
+      "unidadIds": [
+        "1"
+      ],
+      "seccion": "6.1 formulación de modelos; región factible y solución en la periferia/vértices",
+      "minuto": null,
+      "acceso": "página abierta sin registro observado",
+      "costo": "gratuito en el destino comprobado",
+      "licencia": "no constatada en la página revisada",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado-con-salvedad"
+    },
+    {
+      "id": "libretexts-simplex",
+      "url": "https://math.libretexts.org/Courses/Highline_College/Math_111:_College_Algebra/03:_Linear_Programming/3.04:_Simplex_Method",
+      "titulo": "3.4: Simplex Method (College Algebra, Highline College)",
+      "autor": "LibreTexts (material de curso; autor por sección no constatado aquí)",
+      "idioma": "en",
+      "tipo": "libro-abierto-seccion",
+      "unidadIds": [
+        "1"
+      ],
+      "seccion": "3.4 método simplex: forma estándar de maximización, tabla inicial y pivoteo",
+      "minuto": null,
+      "acceso": "sección abierta sin registro observado",
+      "costo": "gratuito",
+      "licencia": "licencia por sección no constatada en esta comprobación",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado-con-salvedad"
+    },
+    {
+      "id": "upct-optimizacion-no-lineal",
+      "url": "https://www.dmae.upct.es/~jose/mastering/optimizacion.pdf",
+      "titulo": "Apuntes de Optimización no lineal",
+      "autor": "José S. Cánovas, Universidad Politécnica de Cartagena (2019)",
+      "idioma": "es",
+      "tipo": "apuntes-universitarios",
+      "unidadIds": [
+        "3"
+      ],
+      "seccion": "cap. 1: introducción, máximos y mínimos con y sin restricciones",
+      "minuto": null,
+      "acceso": "PDF abierto en la página del autor, sin registro observado",
+      "costo": "gratuito en el destino comprobado",
+      "licencia": "no constatada en el documento revisado",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado-con-salvedad"
+    },
+    {
+      "id": "upc-stocks-eoq",
+      "url": "https://upcommons.upc.edu/bitstream/handle/2117/191433/tr_do2016_stocks_i-5712.pdf?sequence=9&isAllowed=y",
+      "titulo": "Dirección de Operaciones: Stocks I (modelo EOQ y variantes)",
+      "autor": "Joaquín Bautista y Rocío Alfaro, Universitat Politècnica de Catalunya (2016)",
+      "idioma": "es",
+      "tipo": "material-universitario",
+      "unidadIds": [
+        "4"
+      ],
+      "seccion": "modelo EOQ, tasa de producción finita, demanda diferida (déficit) y ejemplos de cada variante",
+      "minuto": null,
+      "acceso": "PDF abierto en el repositorio UPCommons sin registro observado",
+      "costo": "gratuito en el destino comprobado",
+      "licencia": "licencia del ítem no constatada en esta comprobación",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado-con-salvedad"
+    },
+    {
+      "id": "bookdown-colas",
+      "url": "https://bookdown.org/content/944ffa0f-050e-47cb-afaa-4dff15a9ed00/COLASC.html",
+      "titulo": "Simulación de Procesos y Sistemas — 5.3 Colas con un único servidor",
+      "autor": "autor no constatado en la página revisada (libro en Bookdown)",
+      "idioma": "es",
+      "tipo": "libro-abierto-seccion",
+      "unidadIds": [
+        "5"
+      ],
+      "seccion": "5.3 M/M/1: proceso de nacimiento-muerte, P₀, L, Lq y ley de Little",
+      "minuto": null,
+      "acceso": "capítulo abierto sin registro observado",
+      "costo": "gratuito en el destino comprobado",
+      "licencia": "no constatada en la página revisada",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado-con-salvedad"
+    }
+  ],
+  "herramienta": {
+    "titulo": "Graficador de región factible y vértices",
+    "estado": "borrador",
+    "ejemploPrecargado": "Maximizar Z=3x+2y con x+y≤4, 2x+y≤5, x,y≥0: vértices (0,0), (2.5,0), (1,3), (0,4) evaluados en tabla, óptimo único (1,3) con Z=9; detecta infactible, no acotado y óptimos múltiples, con errores conservando la última salida válida.",
+    "estadoOriginal": "especificada-sin-implementar"
+  }
+}
