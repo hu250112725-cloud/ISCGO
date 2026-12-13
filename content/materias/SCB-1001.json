@@ -1,0 +1,1136 @@
+{
+  "clave": "SCB-1001",
+  "nombre": "Administración de Base de Datos",
+  "semestre": 6,
+  "creditos": 5,
+  "satca": "1-4-5",
+  "estado": "borrador",
+  "competencias": [
+    "[Oficial] Instala, configura y administra un gestor de base de datos para el manejo de la información de una organización, optimizando la infraestructura computacional existente (§4, p. 4).",
+    "Unidad 1: comprende las actividades de la administración de bases de datos e identifica funciones del DBA y características de los SGBD (§7, p. 6).",
+    "Unidad 2: comprende la arquitectura del manejador e instala y configura un SGBD cumpliendo requisitos recomendados (§7, pp. 6–7).",
+    "Unidad 3: configura y administra el espacio en disco y memoria del servidor según la infraestructura existente (§7, p. 7).",
+    "Unidad 4: identifica en los archivos log el funcionamiento del SGBD, manipula modos de operación y organiza índices con reorganización periódica (§7, pp. 7–8).",
+    "Unidad 5: implementa los mecanismos técnicos de seguridad para salvaguardar la información en la organización (§7, p. 8).",
+    "Unidad 6: implementa la auditoría de base de datos y el monitoreo del rendimiento de un SGBD (§7, p. 9)."
+  ],
+  "previos": [
+    "Crea y gestiona bases de datos considerando concurrencia e interoperabilidad de los datos (§5, p. 4).",
+    "Diseña y elabora un proyecto de cableado estructurado aplicando normas y estándares vigentes (§5, p. 4).",
+    "Realiza el análisis de un proyecto de software a partir del modelo de negocios de la organización (§5, p. 4).",
+    "Aplica los paradigmas de diseño de los sistemas operativos actuales y emergentes (§5, p. 4). El programa no nombra asignaturas prerrequisito; no se infieren de la posición [Propio]."
+  ],
+  "pendientes": [
+    "Revisión cruzada de Dot; ninguna unidad revisada. Tratamiento del 3.4 duplicado (identificadores 3.4-espacios/3.4-roles) a confirmar con Dot.",
+    "Referencia inicial de Iztapalapa redirige a portada el 2026-12-12; contrastar si republica el PDF.",
+    "Sin programa localizado en tsj.mx ni en dominios TecMM; sin versión posterior a mayo 2016 localizada.",
+    "Revalidar enlaces antes del PR y publicar el comentario en cola cuando Juan despierte y apruebe.",
+    "Carencias de recursos: curso universitario en español con certificado gratuito no acreditado (IBM/Coursera excluido sin verificar auditoría); documentación oficial PostgreSQL/MySQL en español no localizada; libro abierto operativo reciente en español no acreditado (UOC 2012 conceptual); práctica de administración en navegador sin instalar no localizada; laboratorio Docker de replicación no ejecutado; índices/optimización (4.3) y auditoría (6.2) sin recurso específico en español localizado; autoría/licencia del curso ASGBD y licencia del manual MySQL por cerrar; minuto: null sin minutos verificados."
+  ],
+  "alias": [
+    "Administración de Bases de Datos"
+  ],
+  "fuentes": [
+    {
+      "id": "programa-tlahuac",
+      "url": "https://tlahuac.tecnm.mx/PDFs/sistemascompetencias/Administracion%20deBase%20de%20Datos.pdf",
+      "institucion": "TecNM — programa nacional alojado por el Instituto Tecnológico de Tláhuac",
+      "version": "©TecNM mayo 2016",
+      "paginas": [
+        1,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "paginasTexto": "11 pp.; datos §1 p. 1, competencia §4 y previas §5 p. 4, temario §6 p. 5, competencias §7 pp. 6–9, prácticas/proyecto/evaluación pp. 10, fuentes §11 p. 11",
+      "consulta": "2026-12-12",
+      "tipo": "programa oficial",
+      "estadoVerificacion": "verificada dentro del PDF: SCB-1001, SATCA 1-4-5, 5 créditos, ISC; semestre 6 según MALLA/índice de Tepic"
+    },
+    {
+      "id": "programa-tepic",
+      "url": "https://st03.tepic.tecnm.mx/files/asignaturas/SCB-1001_Administracion_de_Base_de_Datos.pdf",
+      "institucion": "TecNM — Instituto Tecnológico de Tepic (índice ISIC-2010-224)",
+      "version": "©TecNM mayo 2016",
+      "paginas": [],
+      "paginasTexto": "mismo programa y temario que la copia de Tláhuac",
+      "consulta": "2026-12-12",
+      "tipo": "programa oficial (corroboración)",
+      "estadoVerificacion": "corroboración idéntica enlazada desde el índice oficial de Tepic (fila 33: HT 1, HP 4, 5 créd., sem. 6)"
+    },
+    {
+      "id": "referencia-iztapalapa",
+      "url": "https://www.iztapalapa.tecnm.mx/Carreras/ISC/PDFS-ISC/SCB-1001-Administracion%20de%20Base%20de%20Datos.pdf",
+      "institucion": "TecNM — Instituto Tecnológico de Iztapalapa",
+      "version": "no verificada",
+      "paginas": [],
+      "paginasTexto": "sin páginas: redirige a la portada",
+      "consulta": "2026-12-12",
+      "tipo": "referencia inicial de MALLA.md",
+      "estadoVerificacion": "no utilizable el 2026-12-12: redirige a la portada del campus, no al programa; no se afirma su contenido"
+    }
+  ],
+  "unidades": [
+    {
+      "id": "1",
+      "titulo": "Perspectiva de la administración de base de datos",
+      "objetivo": "[Oficial] Comprende las actividades de la administración de bases de datos, identifica las funciones del DBA y las características de los diferentes SGBD con el fin de dimensionar su importancia en las organizaciones (§7, p. 6).",
+      "resumen": "[Propio] El DBA no es «el que hace consultas»: es responsable de que la información esté disponible, íntegra y segura. Sus frentes son instalación y configuración, espacio, usuarios y permisos, respaldo y recuperación probados, monitoreo y ajuste. Elegir un SGBD es una decisión de operación, no solo de sintaxis SQL: importan el modelo de datos, la concurrencia esperada, respaldo/recuperación, seguridad y roles, costo total (licencia, soporte, hardware, personal), conocimiento del equipo y salida futura (migración). Las «nuevas tecnologías» (nube administrada, réplicas de lectura, bases distribuidas o NoSQL) se evalúan con los mismos criterios, no por moda.",
+      "estado": "borrador",
+      "fuenteId": "programa-tlahuac",
+      "paginas": [
+        5,
+        6,
+        7
+      ],
+      "paginasTexto": "§6 p. 5; §7 p. 6",
+      "subtemas": [
+        {
+          "id": "1.1",
+          "titulo": "Administrador de Base de Datos (DBA)"
+        },
+        {
+          "id": "1.2",
+          "titulo": "Análisis de los manejadores de bases de datos"
+        },
+        {
+          "id": "1.3",
+          "titulo": "Consideraciones para elegir un SGBD"
+        },
+        {
+          "id": "1.4",
+          "titulo": "Nuevas tecnologías y aplicaciones de los sistemas de bases de datos"
+        }
+      ],
+      "aplicacion": "[Propio] Una tienda que crece de 1 a 20 sucursales no cambia de SGBD porque «ya no le gusta»: lo cambia cuando la concurrencia, el respaldo o los permisos del actual ya no cumplen, y el costo de migrar se compara contra el costo de seguir. Documentar criterios y pesos antes de comparar evita elegir por costumbre.",
+      "ejemplo": {
+        "titulo": "Elegir un SGBD con matriz ponderada y análisis de sensibilidad",
+        "etiqueta": "propio",
+        "enunciado": "Organización ficticia compara tres opciones genéricas (A relacional abierto, B relacional comercial, C embebido) con notas 1–5 y pesos: costo total 0.30, respaldo/recuperación 0.25, seguridad/roles 0.20, soporte/comunidad 0.15, conocimiento del equipo 0.10. Notas: A=(5,4,4,5,3), B=(2,5,5,4,4), C=(5,3,2,4,5). ¿Cuál gana y qué tan firme es la decisión?",
+        "pasos": [
+          "Verifica que los pesos sumen 1: 0.30+0.25+0.20+0.15+0.10 = 1.00.",
+          "A: 5(0.30)+4(0.25)+4(0.20)+5(0.15)+3(0.10) = 1.50+1.00+0.80+0.75+0.30 = 4.35.",
+          "B: 2(0.30)+5(0.25)+5(0.20)+4(0.15)+4(0.10) = 0.60+1.25+1.00+0.60+0.40 = 3.85. C: 1.50+0.75+0.40+0.60+0.50 = 3.75. Gana A.",
+          "Sensibilidad: si respaldo/recuperación pesa 0.45 y costo 0.10 (resto igual), A=4.15, B=4.45, C=3.35: gana B. La decisión depende de cuánto vale no perder datos frente a ahorrar licencia; eso se acuerda con la organización, no lo decide la tabla sola."
+        ],
+        "pruebaEscritorio": [
+          "Recomputado: A=4.35, B=3.85, C=3.75 con los pesos originales; con costo 0.10 y respaldo 0.45, A=4.15, B=4.45, C=3.35. Opciones y notas son ficticias; ningún producto real fue evaluado."
+        ]
+      },
+      "ejercicios": [
+        {
+          "id": "u1e1",
+          "titulo": "Funciones del DBA",
+          "enunciado": "Clasifica estas tareas ficticias como DBA, desarrollo o ambas: (a) crear el reporte de ventas del mes, (b) programar respaldos y probar una restauración, (c) crear un índice para una consulta lenta, (d) diseñar la pantalla de captura.",
+          "pista": "Pregunta quién responde si el dato se pierde o la consulta tarda en producción.",
+          "solucion": "(a) Desarrollo/analítica: usa los datos. (b) DBA: disponibilidad y recuperación son su responsabilidad. (c) Ambas: desarrollo detecta la consulta, DBA decide y mantiene el índice en producción. (d) Desarrollo. La frontera práctica: el DBA responde por el servicio de datos, no por cada pantalla."
+        },
+        {
+          "id": "u1e2",
+          "titulo": "Criterio que falta",
+          "enunciado": "Un equipo ficticio elige SGBD solo por «es el que conocemos y la licencia es gratis». Nombra tres criterios de operación que faltan y una pregunta para cada uno.",
+          "pista": "Piensa en el día de la falla, no en el día de la instalación.",
+          "solucion": "Ejemplos válidos: respaldo/recuperación (¿en cuánto tiempo restauramos y cuánto dato perdemos?), seguridad/roles (¿podemos dar acceso de solo lectura por área?), concurrencia/escala (¿cuántos usuarios simultáneos y qué pasa al duplicarse?), costo total (¿soporte y hardware cuánto cuestan al año?), migración de salida (¿podemos exportar todo en formato abierto?). Conocer el producto cuenta, pero como un criterio más."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "u1p1",
+          "enunciado": "¿Cuál es la responsabilidad central del DBA?",
+          "opciones": [
+            {
+              "texto": "Escribir todas las consultas de la organización",
+              "correcta": false,
+              "retroalimentacion": "Las consultas las escribe quien desarrolla o analiza; el DBA cuida el servicio que las atiende."
+            },
+            {
+              "texto": "Que la información esté disponible, íntegra y segura",
+              "correcta": true,
+              "retroalimentacion": "Instalación, espacio, permisos, respaldo probado y monitoreo apuntan a eso."
+            },
+            {
+              "texto": "Diseñar las pantallas del sistema",
+              "correcta": false,
+              "retroalimentacion": "Eso es desarrollo de aplicaciones, no administración de la base."
+            }
+          ]
+        },
+        {
+          "id": "u1p2",
+          "enunciado": "En una matriz ponderada, si al cambiar un peso razonable cambia el ganador…",
+          "opciones": [
+            {
+              "texto": "La matriz está mal y hay que tirarla",
+              "correcta": false,
+              "retroalimentacion": "Al contrario: reveló que la decisión depende de una prioridad que hay que acordar."
+            },
+            {
+              "texto": "La decisión es sensible a ese criterio y conviene acordar su peso con la organización",
+              "correcta": true,
+              "retroalimentacion": "El análisis de sensibilidad muestra dónde está la discusión real."
+            },
+            {
+              "texto": "Se elige el de licencia más barata siempre",
+              "correcta": false,
+              "retroalimentacion": "El costo es un criterio, no el único; perder datos también cuesta."
+            }
+          ]
+        },
+        {
+          "id": "u1p3",
+          "enunciado": "«La licencia es gratis» significa que el costo total es cero.",
+          "opciones": [
+            {
+              "texto": "Verdadero, no se paga nada más",
+              "correcta": false,
+              "retroalimentacion": "Faltan hardware, soporte, personal, capacitación y costo de una falla."
+            },
+            {
+              "texto": "Falso: hay costo total de operación aunque la licencia sea cero",
+              "correcta": true,
+              "retroalimentacion": "Por eso el criterio correcto es costo total, no precio de licencia."
+            },
+            {
+              "texto": "Solo si es software embebido",
+              "correcta": false,
+              "retroalimentacion": "También el embebido cuesta en operación, respaldo y migración futura."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "uoc-datos"
+      ]
+    },
+    {
+      "id": "2",
+      "titulo": "Arquitectura e instalación del SGBD",
+      "objetivo": "[Oficial] Comprende los componentes de la Arquitectura del Manejador de Base de Datos con el fin de identificar las funciones de cada uno; instala y configura un SGBD cumpliendo con los requisitos recomendados para su funcionamiento (§7, pp. 6–7).",
+      "resumen": "[Propio] Conviene separar tres planos: la instancia (procesos e hilos y memoria que atienden sesiones), la base física (archivos de datos, registro de transacciones/log, archivos de control y configuración) y el entorno (sistema operativo, variables de ambiente, permisos, red y puertos). Instalar no es solo «siguiente, siguiente»: se verifican requerimientos, se define dónde viven datos y respaldos, se configura memoria y concurrencia según la infraestructura, se crean cuentas administrativas con mínimo privilegio y se prueba alta, baja y rearranque. En SQLite, embebido y sin servidor, no hay instancia ni sesiones de red: la «configuración» son PRAGMA por conexión y el archivo de la base; la diferencia de dialecto se declara en cada ejemplo.",
+      "estado": "borrador",
+      "fuenteId": "programa-tlahuac",
+      "paginas": [
+        5,
+        6,
+        7
+      ],
+      "paginasTexto": "§6 p. 5; §7 pp. 6–7",
+      "subtemas": [
+        {
+          "id": "2.1",
+          "titulo": "Estructura de memoria y procesos de la instancia"
+        },
+        {
+          "id": "2.2",
+          "titulo": "Estructura física de la base de datos"
+        },
+        {
+          "id": "2.3",
+          "titulo": "Requerimientos para instalación"
+        },
+        {
+          "id": "2.4",
+          "titulo": "Instalación del SGBD en modo transaccional"
+        },
+        {
+          "id": "2.5",
+          "titulo": "Variables de Ambiente y archivos importantes para instalación"
+        },
+        {
+          "id": "2.6",
+          "titulo": "Procedimiento general de instalación"
+        },
+        {
+          "id": "2.7",
+          "titulo": "Procedimiento para configuración de un SGBD"
+        },
+        {
+          "id": "2.8",
+          "titulo": "Comandos generales de alta y baja del SGBD"
+        }
+      ],
+      "aplicacion": "[Propio] Si un sistema «no arranca» tras reiniciar el servidor, el DBA revisa en orden: servicio/instancia arriba, archivos de datos y log accesibles con permisos correctos, variables de ambiente y puerto libres. Tener ese mapa evita reinstalar a ciegas y perder la configuración buena.",
+      "ejemplo": {
+        "titulo": "Configurar una base SQLite desechable y verificar su estado",
+        "etiqueta": "propio",
+        "enunciado": "En SQLite local desechable (sin servidor ni credenciales), crea una base ficticia de tienda y configúrala: modo WAL, claves foráneas activas, caché de ~2 MB y versión de esquema 3. Verifica cada ajuste leyéndolo de vuelta. Declara qué no existe en SQLite frente a un SGBD servidor.",
+        "pasos": [
+          "PRAGMA journal_mode=WAL; devuelve 'wal': el registro de escritura anticipada va a un archivo -wal separado, lo que permite lectores mientras se escribe.",
+          "PRAGMA foreign_keys=ON; es por conexión en SQLite: hay que activarlo en cada sesión, a diferencia de un servidor donde la integridad referencial no se apaga por sesión.",
+          "PRAGMA cache_size=-2000; reserva unos 2000 KiB de caché de páginas (valor negativo = KiB). PRAGMA user_version=3; marca la versión del esquema para migraciones futuras.",
+          "Verificación: PRAGMA integrity_check devuelve 'ok' y PRAGMA page_count/page_size describen el archivo físico. No hay instancia, puerto ni alta/baja de servicio: abrir el archivo es «arrancar» y cerrar la conexión es «bajar»."
+        ],
+        "pruebaEscritorio": [
+          "Ejecutado en SQLite 3.45.1 local: journal_mode='wal', integrity_check='ok', page_size=4096. Sin tocar bases reales ni credenciales."
+        ]
+      },
+      "ejercicios": [
+        {
+          "id": "u2e1",
+          "titulo": "Instancia contra base física",
+          "enunciado": "Un servidor ficticio se reinicia y el SGBD no levanta, pero los archivos de datos están intactos. ¿El problema es de instancia o de base física? ¿Qué revisas primero?",
+          "pista": "La instancia es procesos/memoria; la base física son archivos.",
+          "solucion": "De instancia/entorno: servicio detenido, variable de ambiente perdida, puerto ocupado o permisos de la cuenta del servicio. Primero se revisa el log de arranque del SGBD y el estado del servicio; los datos intactos indican que no hay que restaurar nada, hay que levantar la instancia correctamente."
+        },
+        {
+          "id": "u2e2",
+          "titulo": "Requerimientos antes de instalar",
+          "enunciado": "Lista cinco verificaciones previas a instalar un SGBD servidor ficticio en producción y di qué pasa si omites cada una.",
+          "pista": "Piensa en disco, memoria, red, cuentas y respaldo.",
+          "solucion": "Ejemplos: espacio en disco para datos+log+respaldos (si falta, la base se detiene al crecer); memoria para la caché sin ahogar al SO; puerto y reglas de red (sin eso nadie se conecta, o se conecta quien no debe); cuenta de servicio con mínimo privilegio (con administrador total, un error o ataque tiene todo el servidor); destino y prueba de respaldo desde el día uno (sin eso, la primera falla es pérdida)."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "u2p1",
+          "enunciado": "La «instancia» de un SGBD servidor es…",
+          "opciones": [
+            {
+              "texto": "El archivo donde viven las tablas",
+              "correcta": false,
+              "retroalimentacion": "Eso es la estructura física; la instancia es lo que corre."
+            },
+            {
+              "texto": "Los procesos e hilos y la memoria que atienden las sesiones",
+              "correcta": true,
+              "retroalimentacion": "Por eso puede haber instancia caída con archivos intactos."
+            },
+            {
+              "texto": "La copia de respaldo más reciente",
+              "correcta": false,
+              "retroalimentacion": "El respaldo es otro archivo/conjunto, no la instancia."
+            }
+          ]
+        },
+        {
+          "id": "u2p2",
+          "enunciado": "En SQLite, PRAGMA foreign_keys=ON…",
+          "opciones": [
+            {
+              "texto": "Queda guardado en el archivo para siempre",
+              "correcta": false,
+              "retroalimentacion": "Es ajuste por conexión; cada sesión nueva debe activarlo."
+            },
+            {
+              "texto": "Debe activarse en cada conexión",
+              "correcta": true,
+              "retroalimentacion": "Diferencia de dialecto declarada frente a un SGBD servidor."
+            },
+            {
+              "texto": "Crea las claves foráneas automáticamente",
+              "correcta": false,
+              "retroalimentacion": "Solo hace cumplir las REFERENCES ya declaradas en el esquema."
+            }
+          ]
+        },
+        {
+          "id": "u2p3",
+          "enunciado": "Antes de dar de baja un SGBD en producción conviene…",
+          "opciones": [
+            {
+              "texto": "Borrar el archivo de log para que arranque limpio",
+              "correcta": false,
+              "retroalimentacion": "El log puede ser necesario para recuperar transacciones; borrarlo es perder datos."
+            },
+            {
+              "texto": "Avisar, cerrar sesiones y verificar que el apagado sea ordenado",
+              "correcta": true,
+              "retroalimentacion": "Alta y baja controladas evitan recuperación innecesaria y pérdida."
+            },
+            {
+              "texto": "Desconectar el servidor de la corriente",
+              "correcta": false,
+              "retroalimentacion": "Un corte abrupto fuerza recuperación y puede corromper si algo falla."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "asgbd-instalacion",
+        "playcode-sql"
+      ]
+    },
+    {
+      "id": "3",
+      "titulo": "Configuración y administración del espacio en disco",
+      "objetivo": "[Oficial] Configura y administra el espacio en disco y memoria del servidor para que el funcionamiento del SGBD sea congruente con la infraestructura existente (§7, p. 7). La numeración impresa duplica 3.4 (espacios para objetos y roles); se conserva tal cual con identificadores estables distintos [Propio].",
+      "resumen": "[Propio] El espacio se administra en capas: disco del servidor, espacio asignado a cada base, espacios para objetos (tablas e índices) y cuotas por usuario para que nadie llene el disco de todos. Borrar filas no siempre devuelve espacio al sistema operativo: quedan páginas libres dentro del archivo que se reutilizan o se recuperan reorganizando (VACUUM en SQLite, shrink/rebuild según el motor), operación que se planea porque bloquea y tarda. Los roles agrupan permisos: se concede al rol (lector, capturista, DBA) y las personas heredan, en vez de dar permisos sueltos cuenta por cuenta. SQLite no tiene cuotas ni roles de servidor; se simulan y se declara la diferencia.",
+      "estado": "borrador",
+      "fuenteId": "programa-tlahuac",
+      "paginas": [
+        5,
+        6,
+        7
+      ],
+      "paginasTexto": "§6 p. 5; §7 p. 7",
+      "subtemas": [
+        {
+          "id": "3.1",
+          "titulo": "Definición de espacio de almacenamiento"
+        },
+        {
+          "id": "3.2",
+          "titulo": "Definición y creación del espacio asignado para cada base de datos"
+        },
+        {
+          "id": "3.3",
+          "titulo": "Asignación de cuotas de espacio para usuarios"
+        },
+        {
+          "id": "3.4-espacios",
+          "titulo": "3.4 Espacios para objetos de la base de datos"
+        },
+        {
+          "id": "3.4-roles",
+          "titulo": "3.4 Roles"
+        }
+      ],
+      "aplicacion": "[Propio] Un reporte que guarda archivos temporales sin cuota puede llenar el disco y tumbar la base de ventas que comparte servidor. Cuotas, alertas de crecimiento y revisión de objetos grandes son la diferencia entre «se cayó todo» y «se llenó el espacio de reportes».",
+      "ejemplo": {
+        "titulo": "Medir páginas, borrar filas y recuperar espacio con VACUUM",
+        "etiqueta": "propio",
+        "enunciado": "Base SQLite desechable con clientes (3 filas) y pedidos (300 filas ficticias) e índice por cliente. Mide el tamaño en páginas, borra los pedidos con id>200 y observa el espacio libre interno; después reorganiza con VACUUM y vuelve a medir.",
+        "pasos": [
+          "PRAGMA page_size = 4096 bytes; PRAGMA page_count = 6 páginas (24 KiB) con 300 pedidos e índice; freelist_count = 0.",
+          "DELETE FROM pedidos WHERE id>200; quedan 200 filas, pero page_count sigue en 6 y freelist_count sube a 2: el espacio quedó libre dentro del archivo, no devuelto al sistema operativo.",
+          "VACUUM; reconstruye el archivo: page_count baja a 4 y freelist_count a 0, con las mismas 200 filas. Es la reorganización: recupera espacio, pero reescribe todo y debe planearse.",
+          "En un SGBD servidor el equivalente se hace por espacio de objetos/tablespace y con cuotas por usuario; SQLite no tiene cuotas ni roles, así que aquí solo se mide el archivo."
+        ],
+        "pruebaEscritorio": [
+          "Ejecutado en SQLite 3.45.1: page_count 6→6 tras borrar (freelist 0→2) y 6→4 tras VACUUM (freelist 0), 200 filas conservadas."
+        ]
+      },
+      "ejercicios": [
+        {
+          "id": "u3e1",
+          "titulo": "Cuota que protege",
+          "enunciado": "Tres áreas ficticias comparten servidor: ventas (crítica), reportes y pruebas. Propón cuotas y una alerta, justificando con qué pasa si reportes crece sin límite.",
+          "pista": "La cuota no es castigo: es aislamiento de fallas.",
+          "solucion": "Ejemplo: ventas sin cuota dura pero con alerta al 80 % del disco; reportes con cuota del 20 % y pruebas del 10 %, dejando margen libre. Si reportes llena su cuota, fallan los reportes, no ventas. La alerta avisa antes de que el disco total se acabe y permite decidir: ampliar, archivar o borrar temporales."
+        },
+        {
+          "id": "u3e2",
+          "titulo": "Roles en vez de permisos sueltos",
+          "enunciado": "Diseña roles ficticios para una tienda: cajero, supervisor y DBA. Di qué puede hacer cada uno y por qué no dar a todos permiso total «para que no batallen».",
+          "pista": "Mínimo privilegio: cada quien solo lo que su trabajo exige.",
+          "solucion": "Cajero: INSERT/SELECT en ventas, sin DELETE ni cambios de esquema. Supervisor: además UPDATE de correcciones y SELECT de reportes. DBA: administración completa, usada solo para administrar, no para operar diario. Con permiso total para todos, un error o una cuenta comprometida puede borrar o exponer todo; con roles, el daño posible se acota y auditar es más fácil."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "u3p1",
+          "enunciado": "Al borrar muchas filas, el archivo de la base…",
+          "opciones": [
+            {
+              "texto": "Siempre se encoge de inmediato",
+              "correcta": false,
+              "retroalimentacion": "Suele quedar espacio libre interno reutilizable."
+            },
+            {
+              "texto": "Puede conservar páginas libres internas hasta reorganizar",
+              "correcta": true,
+              "retroalimentacion": "freelist sube; VACUUM/reorganización devuelve el espacio."
+            },
+            {
+              "texto": "Se corrompe si no se respalda antes",
+              "correcta": false,
+              "retroalimentacion": "Borrar filas es operación normal; el respaldo es por seguridad, no por esto."
+            }
+          ]
+        },
+        {
+          "id": "u3p2",
+          "enunciado": "¿Para qué sirve una cuota de espacio por usuario?",
+          "opciones": [
+            {
+              "texto": "Para cobrarle a cada usuario",
+              "correcta": false,
+              "retroalimentacion": "Puede usarse en costos internos, pero su fin técnico es otro."
+            },
+            {
+              "texto": "Para que un usuario o área no llene el disco y tumbe a los demás",
+              "correcta": true,
+              "retroalimentacion": "Aísla la falla: se llena su cuota, no todo el servidor."
+            },
+            {
+              "texto": "Para que las consultas sean más rápidas",
+              "correcta": false,
+              "retroalimentacion": "La velocidad depende de índices y memoria, no de la cuota."
+            }
+          ]
+        },
+        {
+          "id": "u3p3",
+          "enunciado": "Conceder permisos a roles en vez de a cada cuenta…",
+          "opciones": [
+            {
+              "texto": "Es más inseguro porque se comparte",
+              "correcta": false,
+              "retroalimentacion": "El rol agrupa permisos; cada persona sigue con su cuenta y su auditoría."
+            },
+            {
+              "texto": "Simplifica administrar y aplica mínimo privilegio por función",
+              "correcta": true,
+              "retroalimentacion": "Cambiar el rol actualiza a todos sus miembros de una vez."
+            },
+            {
+              "texto": "Elimina la necesidad de contraseñas",
+              "correcta": false,
+              "retroalimentacion": "La autenticación sigue siendo por cuenta; el rol es autorización."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "asgbd-administracion",
+        "asgbd-usuarios",
+        "pg-roles"
+      ]
+    },
+    {
+      "id": "4",
+      "titulo": "Operación y Mantenimiento",
+      "objetivo": "[Oficial] Identifica en los archivos log el funcionamiento del SGBD para prevenir problemas; manipula los modos de operación para optimizar el funcionamiento; organiza los índices y planea su reorganización periódica para el acceso eficiente de datos (§7, pp. 7–8).",
+      "resumen": "[Propio] Operar es vigilar y mantener: los archivos log cuentan qué hizo la instancia, qué falló y qué se recuperó; leerlos antes de que el usuario reporte es prevención. Los modos de operación (alta/normal, baja controlada y recovery/recuperación tras falla) se activan con comandos del motor y se practican, no se improvisan en la emergencia. Los índices aceleran búsquedas a cambio de espacio y costo al escribir; con el tiempo se fragmentan y se reorganizan o reconstruyen, y las estadísticas se actualizan para que el optimizador elija bien. En SQLite: log WAL y checkpoint, EXPLAIN QUERY PLAN para ver SCAN contra SEARCH, ANALYZE y REINDEX.",
+      "estado": "borrador",
+      "fuenteId": "programa-tlahuac",
+      "paginas": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "paginasTexto": "§6 p. 5; §7 pp. 7–8",
+      "subtemas": [
+        {
+          "id": "4.1",
+          "titulo": "Archivos log del SGBD"
+        },
+        {
+          "id": "4.2",
+          "titulo": "Definición de los modos de operación de un SGBD (alta, baja, recovery) y comandos de activación"
+        },
+        {
+          "id": "4.3",
+          "titulo": "Índices, reorganización y reconstrucción"
+        }
+      ],
+      "aplicacion": "[Propio] Una consulta de «pedidos del cliente» que pasa de milisegundos a segundos cuando la tabla crece suele ser un SCAN sin índice o estadísticas viejas, no «la red». El plan de ejecución lo demuestra en una línea y el índice correcto lo resuelve sin tocar la aplicación.",
+      "ejemplo": {
+        "titulo": "Del SCAN al SEARCH: índice, plan de ejecución y estadísticas",
+        "etiqueta": "propio",
+        "enunciado": "Con los 300 pedidos ficticios del ejemplo de espacio, busca los pedidos del cliente 2 sin índice y con índice, comparando el plan de ejecución. Actualiza estadísticas con ANALYZE.",
+        "pasos": [
+          "Sin índice: EXPLAIN QUERY PLAN SELECT * FROM pedidos WHERE cliente_id=2; devuelve «SCAN pedidos»: recorre las 300 filas para quedarse con 100.",
+          "CREATE INDEX idx_pedidos_cliente ON pedidos(cliente_id); el plan cambia a «SEARCH pedidos USING INDEX idx_pedidos_cliente (cliente_id=?)»: va directo a las filas del cliente.",
+          "ANALYZE; guarda estadísticas de distribución para que el optimizador estime costos; en motores servidor el equivalente se programa periódicamente.",
+          "Costo declarado: el índice ocupa su propia página (4096 bytes según dbstat) y cada INSERT/UPDATE lo mantiene; se crea donde la lectura frecuente lo paga, no en todas las columnas."
+        ],
+        "pruebaEscritorio": [
+          "Ejecutado en SQLite 3.45.1: SCAN sin índice, SEARCH USING INDEX con índice, 100 filas del cliente 2, índice de 4096 bytes en dbstat."
+        ]
+      },
+      "ejercicios": [
+        {
+          "id": "u4e1",
+          "titulo": "Leer el log antes de la queja",
+          "enunciado": "El log ficticio muestra cada noche «checkpoint tardó 40 s» y disco al 92 %. ¿Qué problema se anuncia y qué harías antes de que truene?",
+          "pista": "El log avisa tendencias, no solo errores.",
+          "solucion": "Se anuncia presión de disco y de escritura: el checkpoint tarda porque hay mucho que volcar y poco espacio. Antes de que truene: revisar crecimiento por objeto, archivar o ampliar disco, revisar si el respaldo compite en ese horario y poner alerta de espacio. Esperar a que el disco llegue a 100 % convierte mantenimiento en emergencia."
+        },
+        {
+          "id": "u4e2",
+          "titulo": "Índice que no conviene",
+          "enunciado": "Una tabla ficticia de catálogo con 12 filas se consulta por nombre una vez al día. ¿Creas índice por nombre? Justifica con costo/beneficio.",
+          "pista": "Compara filas recorridas contra costo de mantener el índice.",
+          "solucion": "No hace falta: recorrer 12 filas es trivial y el índice ocuparía espacio y mantenimiento sin beneficio medible. El índice se justifica cuando la tabla crece y la búsqueda es frecuente y selectiva, como pedidos por cliente con cientos o millones de filas."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "u4p1",
+          "enunciado": "EXPLAIN QUERY PLAN sirve para…",
+          "opciones": [
+            {
+              "texto": "Ejecutar la consulta más rápido",
+              "correcta": false,
+              "retroalimentacion": "No acelera nada: muestra cómo piensa ejecutarla el motor."
+            },
+            {
+              "texto": "Ver si usa índice (SEARCH) o recorre todo (SCAN)",
+              "correcta": true,
+              "retroalimentacion": "Es la evidencia para decidir índices y estadísticas."
+            },
+            {
+              "texto": "Respaldar la tabla consultada",
+              "correcta": false,
+              "retroalimentacion": "El respaldo es otra operación; el plan solo describe acceso."
+            }
+          ]
+        },
+        {
+          "id": "u4p2",
+          "enunciado": "El modo recovery de un SGBD se usa cuando…",
+          "opciones": [
+            {
+              "texto": "Se quiere trabajar más rápido",
+              "correcta": false,
+              "retroalimentacion": "Recovery es recuperación, no un modo de velocidad."
+            },
+            {
+              "texto": "Tras una falla, para dejar la base consistente usando el log",
+              "correcta": true,
+              "retroalimentacion": "Rehace lo confirmado y deshace lo no confirmado según el motor."
+            },
+            {
+              "texto": "Cada vez que un usuario se conecta",
+              "correcta": false,
+              "retroalimentacion": "Conectarse es operación normal, no recuperación."
+            }
+          ]
+        },
+        {
+          "id": "u4p3",
+          "enunciado": "Crear índices en todas las columnas «por si acaso»…",
+          "opciones": [
+            {
+              "texto": "Es la mejor práctica",
+              "correcta": false,
+              "retroalimentacion": "Cada índice cuesta espacio y frena escrituras."
+            },
+            {
+              "texto": "Encarece INSERT/UPDATE y ocupa disco sin beneficio claro",
+              "correcta": true,
+              "retroalimentacion": "Se indexa lo que se busca frecuente y selectivamente."
+            },
+            {
+              "texto": "No tiene ningún costo",
+              "correcta": false,
+              "retroalimentacion": "El índice es una estructura física que se mantiene en cada escritura."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "asgbd-administracion",
+        "mysql-innodb-backup",
+        "playcode-sql"
+      ]
+    },
+    {
+      "id": "5",
+      "titulo": "Seguridad",
+      "objetivo": "[Oficial] Implementa los mecanismos técnicos de seguridad para salvaguardar la información en la organización (§7, p. 8).",
+      "resumen": "[Propio] Seguridad aquí es sobre todo no perder la información ni el servicio: espejeo mantiene una copia sincronizada para conmutar si el principal cae; réplica copia cambios a uno o más nodos (pueden servir lecturas y estar ligeramente atrás); respaldo es una copia en un punto del tiempo para volver atrás ante borrado, corrupción o ransomware; recuperación es el procedimiento probado de restaurar y, si hay registro archivado, avanzar hasta un instante. No son intercambiables: la réplica replica también el DELETE equivocado. Migrar es mover la base a otro motor o versión con conversión, pruebas y plan de regreso. La regla de oro: respaldo sin restauración probada es solo una esperanza.",
+      "estado": "borrador",
+      "fuenteId": "programa-tlahuac",
+      "paginas": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "paginasTexto": "§6 p. 5; §7 pp. 8–9",
+      "subtemas": [
+        {
+          "id": "5.1",
+          "titulo": "Espejeo (mirroring)"
+        },
+        {
+          "id": "5.2",
+          "titulo": "Réplica (replication)"
+        },
+        {
+          "id": "5.3",
+          "titulo": "Métodos de respaldo de un SGBD"
+        },
+        {
+          "id": "5.4",
+          "titulo": "Métodos de recuperación de un SGBD"
+        },
+        {
+          "id": "5.5",
+          "titulo": "Migración de la Base de Datos"
+        }
+      ],
+      "aplicacion": "[Propio] Si alguien borra por error los pedidos del mes, el espejo y la réplica ya copiaron el borrado: lo que salva es el respaldo de anoche (y se pierde el día) o la recuperación a un punto justo antes del DELETE. Por eso el diseño combina disponibilidad (espejo/réplica) con respaldo histórico probado.",
+      "ejemplo": {
+        "titulo": "Respaldo en línea y restauración a un punto con SQLite",
+        "etiqueta": "propio",
+        "enunciado": "Base ficticia con 3 clientes. Toma un respaldo en línea con la API de respaldo de SQLite, después agrega un cuarto cliente en la base viva y comprueba que el respaldo conserva el estado anterior e íntegro: restaurar a ese punto pierde el alta posterior.",
+        "pasos": [
+          "Con la base abierta, la API de respaldo copia páginas de forma consistente a respaldo.db sin detener el servicio (equivalente conceptual al respaldo en caliente de un servidor).",
+          "INSERT del cliente 4 ('Darío') en la base viva: ahora tiene 4 clientes.",
+          "Al abrir respaldo.db: tiene 3 clientes y PRAGMA integrity_check devuelve 'ok'. El respaldo es el punto T anterior al alta.",
+          "Restaurar ese respaldo deja la base con 3 clientes: se recupera consistencia y se pierde el cambio posterior. Esa pérdida se declara antes de restaurar, no se descubre después."
+        ],
+        "pruebaEscritorio": [
+          "Ejecutado en SQLite 3.45.1 con archivos desechables: respaldo con 3 clientes e integrity_check 'ok'; base viva con 4 tras el alta."
+        ]
+      },
+      "ejercicios": [
+        {
+          "id": "u5e1",
+          "titulo": "Espejo, réplica o respaldo",
+          "enunciado": "Para cada caso ficticio elige mecanismo y justifica: (a) el servidor principal se quema y el servicio debe seguir en minutos; (b) un usuario borró datos ayer y se descubrió hoy; (c) reportes pesados saturan el principal en horario laboral.",
+          "pista": "Pregunta si el problema es disponibilidad, historia o carga de lectura.",
+          "solucion": "(a) Espejeo o réplica con conmutación: disponibilidad inmediata. (b) Respaldo histórico/recuperación a un punto anterior al borrado: espejo y réplica ya copiaron el DELETE. (c) Réplica de lectura: los reportes leen del nodo replicado aceptando un ligero retraso. Combinar mecanismos es lo normal."
+        },
+        {
+          "id": "u5e2",
+          "titulo": "Plan de migración con regreso",
+          "enunciado": "Migra ficticiamente de un SGBD a otro. Enumera pasos e incluye cómo regresas si algo sale mal el día del cambio.",
+          "pista": "Migrar sin plan de regreso es apostar la operación.",
+          "solucion": "Ejemplo: inventario de objetos y dependencias; conversión de esquema y datos en ambiente de prueba; pruebas de integridad (conteos, sumas, claves) y de la aplicación; ventana de corte con respaldo final del origen; validación posterior; plan de regreso: conservar el origen intacto y poder volver a él si la validación falla, con criterio y hora límite decididos antes."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "u5p1",
+          "enunciado": "Si se ejecuta un DELETE equivocado, la réplica…",
+          "opciones": [
+            {
+              "texto": "Lo detiene automáticamente",
+              "correcta": false,
+              "retroalimentacion": "La réplica copia cambios, incluido el borrado."
+            },
+            {
+              "texto": "También lo replica; salva el respaldo histórico",
+              "correcta": true,
+              "retroalimentacion": "Disponibilidad no es lo mismo que poder volver atrás."
+            },
+            {
+              "texto": "Convierte el DELETE en respaldo",
+              "correcta": false,
+              "retroalimentacion": "No existe tal conversión; son mecanismos distintos."
+            }
+          ]
+        },
+        {
+          "id": "u5p2",
+          "enunciado": "Un respaldo se considera confiable cuando…",
+          "opciones": [
+            {
+              "texto": "El archivo existe y pesa mucho",
+              "correcta": false,
+              "retroalimentacion": "Puede estar corrupto o incompleto sin que se note."
+            },
+            {
+              "texto": "Se ha probado restaurándolo y verificando integridad",
+              "correcta": true,
+              "retroalimentacion": "La prueba de restauración es la evidencia, no el archivo."
+            },
+            {
+              "texto": "Se hace una vez al año",
+              "correcta": false,
+              "retroalimentacion": "La frecuencia depende de cuánto dato se puede perder, y aun así hay que probarlo."
+            }
+          ]
+        },
+        {
+          "id": "u5p3",
+          "enunciado": "Restaurar a un punto anterior implica que…",
+          "opciones": [
+            {
+              "texto": "Se recuperan también los cambios posteriores",
+              "correcta": false,
+              "retroalimentacion": "Esos cambios ocurrieron después del punto y se pierden, salvo registro archivado aplicable."
+            },
+            {
+              "texto": "Los cambios posteriores a ese punto se pierden y debe declararse",
+              "correcta": true,
+              "retroalimentacion": "Por eso se confirma enumerando qué se perderá."
+            },
+            {
+              "texto": "La base queda en modo espejo",
+              "correcta": false,
+              "retroalimentacion": "Restaurar y espejear son mecanismos distintos."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "uoc-datos",
+        "asgbd-copias",
+        "asgbd-replicacion",
+        "asgbd-practica-replicacion",
+        "pg-backup",
+        "mysql-replication",
+        "mysql-innodb-backup"
+      ]
+    },
+    {
+      "id": "6",
+      "titulo": "Monitoreo y auditoría",
+      "objetivo": "[Oficial] Implementa la auditoría de base de datos para controlar la seguridad de la información; implementa el monitoreo del rendimiento de un SGBD para verificar su funcionamiento (§7, p. 9).",
+      "resumen": "[Propio] Monitorear es medir de continuo lo que importa (conexiones, consultas lentas, espacio, bloqueos, errores) con umbrales y alertas, para enterarse por el tablero y no por el usuario. Auditar es registrar quién hizo qué y cuándo sobre datos sensibles, con registros que el propio auditado no pueda borrar. Se complementan: el monitoreo detecta que algo va mal; la auditoría explica quién tocó qué. Todo registro cuesta espacio y rendimiento, así que se audita lo sensible y se define retención. En SQLite se simula con una tabla de auditoría alimentada por trigger y con dbstat/integrity_check para monitoreo básico; un servidor trae vistas y bitácoras propias.",
+      "estado": "borrador",
+      "fuenteId": "programa-tlahuac",
+      "paginas": [
+        5,
+        6,
+        7,
+        9
+      ],
+      "paginasTexto": "§6 p. 5; §7 p. 9",
+      "subtemas": [
+        {
+          "id": "6.1",
+          "titulo": "Monitoreo"
+        },
+        {
+          "id": "6.2",
+          "titulo": "Auditoría"
+        }
+      ],
+      "aplicacion": "[Propio] Si las existencias de un producto cambian sin venta registrada, la auditoría dice qué cuenta, cuándo y de qué valor a qué valor; sin ella solo hay sospechas. Y si cada lunes a las 9 la base se satura, el monitoreo lo muestra como patrón para mover el reporte pesado, no como «misterio semanal».",
+      "ejemplo": {
+        "titulo": "Auditoría con trigger y monitoreo de objetos en SQLite",
+        "etiqueta": "propio",
+        "enunciado": "Inventario ficticio (Teclado 10, Mouse 25, Monitor 4). Crea una tabla de auditoría y un trigger que registre cada cambio de existencias con valor anterior y nuevo. Aplica dos cambios y revisa el registro; de paso, mide el tamaño por objeto con dbstat.",
+        "pasos": [
+          "CREATE TABLE auditoria(id, tabla, operacion, registro_id, antes, despues) y un trigger AFTER UPDATE OF existencias que inserta OLD y NEW.",
+          "UPDATE Mouse 25→24 y Monitor 4→6: la auditoría guarda dos filas (inventario, UPDATE, 2, 25, 24) y (inventario, UPDATE, 3, 4, 6).",
+          "Monitoreo básico: SELECT name, SUM(pgsize) FROM dbstat GROUP BY name; muestra bytes por tabla e índice para detectar qué objeto crece.",
+          "Límites declarados: este trigger no registra quién (SQLite no tiene usuarios de servidor) ni impide que quien tiene el archivo borre la auditoría; en producción la auditoría va a un destino protegido y con retención definida."
+        ],
+        "pruebaEscritorio": [
+          "Ejecutado en SQLite 3.45.1: dos filas de auditoría con antes/después correctos; dbstat devuelve tamaño por objeto."
+        ]
+      },
+      "ejercicios": [
+        {
+          "id": "u6e1",
+          "titulo": "Qué auditar y qué no",
+          "enunciado": "Propón qué auditar en una base ficticia de nómina y qué no, justificando costo y sensibilidad.",
+          "pista": "Auditar todo cuesta; auditar nada deja sin evidencia lo sensible.",
+          "solucion": "Auditar: cambios a sueldos, cuentas de depósito, altas/bajas de empleados y accesos de lectura a datos sensibles, con quién/cuándo/antes/después y retención definida. No auditar cada lectura de catálogos públicos ni consultas de reportes agregados sin datos personales: llenan el registro, cuestan rendimiento y entierran lo importante."
+        },
+        {
+          "id": "u6e2",
+          "titulo": "Umbral con sentido",
+          "enunciado": "El monitoreo ficticio alerta «CPU alta» 200 veces al día y nadie hace caso. Rediseña la alerta.",
+          "pista": "Una alerta que siempre suena equivale a no tener alerta.",
+          "solucion": "Definir umbral sostenido y accionable: por ejemplo CPU >85 % durante 10 minutos en horario laboral, con contexto (consultas activas, espacio, bloqueos) y destinatario responsable. Registrar línea base por horario para distinguir pico normal de anomalía. Menos alertas, cada una con acción esperada."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "u6p1",
+          "enunciado": "Monitoreo y auditoría se diferencian en que…",
+          "opciones": [
+            {
+              "texto": "Son lo mismo con distinto nombre",
+              "correcta": false,
+              "retroalimentacion": "Uno mide salud/rendimiento; el otro registra quién hizo qué."
+            },
+            {
+              "texto": "El monitoreo detecta que algo va mal; la auditoría explica quién tocó qué",
+              "correcta": true,
+              "retroalimentacion": "Se complementan: detección y evidencia."
+            },
+            {
+              "texto": "La auditoría solo sirve para cobrar",
+              "correcta": false,
+              "retroalimentacion": "Sirve para seguridad y responsabilidad sobre datos sensibles."
+            }
+          ]
+        },
+        {
+          "id": "u6p2",
+          "enunciado": "El registro de auditoría debe guardarse…",
+          "opciones": [
+            {
+              "texto": "En la misma tabla que audita, editable por todos",
+              "correcta": false,
+              "retroalimentacion": "Quien puede borrar la evidencia invalida la auditoría."
+            },
+            {
+              "texto": "Protegido de quien es auditado, con retención definida",
+              "correcta": true,
+              "retroalimentacion": "Sin protección ni retención, el registro no es evidencia confiable."
+            },
+            {
+              "texto": "Solo en memoria, sin disco",
+              "correcta": false,
+              "retroalimentacion": "Se perdería al reiniciar, justo cuando puede necesitarse."
+            }
+          ]
+        },
+        {
+          "id": "u6p3",
+          "enunciado": "Auditar absolutamente todo, siempre…",
+          "opciones": [
+            {
+              "texto": "Es gratis y recomendado",
+              "correcta": false,
+              "retroalimentacion": "Cuesta espacio, rendimiento y atención; entierra lo importante."
+            },
+            {
+              "texto": "Tiene costo de espacio/rendimiento; se audita lo sensible",
+              "correcta": true,
+              "retroalimentacion": "Se define qué, con qué detalle y por cuánto tiempo."
+            },
+            {
+              "texto": "Reemplaza al respaldo",
+              "correcta": false,
+              "retroalimentacion": "La auditoría registra cambios; no restaura la base."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "asgbd-administracion",
+        "asgbd-replicacion"
+      ]
+    }
+  ],
+  "recursos": [
+    {
+      "id": "uoc-datos",
+      "url": "https://openaccess.uoc.edu/bitstream/10609/67945/4/Administraci%C3%B3n%20de%20redes%20y%20sistemas%20operativos_M%C3%B3dulo%205_Administraci%C3%B3n%20de%20los%20datos.pdf",
+      "titulo": "Administración de los datos (módulo 5, PDF abierto)",
+      "autor": "Serra, Colobran, Arqués y Marco; FUOC (UOC)",
+      "idioma": "es",
+      "tipo": "libro/manual abierto",
+      "unidadIds": [
+        "1",
+        "5"
+      ],
+      "seccion": "§5 Tareas/responsabilidades del administrador (p. 25); §4 Protección de la información, §4.2 Copias de seguridad (p. 20), §4.3 Seguridad en bases de datos (pp. 21–23)",
+      "minuto": null,
+      "acceso": "lectura/descarga libre desde el repositorio UOC, sin registro",
+      "costo": "gratuito",
+      "licencia": "CC BY-NC-ND 3.0 España declarada en la obra; enlazar/citar, sin derivadas",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado por lectura web 2026-12-12; material de 2012, nivel conceptual"
+    },
+    {
+      "id": "asgbd-instalacion",
+      "url": "https://jbeteta-ies.github.io/2ASIX_ASGBD/Tema02/T02-Instalacion/",
+      "titulo": "ASGBD Tema 2 · Instalación de MySQL Server",
+      "autor": "sitio docente 2.º ASIX (autoría no consta en las páginas revisadas)",
+      "idioma": "es",
+      "tipo": "curso",
+      "unidadIds": [
+        "2"
+      ],
+      "seccion": "Tema 2 completo: instalación de MySQL 8.4 LTS",
+      "minuto": null,
+      "acceso": "libre, sin registro",
+      "costo": "gratuito observado",
+      "licencia": "no consta en las páginas revisadas; enlazar, no redistribuir",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado por lectura web 2026-12-12, contenido íntegro visible"
+    },
+    {
+      "id": "asgbd-administracion",
+      "url": "https://jbeteta-ies.github.io/2ASIX_ASGBD/Tema03/T03-Administracion_del_servidor/",
+      "titulo": "ASGBD Tema 3 · Administración del servidor MySQL",
+      "autor": "sitio docente 2.º ASIX (autoría no consta en las páginas revisadas)",
+      "idioma": "es",
+      "tipo": "curso",
+      "unidadIds": [
+        "3",
+        "4",
+        "6"
+      ],
+      "seccion": "Tema 3: variables, conexiones, logs y performance_schema (monitoreo)",
+      "minuto": null,
+      "acceso": "libre, sin registro",
+      "costo": "gratuito observado",
+      "licencia": "no consta en las páginas revisadas; enlazar, no redistribuir",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado por lectura web 2026-12-12"
+    },
+    {
+      "id": "asgbd-usuarios",
+      "url": "https://jbeteta-ies.github.io/2ASIX_ASGBD/Tema04/T04-Usuarios/",
+      "titulo": "ASGBD Tema 4 · Gestión de usuarios, privilegios y roles",
+      "autor": "sitio docente 2.º ASIX (autoría no consta en las páginas revisadas)",
+      "idioma": "es",
+      "tipo": "curso",
+      "unidadIds": [
+        "3"
+      ],
+      "seccion": "Tema 4: CREATE USER, privilegios por niveles, roles y mínimo privilegio en MySQL 8.4",
+      "minuto": null,
+      "acceso": "libre, sin registro",
+      "costo": "gratuito observado",
+      "licencia": "no consta en las páginas revisadas; enlazar, no redistribuir",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado por lectura web 2026-12-12"
+    },
+    {
+      "id": "pg-roles",
+      "url": "https://www.postgresql.org/docs/19/user-manag.html",
+      "titulo": "PostgreSQL 19 · Chapter 21 Database Roles",
+      "autor": "PostgreSQL Global Development Group (documentación oficial)",
+      "idioma": "en",
+      "tipo": "manual oficial",
+      "unidadIds": [
+        "3"
+      ],
+      "seccion": "Cap. 21 completo: roles, propiedad de objetos, privilegios y membresías",
+      "minuto": null,
+      "acceso": "libre, sin registro",
+      "costo": "gratuito",
+      "licencia": "licencia PostgreSQL (tipo BSD/MIT); enlazar y resumir con palabras propias",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado por lectura web 2026-12-12; en inglés, sin documentación oficial en español localizada"
+    },
+    {
+      "id": "asgbd-copias",
+      "url": "https://jbeteta-ies.github.io/2ASIX_ASGBD/Tema05/T05-CopiasSeguridad/",
+      "titulo": "ASGBD Tema 5 · Copias de seguridad",
+      "autor": "sitio docente 2.º ASIX (autoría no consta en las páginas revisadas)",
+      "idioma": "es",
+      "tipo": "curso",
+      "unidadIds": [
+        "5"
+      ],
+      "seccion": "Tema 5: copia física/lógica, mysqldump, restauración, binlog y PITR",
+      "minuto": null,
+      "acceso": "libre, sin registro",
+      "costo": "gratuito observado",
+      "licencia": "no consta en las páginas revisadas; enlazar, no redistribuir",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado por lectura web 2026-12-12"
+    },
+    {
+      "id": "asgbd-replicacion",
+      "url": "https://jbeteta-ies.github.io/2ASIX_ASGBD/Tema06/T06-Replicacion/",
+      "titulo": "ASGBD Tema 6 · Replicación",
+      "autor": "sitio docente 2.º ASIX (autoría no consta en las páginas revisadas)",
+      "idioma": "es",
+      "tipo": "curso",
+      "unidadIds": [
+        "5",
+        "6"
+      ],
+      "seccion": "Tema 6: replicación MySQL y apartado de verificación y monitorización",
+      "minuto": null,
+      "acceso": "libre, sin registro",
+      "costo": "gratuito observado",
+      "licencia": "no consta en las páginas revisadas; enlazar, no redistribuir",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado por lectura web 2026-12-12"
+    },
+    {
+      "id": "asgbd-practica-replicacion",
+      "url": "https://jbeteta-ies.github.io/2ASIX_ASGBD/Tema06/T06-Practica/",
+      "titulo": "Práctica: Replicación en cadena con MySQL 8.4 (Docker)",
+      "autor": "sitio docente 2.º ASIX (autoría no consta en las páginas revisadas)",
+      "idioma": "es",
+      "tipo": "práctica interactiva guiada",
+      "unidadIds": [
+        "5"
+      ],
+      "seccion": "Tareas 1–10: tres contenedores source → replica1 → replica2, verificación, parada de nodos y recuperación",
+      "minuto": null,
+      "acceso": "página libre sin registro; exige Docker/Docker Compose local y descargar el ZIP del laboratorio",
+      "costo": "gratuito observado",
+      "licencia": "no consta en las páginas revisadas; enlazar, no redistribuir",
+      "consulta": "2026-12-12",
+      "estado": "pendiente",
+      "estadoVerificacion": "guía verificada por lectura web 2026-12-12; laboratorio NO ejecutado ni ZIP descargado en la comprobación"
+    },
+    {
+      "id": "pg-backup",
+      "url": "https://www.postgresql.org/docs/19/backup.html",
+      "titulo": "PostgreSQL 19 · Chapter 25 Backup and Restore",
+      "autor": "PostgreSQL Global Development Group (documentación oficial)",
+      "idioma": "en",
+      "tipo": "manual oficial",
+      "unidadIds": [
+        "5"
+      ],
+      "seccion": "Cap. 25 completo: SQL dump, copia a nivel de sistema de archivos y archivado continuo",
+      "minuto": null,
+      "acceso": "libre, sin registro",
+      "costo": "gratuito",
+      "licencia": "licencia PostgreSQL (tipo BSD/MIT); enlazar y resumir con palabras propias",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado por lectura web 2026-12-12; en inglés"
+    },
+    {
+      "id": "mysql-replication",
+      "url": "https://dev.mysql.com/doc/refman/8.4/en/replication.html",
+      "titulo": "MySQL 8.4 · Chapter 19 Replication",
+      "autor": "Oracle (documentación oficial de MySQL)",
+      "idioma": "en",
+      "tipo": "manual oficial",
+      "unidadIds": [
+        "5"
+      ],
+      "seccion": "Cap. 19: source/replicas, GTID, semisíncrona, seguridad de la replicación",
+      "minuto": null,
+      "acceso": "lectura libre, sin registro",
+      "costo": "gratuito para leer",
+      "licencia": "no verificada en las páginas abiertas; solo enlazar",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado por lectura web 2026-12-12; en inglés"
+    },
+    {
+      "id": "mysql-innodb-backup",
+      "url": "https://dev.mysql.com/doc/refman/8.4/en/innodb-backup-recovery.html",
+      "titulo": "MySQL 8.4 · §17.18 InnoDB Backup and Recovery",
+      "autor": "Oracle (documentación oficial de MySQL)",
+      "idioma": "en",
+      "tipo": "manual oficial",
+      "unidadIds": [
+        "4",
+        "5"
+      ],
+      "seccion": "§17.18.1 InnoDB Backup y §17.18.2 InnoDB Recovery, incluido PITR; ojo: MySQL Enterprise Backup es comercial",
+      "minuto": null,
+      "acceso": "lectura libre, sin registro",
+      "costo": "gratuito para leer (la utilidad Enterprise Backup es de pago)",
+      "licencia": "no verificada en las páginas abiertas; solo enlazar",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado por lectura web 2026-12-12; en inglés"
+    },
+    {
+      "id": "playcode-sql",
+      "url": "https://playcode.io/es/sql-playground",
+      "titulo": "Playcode SQL Playground (apoyo SQL en navegador)",
+      "autor": "Playcode",
+      "idioma": "es",
+      "tipo": "práctica interactiva en navegador",
+      "unidadIds": [
+        "2",
+        "4"
+      ],
+      "seccion": "Editor SQL con PostgreSQL 17 en el navegador y base de ejemplo; no cubre administración del servidor",
+      "minuto": null,
+      "acceso": "ejecutar consultas sin cuenta; guardar/compartir con cuenta gratuita; el chat de IA con créditos de prueba se excluye",
+      "costo": "gratuito para ejecutar consultas según la propia página",
+      "licencia": "no consta en la página revisada",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado por lectura web 2026-12-12; apoyo SQL transversal, no práctica de administración"
+    }
+  ],
+  "herramienta": {
+    "titulo": "Simulador de respaldo y restauración con registros ficticios",
+    "estado": "borrador",
+    "ejemploPrecargado": "Inventario ficticio (Teclado 10, Mouse 25, Monitor 4): respaldo completo B0, venta Mouse 25→24 con incremental B1, cambios posteriores y falla simulada; restaurar a T1 con B0+B1 deja 3 registros, Mouse 24, sin el alta posterior, integridad «ok» y aviso de cambios perdidos. Restaurar sin respaldo se rechaza conservando el último estado válido.",
+    "estadoOriginal": "especificada"
+  }
+}
