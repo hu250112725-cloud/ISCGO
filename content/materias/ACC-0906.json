@@ -1,0 +1,947 @@
+{
+  "clave": "ACC-0906",
+  "nombre": "Fundamentos de Investigación",
+  "semestre": 1,
+  "creditos": 4,
+  "satca": "2-2-4",
+  "estado": "borrador",
+  "competencias": [
+    "Aplica los elementos de la investigación documental para elaborar escritos académicos de su entorno profesional.",
+    "Identifica conceptos básicos de fundamentos de investigación como proceso de construcción social (competencia específica U1, programa p. 5).",
+    "Aplica herramientas formales de comunicación oral y escrita en la investigación documental, en la elaboración de documentos académicos (competencia específica U2, programa p. 6).",
+    "Analiza el desarrollo de su profesión para conocer los aspectos sobresalientes en los ámbitos local, nacional e internacional empleando herramientas de investigación científica (competencia específica U3, programa pp. 6–7).",
+    "Aplica métodos y técnicas de investigación documental de acuerdo con parámetros previamente establecidos (competencia específica U4, programa p. 7)."
+  ],
+  "previos": [],
+  "pendientes": [
+    "Revisión cruzada de Dot antes de marcar revisada",
+    "Confirmar auditoría gratuita, precio del certificado y fechas del curso UNC/edX; no anunciarlo como gratuito",
+    "Programa local TSJ/TecMM y versión posterior a mayo 2016 no localizados",
+    "Licencias no constatadas: LibreTexts, guía APA UdeG, ZoteroBib, SciELO/Redalyc por artículo",
+    "Revalidar enlaces antes del PR e integrar en muse/lote-02 cuando exista la base de Dot"
+  ],
+  "fuentes": [
+    {
+      "id": "programa-acc-0906-tepic",
+      "url": "https://st03.tepic.tecnm.mx/files/asignaturas/ACC-0906_Fundamentos_de_Investigacion.pdf",
+      "institucion": "Tecnológico Nacional de México (alojado por el IT de Tepic)",
+      "version": "©TecNM mayo 2016",
+      "paginas": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "paginasTexto": "1-10",
+      "consulta": "2026-12-12",
+      "tipo": "programa-oficial",
+      "estadoVerificacion": "verificado-fuente-principal"
+    },
+    {
+      "id": "programa-acc-0906-puerto-penasco",
+      "url": "https://www.puertopenasco.tecnm.mx/wp-content/uploads/2024/09/AC006-Fundamentos-de-Investigacion.pdf",
+      "institucion": "Tecnológico Nacional de México, campus Puerto Peñasco",
+      "version": "©TecNM mayo 2016",
+      "paginas": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "paginasTexto": "1-10",
+      "consulta": "2026-12-12",
+      "tipo": "programa-oficial",
+      "estadoVerificacion": "verificado-corroboracion-nombre-archivo-AC006"
+    },
+    {
+      "id": "indice-isc-tepic",
+      "url": "https://www.tepic.tecnm.mx/ofertaeducativa/licenciatura/ingenieria-en-sistemas-computacionales",
+      "institucion": "Instituto Tecnológico de Tepic",
+      "version": "ISIC-2010-224",
+      "paginas": [
+        1,
+        2,
+        4,
+        6
+      ],
+      "paginasTexto": "fila 6 del plan: HT 2, HP 2, 4 créditos, semestre 1",
+      "consulta": "2026-12-12",
+      "tipo": "indice-oficial",
+      "estadoVerificacion": "verificado"
+    },
+    {
+      "id": "folleto-tsj-isc",
+      "url": "https://enlinea.tsj.mx/wp-content/uploads/2025/06/Folleto-Ingenieria-en-Sistemas-Computacionales.pdf#page=2",
+      "institucion": "Tecnológico Superior de Jalisco (TSJ)",
+      "version": "retícula ISIC-2010-224",
+      "paginas": [
+        1,
+        2,
+        4,
+        906
+      ],
+      "paginasTexto": "página 2: ACC-0906 2-2-4 en semestre 1",
+      "consulta": "2026-12-12",
+      "tipo": "folleto-oficial",
+      "estadoVerificacion": "verificado"
+    }
+  ],
+  "unidades": [
+    {
+      "id": "1",
+      "titulo": "Conceptos básicos de fundamentos de investigación como proceso de construcción social",
+      "objetivo": "[Oficial] Identifica conceptos básicos de fundamentos de investigación como proceso de construcción social (competencia específica U1, programa p. 5).",
+      "resumen": "[Propio] Conocer no es acumular datos: es relacionar una realidad que se observa con explicaciones que se pueden revisar. El conocimiento cotidiano nace de la experiencia y puede ser útil, pero suele generalizar desde pocos casos; el conocimiento científico se construye con método, evidencia localizada y crítica de otros, por eso puede corregirse. Método es la ruta general para responder una pregunta; técnica es el procedimiento concreto dentro de esa ruta (entrevistar, fichar, observar, comparar fuentes). Investigar, en esta asignatura, es gestionar información con método para elaborar un escrito académico sobre el entorno profesional, reconociendo obstáculos como prisa, sesgo de confirmación, fuentes sin autor y confundir opinión con evidencia.",
+      "estado": "borrador",
+      "fuenteId": "programa-acc-0906-tepic",
+      "paginas": [
+        4,
+        5
+      ],
+      "paginasTexto": "temario p. 4; competencia y actividades p. 5",
+      "subtemas": [
+        {
+          "id": "1.1",
+          "titulo": "Relación hombre-conocimiento-realidad"
+        },
+        {
+          "id": "1.1.1",
+          "titulo": "Concepto de realidad y conocimiento"
+        },
+        {
+          "id": "1.1.2",
+          "titulo": "Proceso de adquisición del conocimiento"
+        },
+        {
+          "id": "1.1.3",
+          "titulo": "Tipos de conocimiento"
+        },
+        {
+          "id": "1.2",
+          "titulo": "Proceso de construcción de la ciencia"
+        },
+        {
+          "id": "1.2.1",
+          "titulo": "Definición y características de la ciencia"
+        },
+        {
+          "id": "1.2.2",
+          "titulo": "Proceso de construcción"
+        },
+        {
+          "id": "1.3",
+          "titulo": "Clasificación de las ciencias"
+        },
+        {
+          "id": "1.4",
+          "titulo": "Métodos"
+        },
+        {
+          "id": "1.4.1",
+          "titulo": "Definición de método y técnica"
+        },
+        {
+          "id": "1.4.2",
+          "titulo": "Tipos de métodos; no científicos, lógicos y científicos"
+        },
+        {
+          "id": "1.4.3",
+          "titulo": "Características, etapas y reglas del método científico"
+        },
+        {
+          "id": "1.5",
+          "titulo": "La investigación y el investigador"
+        },
+        {
+          "id": "1.5.1",
+          "titulo": "Definición y características de la investigación"
+        },
+        {
+          "id": "1.5.2",
+          "titulo": "Características del investigador"
+        },
+        {
+          "id": "1.5.3",
+          "titulo": "Obstáculos de la investigación"
+        }
+      ],
+      "aplicacion": "[Propio] En sistemas: antes de afirmar «esta herramienta es la mejor para el laboratorio», se formula qué se quiere saber, con qué criterios se comparará y qué evidencia se aceptará. Esa disciplina evita comprar, programar o recomendar desde un anuncio o una sola experiencia.",
+      "ejemplo": {
+        "titulo": "De una afirmación de red social a una pregunta investigable",
+        "etiqueta": "propio",
+        "enunciado": "De una afirmación de red social a una pregunta investigable",
+        "pasos": [
+          "Caso [Propio]: una publicación sin autor afirma «la inteligencia artificial ya aprende sola, sin datos ni personas». Paso 1, separar realidad y afirmación: lo observable es que existen sistemas que mejoran con entrenamiento; la afirmación añade «sola, sin datos», que no se muestra. Paso 2, clasificar el conocimiento: tal como está, es una opinión difundida, no conocimiento científico, porque no hay método, evidencia localizada ni autor responsable. Paso 3, convertirla en pregunta investigable: «¿Qué papel cumplen los datos y la supervisión humana en el aprendizaje de un sistema de IA usado en educación, según fuentes académicas e institucionales recientes?» Paso 4, método y técnica: método documental; técnicas, búsqueda en SciELO/Redalyc, fichas de fuentes y comparación de afirmaciones. Paso 5, obstáculo previsto: sesgo de confirmación; control, buscar también una fuente que matice o contradiga y registrarla en la matriz."
+        ],
+        "desarrollo": "Caso [Propio]: una publicación sin autor afirma «la inteligencia artificial ya aprende sola, sin datos ni personas». Paso 1, separar realidad y afirmación: lo observable es que existen sistemas que mejoran con entrenamiento; la afirmación añade «sola, sin datos», que no se muestra. Paso 2, clasificar el conocimiento: tal como está, es una opinión difundida, no conocimiento científico, porque no hay método, evidencia localizada ni autor responsable. Paso 3, convertirla en pregunta investigable: «¿Qué papel cumplen los datos y la supervisión humana en el aprendizaje de un sistema de IA usado en educación, según fuentes académicas e institucionales recientes?» Paso 4, método y técnica: método documental; técnicas, búsqueda en SciELO/Redalyc, fichas de fuentes y comparación de afirmaciones. Paso 5, obstáculo previsto: sesgo de confirmación; control, buscar también una fuente que matice o contradiga y registrarla en la matriz.",
+        "verificacion": "Rúbrica [Propio]: pregunta delimitada y respondible con fuentes (sí); método distinto de la técnica (documental frente a fichar/comparar); evidencia localizada exigible antes de concluir; obstáculo y control explícitos. Si falta alguno, la respuesta se devuelve a revisión, no se marca como conclusión."
+      },
+      "ejercicios": [
+        {
+          "id": "acc-0906-u1-e1",
+          "titulo": "Clasificar afirmaciones con justificación",
+          "enunciado": "Caso [Propio]: clasifica cada afirmación como conocimiento cotidiano, opinión sin evidencia o afirmación investigable, y justifica en una frase: a) «A mí me funcionó estudiar de madrugada, así que a todos les funciona». b) «En este grupo, quienes entregaron fichas semanales obtuvieron tales resultados, según el registro del curso». c) «Los sistemas expertos son infalibles».",
+          "pista": "Pregunta quién afirma, con qué evidencia y si puede revisarse.",
+          "solucion": "Solución argumentada [Propio]: a) cotidiano generalizado: una experiencia no sostiene «a todos». b) investigable y potencialmente científica si el registro, el grupo y el procedimiento se pueden inspeccionar; sin eso, queda como afirmación por verificar. c) opinión absoluta sin autor ni evidencia; se reformula acotando sistema, tarea y criterio de error. Rúbrica: 1 punto por clasificación razonada, 1 por señalar la evidencia que falta o que la respalda; se acepta otra clasificación si la justificación distingue evidencia y alcance."
+        },
+        {
+          "id": "acc-0906-u1-e2",
+          "titulo": "Método, técnica y obstáculo",
+          "enunciado": "Diseña el esqueleto de una mini investigación documental sobre un problema de tu campus: pregunta, método, dos técnicas, un obstáculo probable y su control.",
+          "pista": "El método es la ruta; las técnicas son pasos concretos.",
+          "solucion": "Ejemplo de solución [Propio]: pregunta, «¿qué causas documentadas explican la saturación del laboratorio en horas pico?»; método documental; técnicas, acopio de horarios/reglamentos y fichas comparativas de fuentes institucionales; obstáculo, quedarme con la primera explicación (sesgo de confirmación); control, registrar una fuente que proponga otra causa y contrastar fechas y alcance. Rúbrica: pregunta delimitada, método coherente, técnicas distinguibles del método, obstáculo realista y control verificable."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "acc-0906-u1-q1",
+          "enunciado": "¿Cuál es la diferencia entre método y técnica?",
+          "opciones": [
+            {
+              "texto": "El método es la ruta general; la técnica, un procedimiento concreto dentro de ella",
+              "correcta": true,
+              "retroalimentacion": "Correcto: por ejemplo, método documental y técnica de fichas."
+            },
+            {
+              "texto": "Son sinónimos exactos",
+              "correcta": false,
+              "retroalimentacion": "El temario los distingue en 1.4.1; confundirlos impide planear."
+            },
+            {
+              "texto": "La técnica decide la pregunta y el método solo redacta",
+              "correcta": false,
+              "retroalimentacion": "La pregunta orienta al método; redactar es una fase posterior."
+            }
+          ]
+        },
+        {
+          "id": "acc-0906-u1-q2",
+          "enunciado": "¿Qué hace revisable a una afirmación científica?",
+          "opciones": [
+            {
+              "texto": "Que se repita mucho en redes",
+              "correcta": false,
+              "retroalimentacion": "La repetición no sustituye método ni evidencia."
+            },
+            {
+              "texto": "Que declare método, evidencia localizada y pueda criticarse y corregirse",
+              "correcta": true,
+              "retroalimentacion": "Correcto: la construcción social de la ciencia incluye crítica."
+            },
+            {
+              "texto": "Que use palabras técnicas",
+              "correcta": false,
+              "retroalimentacion": "El vocabulario sin evidencia no verifica nada."
+            }
+          ]
+        },
+        {
+          "id": "acc-0906-u1-q3",
+          "enunciado": "Un estudiante solo guarda fuentes que confirman su idea inicial. ¿Qué obstáculo aparece y qué control sirve?",
+          "opciones": [
+            {
+              "texto": "Sesgo de confirmación; buscar y registrar también fuentes que maticen o contradigan",
+              "correcta": true,
+              "retroalimentacion": "Correcto: el control debe quedar visible en fichas o matriz."
+            },
+            {
+              "texto": "Falta de ortografía; cambiar el tipo de letra",
+              "correcta": false,
+              "retroalimentacion": "Eso afecta presentación, no la selección de evidencia."
+            },
+            {
+              "texto": "Exceso de método; dejar de buscar",
+              "correcta": false,
+              "retroalimentacion": "El problema es buscar de forma sesgada, no buscar con método."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "libretexts-evaluar-fuentes",
+        "libro-uab-metodologia",
+        "libro-espe-metodologia",
+        "scielo-mexico"
+      ],
+      "etiquetas": {
+        "objetivo": "oficial",
+        "temario": "oficial",
+        "resumen": "propio",
+        "aplicacion": "propio",
+        "ejemplo": "propio",
+        "ejercicios": "propio",
+        "preguntas": "propio"
+      }
+    },
+    {
+      "id": "2",
+      "titulo": "Herramientas de la comunicación oral y escrita en la investigación documental",
+      "objetivo": "[Oficial] Aplica herramientas formales de comunicación oral y escrita en la investigación documental, en la elaboración de documentos académicos (competencia específica U2, programa p. 6).",
+      "resumen": "[Propio] Lo oral permite ajustar sobre la marcha; lo escrito queda, se cita y se revisa, por eso exige coherencia (que las ideas sigan un hilo y no se contradigan), concordancia (que las palabras concuerden en género, número y persona) y puntuación que marque las relaciones entre ideas. Elegir el tipo de texto es elegir un compromiso: la reseña valora una obra, el ensayo argumenta una postura, la monografía desarrolla un tema con fuentes, el protocolo anuncia cómo se investigará, el reporte e informe comunican lo hecho y hallado, y la tesis sostiene una contribución mayor con defensa formal. Citar no es adornar: es mostrar de dónde viene cada idea ajena para que otra persona pueda localizarla.",
+      "estado": "borrador",
+      "fuenteId": "programa-acc-0906-tepic",
+      "paginas": [
+        4,
+        6
+      ],
+      "paginasTexto": "temario p. 4; competencia y actividades p. 6",
+      "subtemas": [
+        {
+          "id": "2.1",
+          "titulo": "Distinción entre comunicación escrita y oral"
+        },
+        {
+          "id": "2.2",
+          "titulo": "Técnicas de redacción: coherencia, concordancia"
+        },
+        {
+          "id": "2.3",
+          "titulo": "Normas y reglas ortográficas y de puntuación"
+        },
+        {
+          "id": "2.4",
+          "titulo": "Tipología de textos académicos como herramientas del conocimiento científico (monografía, ensayo, reseña, reporte, tesis, protocolo e informe de investigación)"
+        }
+      ],
+      "aplicacion": "[Propio] En sistemas: un reporte de incidencias, una reseña de una herramienta y un protocolo de pruebas no se escriben igual. Nombrar bien el documento evita prometer resultados cuando solo hay plan, o esconder una opinión dentro de un informe.",
+      "ejemplo": {
+        "titulo": "Reescribir un párrafo y elegir el tipo de texto",
+        "etiqueta": "propio",
+        "enunciado": "Reescribir un párrafo y elegir el tipo de texto",
+        "pasos": [
+          "Texto de práctica [Propio, con errores intencionales]: «Las fuentes que consultamos era muchas y el equipo decidimos que la mejor es la primera porque se veía profesional, además nadie revisó la fecha». Paso 1, concordancia: «las fuentes… eran muchas»; «el equipo decidió» o «decidimos» con sujeto claro. Paso 2, coherencia: «se veía profesional» no justifica «la mejor»; se sustituye por criterio: autoría, fecha y evidencia. Paso 3, puntuación y reescritura: «Consultamos varias fuentes. Elegimos como principal la que identifica autoría, fecha y evidencia localizada; las demás quedaron como apoyo o se descartaron por no poder verificarse». Paso 4, tipo de texto: si esto se entrega antes de investigar, pertenece a un protocolo; si comunica lo ya hecho, a un reporte o informe; si valora una sola obra, sería reseña."
+        ],
+        "desarrollo": "Texto de práctica [Propio, con errores intencionales]: «Las fuentes que consultamos era muchas y el equipo decidimos que la mejor es la primera porque se veía profesional, además nadie revisó la fecha». Paso 1, concordancia: «las fuentes… eran muchas»; «el equipo decidió» o «decidimos» con sujeto claro. Paso 2, coherencia: «se veía profesional» no justifica «la mejor»; se sustituye por criterio: autoría, fecha y evidencia. Paso 3, puntuación y reescritura: «Consultamos varias fuentes. Elegimos como principal la que identifica autoría, fecha y evidencia localizada; las demás quedaron como apoyo o se descartaron por no poder verificarse». Paso 4, tipo de texto: si esto se entrega antes de investigar, pertenece a un protocolo; si comunica lo ya hecho, a un reporte o informe; si valora una sola obra, sería reseña.",
+        "verificacion": "Rúbrica [Propio]: concordancia corregida sin cambiar el sentido; criterio explícito en lugar de impresión; puntuación que separa ideas; tipo de texto justificado por propósito y momento. Una reescritura distinta es válida si cumple los cuatro criterios."
+      },
+      "ejercicios": [
+        {
+          "id": "acc-0906-u2-e1",
+          "titulo": "Corregir sin traicionar el sentido",
+          "enunciado": "Corrige concordancia, coherencia y puntuación: «La matriz y el fichero nos permitió ver que habían fuentes repetidas, por eso la conclusión quedó más clara porque ya no contábamos dos veces lo mismo». Explica dos cambios.",
+          "pista": "Busca sujeto y verbo en cada oración.",
+          "solucion": "Solución [Propio]: «La matriz y el fichero nos permitieron ver que había fuentes repetidas; por eso la conclusión quedó más clara: ya no contábamos dos veces lo mismo». Cambios: «permitieron» concuerda con sujeto compuesto; «había» es impersonal; punto y coma y dos puntos ordenan causa y explicación. Rúbrica: correcciones gramaticales, sentido conservado y explicación de al menos dos decisiones."
+        },
+        {
+          "id": "acc-0906-u2-e2",
+          "titulo": "Elegir tipología según propósito",
+          "enunciado": "Para cada propósito elige monografía, ensayo, reseña, protocolo o informe y argumenta: a) valorar críticamente un libro recién leído; b) anunciar pregunta, método y cronograma antes de recolectar información; c) comunicar hallazgos y límites de una investigación documental ya realizada.",
+          "pista": "Pregunta si el texto valora, propone o comunica resultados.",
+          "solucion": "Solución [Propio]: a) reseña, porque su centro es una obra y su valoración; b) protocolo, porque compromete un plan revisable antes de ejecutar; c) informe (o reporte, según extensión y norma del curso), porque comunica proceso, hallazgos y límites. Rúbrica: elección coherente con propósito y momento; se acepta reporte/informe si se justifica la norma local."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "acc-0906-u2-q1",
+          "enunciado": "«Las evidencias que reunimos era suficiente» falla principalmente en…",
+          "opciones": [
+            {
+              "texto": "Concordancia: «eran suficientes»",
+              "correcta": true,
+              "retroalimentacion": "Correcto: sujeto plural, verbo y adjetivo en plural."
+            },
+            {
+              "texto": "Coherencia temática",
+              "correcta": false,
+              "retroalimentacion": "La idea se entiende; el fallo visible es gramatical."
+            },
+            {
+              "texto": "Tipología textual",
+              "correcta": false,
+              "retroalimentacion": "No se está eligiendo tipo de documento."
+            }
+          ]
+        },
+        {
+          "id": "acc-0906-u2-q2",
+          "enunciado": "¿Cuándo corresponde un protocolo y no un informe?",
+          "opciones": [
+            {
+              "texto": "Cuando ya hay hallazgos y conclusiones",
+              "correcta": false,
+              "retroalimentacion": "Eso se comunica en reporte o informe."
+            },
+            {
+              "texto": "Cuando se presenta el plan antes de ejecutar la investigación",
+              "correcta": true,
+              "retroalimentacion": "Correcto: pregunta, método y cronograma se revisan antes."
+            },
+            {
+              "texto": "Cuando se valora un libro",
+              "correcta": false,
+              "retroalimentacion": "Eso es una reseña."
+            }
+          ]
+        },
+        {
+          "id": "acc-0906-u2-q3",
+          "enunciado": "Parafrasear una idea ajena sin citarla…",
+          "opciones": [
+            {
+              "texto": "Es válido si cambias las palabras",
+              "correcta": false,
+              "retroalimentacion": "La idea sigue siendo ajena; cambiar palabras no la vuelve propia."
+            },
+            {
+              "texto": "Sigue requiriendo cita, porque se atribuye la idea, no solo la frase",
+              "correcta": true,
+              "retroalimentacion": "Correcto: se cita la procedencia de la idea."
+            },
+            {
+              "texto": "Solo se cita si es textual y larga",
+              "correcta": false,
+              "retroalimentacion": "También la paráfrasis y los datos ajenos se citan."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "guia-apa-udeg",
+        "rae-ortografia-basica",
+        "zoterobib"
+      ],
+      "etiquetas": {
+        "objetivo": "oficial",
+        "temario": "oficial",
+        "resumen": "propio",
+        "aplicacion": "propio",
+        "ejemplo": "propio",
+        "ejercicios": "propio",
+        "preguntas": "propio"
+      }
+    },
+    {
+      "id": "3",
+      "titulo": "Estudio del desarrollo de su profesión y su estado actual",
+      "objetivo": "[Oficial] Analiza el desarrollo de su profesión para conocer los aspectos sobresalientes en los ámbitos local, nacional e internacional empleando herramientas de investigación científica (competencia específica U3, programa pp. 6–7).",
+      "resumen": "[Propio] Estudiar la profesión es separar tres preguntas: cómo llegó hasta aquí, dónde actúa hoy y qué prácticas predominan o emergen en cada ámbito. Una fecha de un campus no es la historia de todo el país, y un testimonio no es el mercado laboral completo: cada afirmación lleva su alcance. Para ISC, el perfil de egreso oficial sirve como mapa de ámbitos (software, redes, bases de datos, interfaces, proyectos) y la entrevista a una persona profesional aporta contexto local, siempre con consentimiento, registro por rol y sin generalizar desde un solo caso.",
+      "estado": "borrador",
+      "fuenteId": "programa-acc-0906-tepic",
+      "paginas": [
+        4,
+        6,
+        7
+      ],
+      "paginasTexto": "temario p. 4; competencia y actividades pp. 6–7",
+      "subtemas": [
+        {
+          "id": "3.1",
+          "titulo": "Historia, desarrollo y estado actual de la profesión"
+        },
+        {
+          "id": "3.2",
+          "titulo": "Los ámbitos del desarrollo de la profesión en el contexto social"
+        },
+        {
+          "id": "3.3",
+          "titulo": "Las prácticas predominantes y emergentes de la profesión en el contexto local, nacional e internacional"
+        }
+      ],
+      "aplicacion": "[Propio] En sistemas: decidir qué aprender primero exige distinguir práctica predominante (lo que hoy se pide y se hace) de emergente (lo que crece y aún se consolida), y en qué ámbito se observó cada una.",
+      "ejemplo": {
+        "titulo": "Línea de tiempo con alcance declarado",
+        "etiqueta": "propio",
+        "enunciado": "Línea de tiempo con alcance declarado",
+        "pasos": [
+          "Con fuentes verificadas [Oficial]: el IT de Ciudad Madero declara que ofrece ISC desde febrero de 1986 y que desde 2010 rige un modelo curricular por competencias; su página presenta el plan ISIC-2010-224 y un perfil de egreso de nueve puntos (software, redes, bases de datos, interfaces, proyectos, entre otros). Paso 1, ubicar cada dato: 1986 y 2010 son historia de ese campus y del modelo, no de todo México. Paso 2, estado actual: el perfil describe ámbitos de actuación esperados, no garantiza empleo ni demanda. Paso 3, predominante/emergente: con solo esta página no se clasifica ninguna práctica como emergente; hace falta evidencia adicional fechada y de otro ámbito. Paso 4, límite: la acreditación citada en esa página vencía en diciembre de 2023, así que no se presenta como vigente."
+        ],
+        "desarrollo": "Con fuentes verificadas [Oficial]: el IT de Ciudad Madero declara que ofrece ISC desde febrero de 1986 y que desde 2010 rige un modelo curricular por competencias; su página presenta el plan ISIC-2010-224 y un perfil de egreso de nueve puntos (software, redes, bases de datos, interfaces, proyectos, entre otros). Paso 1, ubicar cada dato: 1986 y 2010 son historia de ese campus y del modelo, no de todo México. Paso 2, estado actual: el perfil describe ámbitos de actuación esperados, no garantiza empleo ni demanda. Paso 3, predominante/emergente: con solo esta página no se clasifica ninguna práctica como emergente; hace falta evidencia adicional fechada y de otro ámbito. Paso 4, límite: la acreditación citada en esa página vencía en diciembre de 2023, así que no se presenta como vigente.",
+        "verificacion": "Rúbrica [Propio]: cada afirmación con fuente y alcance; ninguna generalización nacional desde un campus; predominante/emergente solo con evidencia fechada; dato vencido identificado y no usado como actual."
+      },
+      "ejercicios": [
+        {
+          "id": "acc-0906-u3-e1",
+          "titulo": "Guía de entrevista responsable",
+          "enunciado": "Diseña una guía de entrevista de cinco preguntas para una persona profesional de ISC: incluye propósito, consentimiento, registro por rol sin datos personales y una pregunta sobre prácticas predominantes y otra sobre emergentes.",
+          "pista": "Las actividades oficiales de U3 incluyen diseñar guía y realizar la entrevista.",
+          "solucion": "Ejemplo de solución [Propio]: apertura con propósito y permiso para tomar notas, identificando solo el rol; preguntas: 1) ¿qué tareas ocupan la mayor parte de su trabajo hoy? 2) ¿qué herramientas o prácticas han cambiado en los últimos años? 3) ¿qué se pide a quien recién egresa en su organización? 4) ¿qué práctica emergente observa y con qué evidencia? 5) ¿qué límite tiene su experiencia para generalizar? Cierre agradeciendo y ofreciendo compartir el resumen. Rúbrica: consentimiento, anonimato por rol, preguntas abiertas sin inducir respuesta y límite de generalización."
+        },
+        {
+          "id": "acc-0906-u3-e2",
+          "titulo": "Predominante o emergente, con evidencia",
+          "enunciado": "Caso [Propio]: tres anuncios locales recientes piden soporte y redes; un artículo internacional describe crecimiento de un área nueva sin datos de México. Clasifica qué puedes afirmar en ámbito local e internacional y qué queda pendiente.",
+          "pista": "No conviertas una señal en tendencia sin alcance ni fecha.",
+          "solucion": "Solución argumentada [Propio]: localmente solo se afirma que en esos tres anuncios predominó soporte/redes en esa fecha; no que sea lo predominante en la ciudad. Internacionalmente el artículo sugiere emergencia en su contexto, pendiente de contrastar con evidencia nacional/local fechada. Rúbrica: alcance, fecha, tamaño de la evidencia y pendiente explícito; se acepta otra clasificación si no sobregeneraliza."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "acc-0906-u3-q1",
+          "enunciado": "Una página oficial dice que un campus ofrece ISC desde 1986. ¿Qué puedes afirmar?",
+          "opciones": [
+            {
+              "texto": "Que ISC nació en México en 1986",
+              "correcta": false,
+              "retroalimentacion": "Un campus no fija el origen nacional de la profesión."
+            },
+            {
+              "texto": "Que ese campus lo ofrece desde 1986, según su página",
+              "correcta": true,
+              "retroalimentacion": "Correcto: afirmación con fuente y alcance."
+            },
+            {
+              "texto": "Que hoy es el mejor programa",
+              "correcta": false,
+              "retroalimentacion": "La fecha no prueba calidad actual."
+            }
+          ]
+        },
+        {
+          "id": "acc-0906-u3-q2",
+          "enunciado": "Entrevistaste a una persona profesional. Su testimonio sirve para…",
+          "opciones": [
+            {
+              "texto": "Generalizar todo el mercado laboral",
+              "correcta": false,
+              "retroalimentacion": "Un caso no representa al conjunto."
+            },
+            {
+              "texto": "Conocer un contexto y generar preguntas, declarando su límite",
+              "correcta": true,
+              "retroalimentacion": "Correcto: evidencia situada, no censo."
+            },
+            {
+              "texto": "Sustituir todas las fuentes documentales",
+              "correcta": false,
+              "retroalimentacion": "Se triangula con documentos y otros ámbitos."
+            }
+          ]
+        },
+        {
+          "id": "acc-0906-u3-q3",
+          "enunciado": "Para llamar emergente a una práctica necesitas…",
+          "opciones": [
+            {
+              "texto": "Que suene nueva en redes",
+              "correcta": false,
+              "retroalimentacion": "La novedad percibida no es evidencia de crecimiento."
+            },
+            {
+              "texto": "Evidencia fechada de crecimiento o adopción en un ámbito declarado",
+              "correcta": true,
+              "retroalimentacion": "Correcto: ámbito, fecha y evidencia."
+            },
+            {
+              "texto": "Que aparezca en el perfil de egreso",
+              "correcta": false,
+              "retroalimentacion": "El perfil describe formación esperada, no tendencia."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "tecnm-isc-ciudad-madero",
+        "scielo-mexico",
+        "redalyc"
+      ],
+      "etiquetas": {
+        "objetivo": "oficial",
+        "temario": "oficial",
+        "resumen": "propio",
+        "aplicacion": "propio",
+        "ejemplo": "propio",
+        "ejercicios": "propio",
+        "preguntas": "propio"
+      }
+    },
+    {
+      "id": "4",
+      "titulo": "Proceso de elaboración de una investigación documental",
+      "objetivo": "[Oficial] Aplica métodos y técnicas de investigación documental de acuerdo con parámetros previamente establecidos (competencia específica U4, programa p. 7).",
+      "resumen": "[Propio] La investigación documental avanza en cadena: tema delimitado y objetivos que se pueden responder con documentos; localización y acopio con bitácora; fichas que sistematizan cada fuente con su evidencia localizada; esquema que ordena el informe; aparato crítico que cita y discute las fuentes en lugar de pegarlas; borrador, corrección y presentación. Una fuente es primaria o secundaria según el uso: el programa oficial es primaria para el temario y secundaria para la historia de la profesión. Instrumentos típicos aquí son fichas, matriz de fuentes, bitácora de búsqueda y guía de entrevista cuando el diseño la incluye. Plagio no es solo copiar frases: también es presentar ideas, datos o estructura ajenos sin atribución.",
+      "estado": "borrador",
+      "fuenteId": "programa-acc-0906-tepic",
+      "paginas": [
+        4,
+        5,
+        7
+      ],
+      "paginasTexto": "temario pp. 4–5; competencia p. 7; prácticas p. 7",
+      "subtemas": [
+        {
+          "id": "4.1",
+          "titulo": "Fuentes de investigación documental"
+        },
+        {
+          "id": "4.2",
+          "titulo": "Instrumentos de investigación documental"
+        },
+        {
+          "id": "4.3",
+          "titulo": "Estructura de la investigación documental"
+        },
+        {
+          "id": "4.3.1",
+          "titulo": "Elección y delimitación del tema"
+        },
+        {
+          "id": "4.3.2",
+          "titulo": "Objetivos"
+        },
+        {
+          "id": "4.3.3",
+          "titulo": "Localización, selección y acopio de información de diferentes fuentes"
+        },
+        {
+          "id": "4.3.4",
+          "titulo": "Diseño del esquema de trabajo (temario tentativo)"
+        },
+        {
+          "id": "4.3.5",
+          "titulo": "Sistematización de información en los diversos tipos de fichas"
+        },
+        {
+          "id": "4.3.6",
+          "titulo": "Organización del fichero"
+        },
+        {
+          "id": "4.3.7",
+          "titulo": "Construcción lógica del aparato crítico (uso de fuentes referenciales utilizadas como fundamento, citas textuales)"
+        },
+        {
+          "id": "4.3.8",
+          "titulo": "Elaboración del informe en borrador"
+        },
+        {
+          "id": "4.3.9",
+          "titulo": "Correcciones"
+        },
+        {
+          "id": "4.4",
+          "titulo": "Presentación del informe"
+        }
+      ],
+      "aplicacion": "[Propio] En sistemas: documentar por qué se eligió una tecnología exige la misma cadena: pregunta, fuentes oficiales y comparativas, evidencia localizada por versión y fecha, y una conclusión que declare límites en lugar de copiar la página del proveedor.",
+      "ejemplo": {
+        "titulo": "Mini investigación documental completa, paso a paso",
+        "etiqueta": "propio",
+        "enunciado": "Mini investigación documental completa, paso a paso",
+        "pasos": [
+          "Tema amplio [Propio]: «la inteligencia artificial». Delimitación (4.3.1): «¿Qué usos de IA en el estudio se documentan para estudiantes de ISC y qué límites señalan las fuentes?» Objetivos (4.3.2): identificar usos documentados, contrastar beneficios y límites, y proponer criterios de uso responsable. Acopio (4.3.3): búsqueda en SciELO/Redalyc y páginas institucionales, con bitácora de términos y fecha; se descarta una publicación sin autor ni fecha. Fichas y matriz (4.3.5–4.3.6): cada fuente con tipo, evidencia localizada por página o sección, relevancia, credibilidad justificada y cita. Esquema (4.3.4): introducción y pregunta, usos, límites, criterios, conclusiones. Aparato crítico (4.3.7): se parafrasea con cita, se cita textual solo cuando la redacción importa y se discute dónde las fuentes no coinciden. Borrador y correcciones (4.3.8–4.3.9): revisar que cada afirmación tenga fuente, que ninguna conclusión exceda la evidencia y que referencias y citas se correspondan. Presentación (4.4): informe con límites declarados."
+        ],
+        "desarrollo": "Tema amplio [Propio]: «la inteligencia artificial». Delimitación (4.3.1): «¿Qué usos de IA en el estudio se documentan para estudiantes de ISC y qué límites señalan las fuentes?» Objetivos (4.3.2): identificar usos documentados, contrastar beneficios y límites, y proponer criterios de uso responsable. Acopio (4.3.3): búsqueda en SciELO/Redalyc y páginas institucionales, con bitácora de términos y fecha; se descarta una publicación sin autor ni fecha. Fichas y matriz (4.3.5–4.3.6): cada fuente con tipo, evidencia localizada por página o sección, relevancia, credibilidad justificada y cita. Esquema (4.3.4): introducción y pregunta, usos, límites, criterios, conclusiones. Aparato crítico (4.3.7): se parafrasea con cita, se cita textual solo cuando la redacción importa y se discute dónde las fuentes no coinciden. Borrador y correcciones (4.3.8–4.3.9): revisar que cada afirmación tenga fuente, que ninguna conclusión exceda la evidencia y que referencias y citas se correspondan. Presentación (4.4): informe con límites declarados.",
+        "verificacion": "Rúbrica [Propio]: pregunta respondible con documentos; objetivos alineados con la pregunta; bitácora y fichas trazables; aparato crítico que discute, no solo acumula; conclusiones dentro del alcance de la evidencia; citas y referencias correspondientes."
+      },
+      "ejercicios": [
+        {
+          "id": "acc-0906-u4-e1",
+          "titulo": "Delimitar tema y objetivos",
+          "enunciado": "Tema amplio: «las redes sociales». Delimítalo para ISC en una pregunta investigable documentalmente y escribe dos objetivos alineados, indicando qué queda fuera.",
+          "pista": "Acota población, contexto, aspecto y tipo de evidencia.",
+          "solucion": "Ejemplo de solución [Propio]: pregunta, «¿qué riesgos de privacidad para estudiantes universitarios se documentan en el uso de redes sociales y qué medidas recomiendan fuentes institucionales?»; objetivos: identificar riesgos documentados y contrastar medidas recomendadas; queda fuera medir conductas reales con encuesta, porque el diseño es documental. Rúbrica: delimitación visible, objetivos respondibles con documentos y exclusión explícita."
+        },
+        {
+          "id": "acc-0906-u4-e2",
+          "titulo": "Detectar y corregir plagio y paráfrasis",
+          "enunciado": "Caso [Propio]: un borrador copia dos frases de una guía sin comillas, parafrasea otra idea sin cita y lista en referencias una obra nunca citada. Identifica los tres problemas y corrige el procedimiento.",
+          "pista": "Citar atribuye ideas y datos, no solo frases; referencias y citas se corresponden.",
+          "solucion": "Solución [Propio]: las frases copiadas exigen comillas, cita con página o paráfrasis real con cita; la idea parafraseada exige cita aunque cambien las palabras; la obra no citada se retira de referencias o se cita donde se use. Además se revisa que ninguna conclusión se apoye en la fuente sin verificar. Rúbrica: tres problemas distinguidos y corrección aplicable a cada uno."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "acc-0906-u4-q1",
+          "enunciado": "El programa oficial ACC-0906, usado para afirmar el temario, funciona como fuente…",
+          "opciones": [
+            {
+              "texto": "Primaria para ese uso, porque es el documento que lo establece",
+              "correcta": true,
+              "retroalimentacion": "Correcto: primaria/secundaria depende del uso."
+            },
+            {
+              "texto": "Secundaria siempre, por ser PDF",
+              "correcta": false,
+              "retroalimentacion": "El formato no decide; decide la relación con lo afirmado."
+            },
+            {
+              "texto": "Terciaria, por estar en internet",
+              "correcta": false,
+              "retroalimentacion": "Estar en línea no la vuelve terciaria."
+            }
+          ]
+        },
+        {
+          "id": "acc-0906-u4-q2",
+          "enunciado": "¿Para qué sirve una ficha de fuente bien hecha?",
+          "opciones": [
+            {
+              "texto": "Para copiar el texto completo sin leerlo",
+              "correcta": false,
+              "retroalimentacion": "La ficha sistematiza y localiza, no sustituye la lectura."
+            },
+            {
+              "texto": "Para registrar referencia, evidencia localizada, juicio y cita reutilizable",
+              "correcta": true,
+              "retroalimentacion": "Correcto: trazabilidad para el aparato crítico."
+            },
+            {
+              "texto": "Para evitar citar en el informe",
+              "correcta": false,
+              "retroalimentacion": "Al contrario: facilita citar correctamente."
+            }
+          ]
+        },
+        {
+          "id": "acc-0906-u4-q3",
+          "enunciado": "El aparato crítico de un informe debe…",
+          "opciones": [
+            {
+              "texto": "Acumular citas sin discutirlas",
+              "correcta": false,
+              "retroalimentacion": "Acumular no es construir argumento."
+            },
+            {
+              "texto": "Usar las fuentes como fundamento, citar y contrastar acuerdos y límites",
+              "correcta": true,
+              "retroalimentacion": "Correcto: así lo plantea 4.3.7."
+            },
+            {
+              "texto": "Esconder las fuentes que contradicen",
+              "correcta": false,
+              "retroalimentacion": "Ocultar contradicción sesga la investigación."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "zoterobib",
+        "guia-apa-udeg",
+        "libretexts-evaluar-fuentes",
+        "scielo-mexico",
+        "redalyc",
+        "curso-unc-investigar"
+      ],
+      "etiquetas": {
+        "objetivo": "oficial",
+        "temario": "oficial",
+        "resumen": "propio",
+        "aplicacion": "propio",
+        "ejemplo": "propio",
+        "ejercicios": "propio",
+        "preguntas": "propio"
+      }
+    }
+  ],
+  "recursos": [
+    {
+      "id": "curso-unc-investigar",
+      "url": "https://www.edx.org/learn/education-teacher-training/universidad-nacional-de-cordoba-el-arte-de-investigar-y-las-competencias-digitales",
+      "titulo": "El arte de investigar y las competencias digitales",
+      "autor": "Universidad Nacional de Córdoba (en edX; ficha del Campus Virtual UNC)",
+      "idioma": "es",
+      "tipo": "curso",
+      "unidadIds": [
+        "1",
+        "2",
+        "4"
+      ],
+      "seccion": "Búsqueda avanzada, evaluación de fuentes, gestión bibliográfica y comunicación de hallazgos; ficha UNC: esfuerzo estimado 36 h",
+      "minuto": null,
+      "acceso": "ficha pública; tomar el curso requiere cuenta de edX; auditoría gratuita y fechas no verificadas en la ficha extraída",
+      "costo": "no verificado: no anunciar como gratuito hasta confirmar auditoría y precio del certificado",
+      "licencia": "no consta",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado-con-reserva-costo"
+    },
+    {
+      "id": "libro-uab-metodologia",
+      "url": "https://ddd.uab.cat/pub/llibres/2015/129382/metinvsoccuan_presentacioa2015.pdf",
+      "titulo": "Metodología de la Investigación Social Cuantitativa — Presentación e índice",
+      "autor": "Pedro López-Roldán y Sandra Fachelli (Universitat Autònoma de Barcelona, 2015)",
+      "idioma": "es",
+      "tipo": "libro-abierto",
+      "unidadIds": [
+        "1",
+        "4"
+      ],
+      "seccion": "Parte I: fundamentos metodológicos, proceso de investigación, diseños mixtos, técnicas; II.2 fuentes de datos",
+      "minuto": null,
+      "acceso": "PDF abierto sin registro observado; ficha del repositorio devolvió Access Denied en la comprobación",
+      "costo": "sin paywall observado; manual publicado en abierto según el propio texto",
+      "licencia": "CC BY-NC-ND según condiciones impresas en el PDF",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado-libro-abierto-pertinencia-parcial"
+    },
+    {
+      "id": "libro-espe-metodologia",
+      "url": "https://repositorio.espe.edu.ec/bitstreams/cf45da37-8d9c-431d-b59d-2c6ec824ef74/download",
+      "titulo": "Introducción a la metodología de la investigación científica",
+      "autor": "Cabezas Mejía, Andrade Naranjo y Torres Santamaría (Universidad de las Fuerzas Armadas ESPE, 2018)",
+      "idioma": "es",
+      "tipo": "libro-repositorio",
+      "unidadIds": [
+        "1",
+        "4"
+      ],
+      "seccion": "Cap. 1 conocimiento, ciencia, método científico e investigación; diseños documentales y recolección en capítulos posteriores",
+      "minuto": null,
+      "acceso": "PDF abierto en repositorio institucional sin registro observado; enlazar al repositorio",
+      "costo": "sin paywall observado",
+      "licencia": "derechos reservados; prohibida la reproducción según la obra; no es CC ni reutilizable",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado-lectura-complementaria-no-abierto",
+      "urlOriginal": "http://repositorio.espe.edu.ec/bitstreams/cf45da37-8d9c-431d-b59d-2c6ec824ef74/download"
+    },
+    {
+      "id": "libretexts-evaluar-fuentes",
+      "url": "https://espanol.libretexts.org/Bookshelves/Negocio/Negocios/Lenguaje_y_Comunicacion_Empresarial/Redacci%C3%B3n_Empresarial_Para_Todos/09%3A_El_proceso_de_investigaci%C3%B3n/9.11%3A_Evaluar_fuentes",
+      "titulo": "9.11: Evaluar fuentes",
+      "autor": "LibreTexts Español; CRAAP de Sarah Blakeslee y bibliotecarios de CSU Chico; SIFT de Mike Caulfield",
+      "idioma": "es",
+      "tipo": "guia",
+      "unidadIds": [
+        "1",
+        "4"
+      ],
+      "seccion": "La prueba CRAAP y La Prueba de Tamiz (SIFT)",
+      "minuto": null,
+      "acceso": "página pública sin registro observado",
+      "costo": "sin paywall observado",
+      "licencia": "no consta en el texto extraído de la página; no atribuir CC concreta sin revisar el libro",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado-pagina-abierta"
+    },
+    {
+      "id": "guia-apa-udeg",
+      "url": "https://www.cusur.udg.mx/es/sites/default/files/adjuntos/guia-rapida-apa.pdf",
+      "titulo": "Guía rápida de los estilos de cita APA, 7.ª edición",
+      "autor": "Universidad de Guadalajara, Centro Universitario del Sur",
+      "idioma": "es",
+      "tipo": "guia",
+      "unidadIds": [
+        "2",
+        "4"
+      ],
+      "seccion": "Referencias de libro, artículo, tesis, web, video y software; citas narrativas y parentéticas; citas textuales",
+      "minuto": null,
+      "acceso": "PDF público sin registro observado; guía rápida, no sustituye el manual APA oficial",
+      "costo": "sin paywall observado",
+      "licencia": "no consta en el PDF",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado-pagina-abierta"
+    },
+    {
+      "id": "rae-ortografia-basica",
+      "url": "https://www.rae.es/ortograf%C3%ADa-b%C3%A1sica/uso-de-los-signos-ortogr%C3%A1ficos/signos-de-puntuaci%C3%B3n/el-punto-y-coma",
+      "titulo": "Ortografía básica de la lengua española — 3.2.3 el punto y coma",
+      "autor": "Real Academia Española y Asociación de Academias de la Lengua Española",
+      "idioma": "es",
+      "tipo": "referencia",
+      "unidadIds": [
+        "2"
+      ],
+      "seccion": "3.2.3 y subsecciones; índice de letras, tilde, signos, mayúsculas y abreviaciones",
+      "minuto": null,
+      "acceso": "página pública sin registro observado; enlazar, no copiar masivamente",
+      "costo": "sin paywall observado",
+      "licencia": "© Real Academia Española, 2019; sin licencia abierta declarada",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado-pagina-abierta"
+    },
+    {
+      "id": "tecnm-isc-ciudad-madero",
+      "url": "https://www.cdmadero.tecnm.mx/index.php/oferta-educativa/licenciaturas/ingenieria-en-sistemas-computacionales",
+      "titulo": "Ingeniería en Sistemas Computacionales — antecedentes y perfil de egreso",
+      "autor": "TecNM, Instituto Tecnológico de Ciudad Madero",
+      "idioma": "es",
+      "tipo": "pagina-oficial",
+      "unidadIds": [
+        "3"
+      ],
+      "seccion": "Antecedentes (ISC desde febrero de 1986; modelo por competencias desde 2010), plan ISIC-2010-224, objetivo y perfil de egreso",
+      "minuto": null,
+      "acceso": "página pública sin registro observado; acreditación citada vencía en diciembre de 2023, no presentarla como vigente",
+      "costo": "sin paywall observado",
+      "licencia": "no consta; contenido institucional oficial",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado-pagina-abierta"
+    },
+    {
+      "id": "zoterobib",
+      "url": "https://zbib.org/",
+      "titulo": "ZoteroBib",
+      "autor": "Equipo de Zotero",
+      "idioma": "en",
+      "tipo": "practica-interactiva",
+      "unidadIds": [
+        "2",
+        "4"
+      ],
+      "seccion": "Crear bibliografía desde URL, ISBN, DOI, PMID, arXiv o título; entrada manual; estilos APA/MLA/Chicago y más; exporta copia, HTML, RTF, RIS y BibTeX",
+      "minuto": null,
+      "acceso": "sin cuenta ni instalación, declarado en la propia página; guarda en almacenamiento local del navegador; verificar metadatos importados contra la fuente",
+      "costo": "gratis, declarado en la propia página (free service)",
+      "licencia": "no consta licencia del servicio en la página",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado-practica-gratuita"
+    },
+    {
+      "id": "scielo-mexico",
+      "url": "https://www.scielo.org.mx/",
+      "titulo": "SciELO México",
+      "autor": "SciELO México",
+      "idioma": "es",
+      "tipo": "practica-busqueda",
+      "unidadIds": [
+        "1",
+        "3",
+        "4"
+      ],
+      "seccion": "Buscador de la colección mexicana de revistas; registrar autor, revista, año y enlace antes de citar",
+      "minuto": null,
+      "acceso": "portada pública sin registro observado; revisar licencia por revista/artículo",
+      "costo": "sin paywall observado en portada; costo/licencia por artículo no verificados",
+      "licencia": "varía por revista/artículo; sin licencia única en portada",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado-con-reserva-por-articulo"
+    },
+    {
+      "id": "redalyc",
+      "url": "https://www.redalyc.org/",
+      "titulo": "Redalyc",
+      "autor": "Sistema de Información Científica Redalyc",
+      "idioma": "es",
+      "tipo": "practica-busqueda",
+      "unidadIds": [
+        "1",
+        "3",
+        "4"
+      ],
+      "seccion": "Búsqueda de artículos de revistas científicas para acopio y fichas bibliográficas",
+      "minuto": null,
+      "acceso": "portada pública sin registro observado; reabrir en navegador antes de publicar y revisar licencia por artículo",
+      "costo": "sin paywall observado en portada; costo/licencia por artículo no verificados",
+      "licencia": "varía por revista/artículo; sin licencia única en portada",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado-con-reserva-por-articulo"
+    }
+  ],
+  "herramienta": {
+    "titulo": "Constructor de matriz de fuentes y evidencias",
+    "estado": "borrador",
+    "ejemploPrecargado": "Pregunta sobre prácticas emergentes de ISC con tres filas, una sin verificar y un aspecto débil",
+    "estadoOriginal": "especificada-sin-implementar"
+  }
+}
