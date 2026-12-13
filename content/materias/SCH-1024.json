@@ -167,7 +167,8 @@
       ],
       "recursoIds": [
         "oficial-1",
-        "curso"
+        "curso",
+        "unam-proceso"
       ]
     },
     {
@@ -835,43 +836,43 @@
       "id": "curso",
       "url": "https://repositorio-uapa.cuaed.unam.mx/repositorio/moodle/course/view.php?id=13",
       "titulo": "Fundamentos de Administración",
-      "autor": "UNAM",
+      "autor": "CUAIEED · UNAM",
       "idioma": "es",
-      "tipo": "curso",
+      "tipo": "colección de unidades abiertas",
       "unidad": "1",
-      "seccion": "Curso; confirmar acceso a sus módulos",
-      "acceso": "Ficha pública; acceso al material no comprobado",
-      "licencia": "No indicada",
+      "seccion": "Se verificó el índice y el módulo Administración: concepto, características y proceso. No se probó el recorrido de todos los módulos",
+      "acceso": "Lectura sin iniciar sesión en la URL indicada.",
+      "licencia": "Licencia específica de redistribución no constatada. Se enlaza a la institución.",
       "consulta": "2026-12-12",
-      "estado": "pendiente"
+      "estado": "verificado"
     },
     {
       "id": "manual",
-      "url": "https://www.unamenlinea.unam.mx/recurso/81955-fundamentos-de-administracion",
-      "titulo": "Fundamentos de administración",
-      "autor": "UNAM",
+      "url": "https://cedigec.fca.unam.mx/materiales/plan_2023/Modalidad_Abierta/Materiales/administracion/1/LA_2127_Fundamentos%20administracion_060623.pdf#page=102",
+      "titulo": "Fundamentos de Administración",
+      "autor": "Facultad de Contaduría y Administración · UNAM",
       "idioma": "es",
-      "tipo": "apuntes",
+      "tipo": "apuntes de curso",
       "unidad": "2",
-      "seccion": "Ficha de material",
-      "acceso": "Ficha pública; acceso al material no comprobado",
-      "licencia": "No indicada",
+      "seccion": "Fundamentos de la teoría de la organización; consulta también la introducción por unidad",
+      "acceso": "Lectura sin iniciar sesión en la URL indicada.",
+      "licencia": "Licencia específica de redistribución no constatada. Se enlaza a la institución.",
       "consulta": "2026-12-12",
-      "estado": "pendiente"
+      "estado": "verificado"
     },
     {
       "id": "plan",
-      "url": "https://uapa.cuaed.unam.mx/node/300",
-      "titulo": "Principios y clasificación de la planeación",
-      "autor": "UNAM",
+      "url": "https://repositorio-uapa.cuaed.unam.mx/repositorio/moodle/pluginfile.php/1281/mod_resource/content/1/contenido/index.html",
+      "titulo": "Concepto, principios y clasificación de la planeación",
+      "autor": "CUAIEED · UNAM",
       "idioma": "es",
-      "tipo": "unidad abierta",
+      "tipo": "unidad de autoaprendizaje",
       "unidad": "4",
-      "seccion": "Principios y tipos de planeación",
-      "acceso": "Ficha pública; acceso al material no comprobado",
-      "licencia": "No indicada",
+      "seccion": "Principios y tipos de planeación; enlace al contenido, no a la ficha",
+      "acceso": "Lectura sin iniciar sesión en la URL indicada.",
+      "licencia": "Licencia específica de redistribución no constatada. Se enlaza a la institución.",
       "consulta": "2026-12-12",
-      "estado": "pendiente"
+      "estado": "verificado"
     },
     {
       "id": "oficial-1",
@@ -954,6 +955,20 @@
       "seccion": "Temario de la unidad",
       "acceso": "Consulta pública sin cuenta",
       "licencia": "No indicada",
+      "consulta": "2026-12-12",
+      "estado": "verificado"
+    },
+    {
+      "id": "unam-proceso",
+      "url": "https://repositorio-uapa.cuaed.unam.mx/repositorio/moodle/pluginfile.php/2756/mod_resource/content/1/UAPA-Administracion-Concepto-Caracteristicas-Proceso/index.html",
+      "titulo": "Administración: concepto, características y proceso",
+      "autor": "Facultad de Contaduría y Administración · UNAM",
+      "idioma": "es",
+      "tipo": "lección de autoaprendizaje",
+      "unidad": "1",
+      "seccion": "Conceptos y funciones del proceso administrativo",
+      "acceso": "Lectura pública sin iniciar sesión.",
+      "licencia": "No verificada para redistribución; se enlaza al original.",
       "consulta": "2026-12-12",
       "estado": "verificado"
     }

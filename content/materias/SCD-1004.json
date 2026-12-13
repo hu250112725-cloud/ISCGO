@@ -1,0 +1,907 @@
+{
+  "clave": "SCD-1004",
+  "nombre": "Conmutación y Enrutamiento en Redes de Datos",
+  "semestre": 7,
+  "creditos": 5,
+  "satca": "2-3-5",
+  "estado": "borrador",
+  "competencias": [
+    "[Oficial] Diseña, instala y configura redes LAN inalámbricas aplicando normas y estándares vigentes para la solución de problemas de conectividad (§4, p. 4). Nota [Propio]: es más estrecha que el temario de 4 temas.",
+    "[Oficial] Diseñar y configurar redes de datos para la conectividad y seguridad, analizando los algoritmos y protocolos de enrutamiento (§7, p. 5).",
+    "[Oficial] Aplicar las tecnologías y metodologías de conmutación en el diseño de una red conmutada (§7, pp. 5–6).",
+    "[Oficial] Analizar y configurar enlaces WAN con distintas tecnologías y topologías, y analizar los requerimientos de ancho de banda y tráfico para un proyecto de red (§7, pp. 6–7).",
+    "[Oficial] Integrar las tecnologías inalámbricas en un proyecto de redes WLAN/WAN y analizar y aplicar mecanismos de seguridad inalámbrica para la fiabilidad de las comunicaciones (§7, pp. 7–8)."
+  ],
+  "previos": [
+    "[Oficial] Diseña y elabora un proyecto de cableado estructurado aplicando normas y estándares vigentes para la solución de problemas de conectividad (§5, p. 4). El programa no nombra asignaturas prerrequisito; §2 ubica la materia en séptimo semestre, subsecuente a Redes de Computadoras."
+  ],
+  "pendientes": [
+    "Revisión cruzada de Dot antes de marcar cualquier unidad como revisada.",
+    "Referencia inicial de Cancún en HTTP 404 el 2026-12-12: reintentar o localizar URL vigente; no se afirma su contenido.",
+    "Programa TSJ/TecMM y versión posterior a mayo 2016 no localizados.",
+    "Sin curso autodirigido gratuito en español nivel CCNA SRWE/ENSA localizado; STP en español sin fuente universitaria abierta accesible; libro abierto en español actualizado no localizado.",
+    "Altas gratuitas NetAcad/IEEE y descarga de Packet Tracer no ejecutadas; revalidar enlaces (incl. IEEE GET antibot) antes del PR.",
+    "Erratas oficiales conservadas [sic]: 1.1.1 «con clase (VLSM)», 4.4 «WAP/WEP2»; NAT es práctica §8 sin subtema en §6."
+  ],
+  "fuentes": [
+    {
+      "id": "programa-tepic",
+      "url": "https://st03.tepic.tecnm.mx/files/asignaturas/SCD-1004_Conmutacion_y_Enrutamiento_en_Redes_de_Datos.pdf",
+      "institucion": "TecNM / Instituto Tecnológico de Tepic",
+      "version": "©TecNM mayo 2016",
+      "paginas": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "paginasTexto": "9 pp.; temario §6 p. 4",
+      "consulta": "2026-12-12",
+      "tipo": "programa oficial",
+      "estadoVerificacion": "Verificado dentro del PDF: SCD-1004, SATCA 2-3-5, ISC (§1, p. 1)"
+    },
+    {
+      "id": "programa-tlahuac",
+      "url": "https://tlahuac.tecnm.mx/PDFs/sistemascompetencias/7_SCD-1004.pdf",
+      "institucion": "TecNM / Instituto Tecnológico de Tláhuac",
+      "version": "©TecNM mayo 2016",
+      "paginas": [
+        9
+      ],
+      "paginasTexto": "9 pp.",
+      "consulta": "2026-12-12",
+      "tipo": "programa oficial (corroboración)",
+      "estadoVerificacion": "Texto idéntico al de Tepic"
+    },
+    {
+      "id": "compendio-sur-yucatan",
+      "url": "https://suryucatan.tecnm.mx/wp-content/uploads/2020/06/Temario-7to-Semestre.pdf",
+      "institucion": "TecNM / Instituto Tecnológico Superior del Sur del Estado de Yucatán",
+      "version": "©TecNM mayo 2016 (segmento)",
+      "paginas": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        1004
+      ],
+      "paginasTexto": "SCD-1004 en pp. 13–21 del PDF",
+      "consulta": "2026-12-12",
+      "tipo": "compendio oficial (corroboración)",
+      "estadoVerificacion": "Texto idéntico al de Tepic",
+      "urlOriginal": "http://suryucatan.tecnm.mx/wp-content/uploads/2020/06/Temario-7to-Semestre.pdf"
+    }
+  ],
+  "unidades": [
+    {
+      "id": "1",
+      "titulo": "Direccionamiento IP y Enrutamiento",
+      "objetivo": "[Oficial] Diseñar y configurar redes de datos para la conectividad y seguridad, analizando los algoritmos y protocolos de enrutamiento (§7, p. 5).",
+      "resumen": "[Propio] Direccionar bien es repartir un bloque sin desperdiciar y sin solapar: VLSM asigna a cada segmento el prefijo justo según sus hosts y CIDR permite resumir rutas con prefijos de cualquier longitud. Sobre ese direccionamiento, el enrutamiento decide el siguiente salto: estático si lo fija el administrador, o dinámico con protocolos vector-distancia (RIP, EIGRP) o de estado de enlace (OSPF). Nota: el programa asocia VLSM a «con clase» [sic]; en terminología actual VLSM y CIDR son técnicas sin clase.",
+      "estado": "borrador",
+      "fuenteId": "programa-tepic",
+      "paginas": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "paginasTexto": "p. 4 (§6); p. 5 (§7)",
+      "subtemas": [
+        {
+          "id": "1.1",
+          "titulo": "Direccionamiento IP"
+        },
+        {
+          "id": "1.1.1",
+          "titulo": "Direccionamiento con clase (VLSM) [sic]"
+        },
+        {
+          "id": "1.1.2",
+          "titulo": "Direccionamiento sin clase (CIDR)"
+        },
+        {
+          "id": "1.2",
+          "titulo": "Enrutamiento estático y dinámico (vector-distancia, de enlace)"
+        },
+        {
+          "id": "1.3",
+          "titulo": "Protocolos de enrutamiento (RIP, EIGRP, OSPF)"
+        }
+      ],
+      "aplicacion": "[Propio] En una empresa con varias sucursales, un plan VLSM evita agotar el bloque privado y la sumarización CIDR mantiene pequeñas las tablas de los routers WAN.",
+      "ejemplo": {
+        "titulo": "Plan VLSM para cuatro segmentos",
+        "etiqueta": "propio",
+        "enunciado": "Red ficticia 198.51.100.0/24 (RFC 5737). Asigna subredes con VLSM, de mayor a menor: LAN A 50 hosts, LAN B 25 hosts, LAN C 10 hosts y un enlace punto a punto de 2 hosts.",
+        "pasos": [
+          "Hosts utilizables = 2^(32−prefijo) − 2. LAN A necesita 50: /26 da 62 utilizables; se asigna 198.51.100.0/26 (utilizables .1–.62, broadcast .63).",
+          "LAN B necesita 25: /27 da 30 utilizables; siguiente bloque libre alineado: 198.51.100.64/27 (utilizables .65–.94, broadcast .95).",
+          "LAN C necesita 10: /28 da 14 utilizables; siguiente libre: 198.51.100.96/28 (utilizables .97–.110, broadcast .111).",
+          "Enlace de 2 hosts: /30 da 2 utilizables; 198.51.100.112/30 (utilizables .113–.114, broadcast .115). Queda libre desde .116: el plan usa 116 de 256 direcciones sin solapar."
+        ],
+        "pruebaEscritorio": [
+          "Recomputado: /26=64 direcciones (62 utilizables), /27=32 (30), /28=16 (14), /30=4 (2); 64+32+16+4=116 y los bloques .0, .64, .96, .112 no se solapan ni dejan huecos internos."
+        ]
+      },
+      "ejercicios": [
+        {
+          "id": "u1-e1",
+          "titulo": "VLSM con tres segmentos",
+          "enunciado": "Con 192.0.2.0/24 (ficticia) asigna con VLSM: 30, 12 y 2 hosts, de mayor a menor. Da red, prefijo y broadcast de cada subred.",
+          "pista": "30 hosts piden /27; ordena siempre de mayor a menor para no fragmentar.",
+          "solucion": "30 hosts → 192.0.2.0/27 (broadcast .31, 30 utilizables). 12 hosts → 192.0.2.32/28 (broadcast .47, 14 utilizables). 2 hosts → 192.0.2.48/30 (broadcast .51, 2 utilizables). Libre desde .52."
+        },
+        {
+          "id": "u1-e2",
+          "titulo": "Sumarizar rutas con CIDR",
+          "enunciado": "Un router conoce 203.0.113.0/26, 203.0.113.64/26, 203.0.113.128/26 y 203.0.113.192/26 por la misma interfaz. ¿Qué ruta resumen CIDR las cubre exactamente?",
+          "pista": "Las cuatro /26 llenan un bloque mayor alineado; busca el prefijo común.",
+          "solucion": "203.0.113.0/24: las cuatro subredes /26 lo llenan sin huecos ni exceso, así que una sola entrada reemplaza a las cuatro."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "u1-p1",
+          "enunciado": "¿Por qué en VLSM se asignan primero los segmentos más grandes?",
+          "opciones": [
+            {
+              "texto": "Porque los bloques grandes exigen alineación y asignarlos tarde puede dejar solo huecos inutilizables",
+              "correcta": true,
+              "retroalimentacion": "Correcto: de mayor a menor se evita fragmentar el bloque."
+            },
+            {
+              "texto": "Porque los hosts grandes tienen prioridad de tráfico",
+              "correcta": false,
+              "retroalimentacion": "El tamaño del segmento no da prioridad de tráfico; es un problema de alineación."
+            },
+            {
+              "texto": "Es solo una costumbre sin efecto",
+              "correcta": false,
+              "retroalimentacion": "Sí tiene efecto: asignar pequeños primero puede impedir ubicar un bloque grande alineado."
+            }
+          ]
+        },
+        {
+          "id": "u1-p2",
+          "enunciado": "RIP y OSPF se diferencian principalmente en que…",
+          "opciones": [
+            {
+              "texto": "RIP es vector-distancia con métrica de saltos (máx. 15) y OSPF es estado de enlace con costo por ancho de banda",
+              "correcta": true,
+              "retroalimentacion": "Correcto: así los clasifica el temario 1.2–1.3."
+            },
+            {
+              "texto": "RIP solo funciona en LAN y OSPF solo en WAN",
+              "correcta": false,
+              "retroalimentacion": "Ambos son protocolos interiores usables en LAN y WAN."
+            },
+            {
+              "texto": "OSPF no necesita direcciones IP",
+              "correcta": false,
+              "retroalimentacion": "OSPF enruta paquetes IP; sin direccionamiento no hay rutas."
+            }
+          ]
+        },
+        {
+          "id": "u1-p3",
+          "enunciado": "Una ruta estática frente a una dinámica…",
+          "opciones": [
+            {
+              "texto": "La fija el administrador y no se adapta sola si cae un enlace; la dinámica recalcula con el protocolo",
+              "correcta": true,
+              "retroalimentacion": "Correcto: esa es la diferencia operativa clave."
+            },
+            {
+              "texto": "La estática siempre tiene mejor métrica",
+              "correcta": false,
+              "retroalimentacion": "No hay métrica automática que comparar: manda la distancia administrativa y la configuración."
+            },
+            {
+              "texto": "La dinámica no aparece en la tabla de enrutamiento",
+              "correcta": false,
+              "retroalimentacion": "Ambas terminan como entradas en la tabla; cambia cómo se aprenden."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "netacad-basicos",
+        "ocw-ua-redes",
+        "dordal-intro",
+        "rfc-2328-ospf",
+        "rfc-2453-rip",
+        "rfc-7868-eigrp",
+        "calculadoraip-labs"
+      ]
+    },
+    {
+      "id": "2",
+      "titulo": "Conmutación de redes LAN",
+      "objetivo": "[Oficial] Aplicar las tecnologías y metodologías de conmutación en el diseño de una red conmutada (§7, pp. 5–6).",
+      "resumen": "[Propio] Un switch aprende qué MAC vive en cada puerto, reenvía tramas solo al puerto destino y separa dominios de colisión por puerto; pero sin VLAN toda la LAN sigue siendo un solo dominio de broadcast. Las VLAN parten ese dominio en redes lógicas, los troncales las transportan etiquetadas (802.1Q), VTP propagaba esa configuración entre switches Cisco y STP bloquea enlaces redundantes para evitar bucles de capa 2.",
+      "estado": "borrador",
+      "fuenteId": "programa-tepic",
+      "paginas": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "paginasTexto": "p. 4 (§6); pp. 5–6 (§7)",
+      "subtemas": [
+        {
+          "id": "2.1",
+          "titulo": "Segmentación de dominio de colisión y broadcast"
+        },
+        {
+          "id": "2.2",
+          "titulo": "Métodos de conmutación"
+        },
+        {
+          "id": "2.3",
+          "titulo": "Tecnologías de conmutación (VLAN, VTP, STP)"
+        }
+      ],
+      "aplicacion": "[Propio] Separar en VLAN distintas administración, laboratorios e invitados limita el broadcast y prepara el control de tráfico entre segmentos en el router.",
+      "ejemplo": {
+        "titulo": "Dominios de colisión y broadcast con VLAN",
+        "etiqueta": "propio",
+        "enunciado": "Switch ficticio de 24 puertos con 20 equipos conectados. Caso A: todos en la VLAN 1. Caso B: 10 equipos en VLAN 10 y 10 en VLAN 20, con un troncal al router. Cuenta dominios de colisión y de broadcast en cada caso.",
+        "pasos": [
+          "Cada puerto de switch en full-duplex es su propio dominio de colisión: 20 puertos ocupados = 20 dominios en ambos casos (los puertos libres no cuentan).",
+          "Caso A: una sola VLAN = 1 dominio de broadcast; un broadcast llega a los otros 19 equipos.",
+          "Caso B: dos VLAN = 2 dominios de broadcast; un broadcast en VLAN 10 llega solo a los otros 9 de esa VLAN y no cruza a la 20 sin pasar por el router.",
+          "Conclusión: la conmutación segmenta colisiones por puerto; las VLAN segmentan el broadcast."
+        ],
+        "pruebaEscritorio": [
+          "Recomputado: colisión 20 y 20; broadcast 1 → 2; alcance del broadcast 19 → 9 equipos."
+        ]
+      },
+      "ejercicios": [
+        {
+          "id": "u2-e1",
+          "titulo": "Contar dominios en dos switches",
+          "enunciado": "Dos switches ficticios unidos por un troncal: SW1 con 8 equipos en VLAN 10 y SW2 con 6 equipos en VLAN 10 y 4 en VLAN 20. ¿Cuántos dominios de colisión y de broadcast hay?",
+          "pista": "Colisión: un dominio por puerto ocupado, incluido el troncal en cada extremo. Broadcast: uno por VLAN, aunque cruce switches.",
+          "solucion": "Puertos ocupados: SW1 8+1 troncal, SW2 10+1 troncal = 20 dominios de colisión. Broadcast: VLAN 10 y VLAN 20 = 2 dominios (la VLAN 10 abarca ambos switches)."
+        },
+        {
+          "id": "u2-e2",
+          "titulo": "Elegir raíz STP",
+          "enunciado": "Tres switches ficticios con prioridades STP 32768 y MAC terminadas en AA, 11 y 7F. ¿Cuál será el puente raíz y por qué?",
+          "pista": "Gana el menor Bridge ID: primero prioridad, luego MAC.",
+          "solucion": "Con igual prioridad gana la menor MAC: la terminada en 11. Ese switch será raíz y los demás calculan su camino hacia él; los enlaces que formarían bucle quedan bloqueados."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "u2-p1",
+          "enunciado": "Un switch sin VLAN configuradas…",
+          "opciones": [
+            {
+              "texto": "Separa dominios de colisión por puerto, pero mantiene un solo dominio de broadcast",
+              "correcta": true,
+              "retroalimentacion": "Correcto: el broadcast solo se parte con VLAN o con un router."
+            },
+            {
+              "texto": "Separa también el broadcast por puerto",
+              "correcta": false,
+              "retroalimentacion": "Eso haría cada puerto su propia red; el switch reenvía broadcasts a todos los puertos de la VLAN."
+            },
+            {
+              "texto": "Funciona como un hub",
+              "correcta": false,
+              "retroalimentacion": "El hub comparte un dominio de colisión; el switch aprende MAC y reenvía selectivamente."
+            }
+          ]
+        },
+        {
+          "id": "u2-p2",
+          "enunciado": "¿Para qué sirve STP en una LAN con enlaces redundantes?",
+          "opciones": [
+            {
+              "texto": "Bloquea lógicamente enlaces para evitar bucles de capa 2 y tormentas de broadcast",
+              "correcta": true,
+              "retroalimentacion": "Correcto: la redundancia queda de respaldo sin formar bucle activo."
+            },
+            {
+              "texto": "Aumenta el ancho de banda sumando enlaces",
+              "correcta": false,
+              "retroalimentacion": "Sumar enlaces es agregación (EtherChannel/LACP), no STP."
+            },
+            {
+              "texto": "Asigna direcciones IP a los equipos",
+              "correcta": false,
+              "retroalimentacion": "Eso es DHCP, no STP."
+            }
+          ]
+        },
+        {
+          "id": "u2-p3",
+          "enunciado": "En un enlace troncal 802.1Q, las tramas de varias VLAN…",
+          "opciones": [
+            {
+              "texto": "Viajan etiquetadas con su VLAN ID para que el otro extremo las distinga",
+              "correcta": true,
+              "retroalimentacion": "Correcto: la etiqueta 802.1Q identifica la VLAN en el troncal."
+            },
+            {
+              "texto": "Se mezclan sin marca porque el switch lo adivina",
+              "correcta": false,
+              "retroalimentacion": "Sin etiqueta no habría forma de separarlas al llegar."
+            },
+            {
+              "texto": "Solo puede pasar una VLAN por troncal",
+              "correcta": false,
+              "retroalimentacion": "Justamente el troncal existe para llevar varias VLAN por un enlace."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "netacad-dispositivos",
+        "peterson-davie",
+        "dordal-intro",
+        "ieee-get-802",
+        "calculadoraip-labs",
+        "wireshark-labs"
+      ]
+    },
+    {
+      "id": "3",
+      "titulo": "Tecnologías WAN",
+      "objetivo": "[Oficial] Analizar y configurar enlaces WAN con distintas tecnologías y topologías, y analizar los requerimientos de ancho de banda y tráfico para un proyecto de red (§7, pp. 6–7).",
+      "resumen": "[Propio] Una WAN une sitios a través de infraestructura de un proveedor: enlaces dedicados (capacidad reservada, costo fijo) o públicos/compartidos (Internet, con VPN encima si se requiere privacidad). El temario nombra tecnologías clásicas (PPP, xDSL, Frame Relay, ISDN, ATM), varias hoy obsoletas o en retiro; se estudian como base histórica y se contrastan con la práctica actual de banda ancha y VPN sobre Internet, declarando esa actualización como material propio.",
+      "estado": "borrador",
+      "fuenteId": "programa-tepic",
+      "paginas": [
+        4,
+        6,
+        7
+      ],
+      "paginasTexto": "p. 4 (§6); pp. 6–7 (§7)",
+      "subtemas": [
+        {
+          "id": "3.1",
+          "titulo": "Introducción a redes WAN"
+        },
+        {
+          "id": "3.2",
+          "titulo": "Enlaces: dedicados y públicos"
+        },
+        {
+          "id": "3.3",
+          "titulo": "Topologías WAN"
+        },
+        {
+          "id": "3.4",
+          "titulo": "Tecnologías WAN: PPP, XDSL, frame relay, ISDN, ATM"
+        },
+        {
+          "id": "3.5",
+          "titulo": "Configuración de dispositivos WAN"
+        },
+        {
+          "id": "3.6",
+          "titulo": "Niveles de seguridad en redes VPN"
+        }
+      ],
+      "aplicacion": "[Propio] Dimensionar el enlace de una sucursal exige estimar tráfico y ventana de respaldo antes de contratar: el cálculo decide si basta un enlace modesto o se paga capacidad ociosa.",
+      "ejemplo": {
+        "titulo": "Ancho de banda para un respaldo nocturno",
+        "etiqueta": "propio",
+        "enunciado": "Una sucursal ficticia respalda 2 GB por la WAN en una ventana de 4 horas. Estima el ancho de banda mínimo y si basta un enlace dedicado de 2 Mbps, suponiendo 20 % de sobrecarga de protocolos.",
+        "pasos": [
+          "2 GB ≈ 16 Gbit (1 byte = 8 bits; se declara la aproximación decimal). Ventana: 4 h = 14 400 s.",
+          "Tasa neta necesaria: 16 000 Mbit / 14 400 s ≈ 1.11 Mbps.",
+          "Con 20 % de sobrecarga: 1.11 × 1.20 ≈ 1.33 Mbps brutos.",
+          "Un enlace de 2 Mbps cubre 1.33 Mbps con margen de ≈0.67 Mbps para tráfico simultáneo; si el respaldo creciera a 4 GB, harían falta ≈2.67 Mbps y ya no bastaría."
+        ],
+        "pruebaEscritorio": [
+          "Recomputado: 16000/14400 = 1.111 Mbps; ×1.2 = 1.333 Mbps < 2 Mbps. Con 4 GB: 2.667 Mbps > 2 Mbps."
+        ]
+      },
+      "ejercicios": [
+        {
+          "id": "u3-e1",
+          "titulo": "Ventana de transferencia",
+          "enunciado": "¿Cuánto tarda transferir 500 MB por un enlace de 10 Mbps efectivos, sin sobrecarga adicional?",
+          "pista": "Convierte MB a Mbit multiplicando por 8.",
+          "solucion": "500 MB = 4 000 Mbit; 4 000 / 10 = 400 s ≈ 6 min 40 s."
+        },
+        {
+          "id": "u3-e2",
+          "titulo": "Dedicado o público con VPN",
+          "enunciado": "Una oficina ficticia necesita unir dos sitios con datos sensibles y presupuesto bajo. Compara enlace dedicado contra Internet público con VPN, declarando tu criterio.",
+          "pista": "Piensa en costo, capacidad garantizada y quién cifra el tráfico.",
+          "solucion": "Respuesta argumentada válida: Internet + VPN suele costar menos y la VPN aporta confidencialidad/autenticación, pero la capacidad no está garantizada y depende del proveedor; el dedicado reserva capacidad y simplifica garantías, a mayor costo. La elección depende de si el criterio dominante es costo o garantía de ancho de banda."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "u3-p1",
+          "enunciado": "Un enlace dedicado se distingue de uno público porque…",
+          "opciones": [
+            {
+              "texto": "Reserva capacidad para el cliente; el público comparte infraestructura (p. ej. Internet)",
+              "correcta": true,
+              "retroalimentacion": "Correcto: esa es la diferencia del subtema 3.2."
+            },
+            {
+              "texto": "El dedicado no usa protocolos",
+              "correcta": false,
+              "retroalimentacion": "También usa protocolos de enlace y red; cambia la reserva de capacidad."
+            },
+            {
+              "texto": "El público siempre es más rápido",
+              "correcta": false,
+              "retroalimentacion": "Depende de la oferta contratada y la congestión; no hay tal regla."
+            }
+          ]
+        },
+        {
+          "id": "u3-p2",
+          "enunciado": "¿Qué aporta una VPN sobre Internet en una WAN?",
+          "opciones": [
+            {
+              "texto": "Confidencialidad y autenticación del tráfico entre sitios sobre una red compartida",
+              "correcta": true,
+              "retroalimentacion": "Correcto: cifra y autentica; no garantiza ancho de banda."
+            },
+            {
+              "texto": "Ancho de banda garantizado",
+              "correcta": false,
+              "retroalimentacion": "La VPN no reserva capacidad en la red del proveedor."
+            },
+            {
+              "texto": "Elimina la necesidad de direccionamiento IP",
+              "correcta": false,
+              "retroalimentacion": "Los sitios siguen necesitando IP; la VPN encapsula ese tráfico."
+            }
+          ]
+        },
+        {
+          "id": "u3-p3",
+          "enunciado": "Frame Relay, ISDN y ATM en el temario actual deben tratarse como…",
+          "opciones": [
+            {
+              "texto": "Tecnologías clásicas/en retiro: se estudia su idea y se contrasta con la práctica actual",
+              "correcta": true,
+              "retroalimentacion": "Correcto: el programa es de 2016 y varias ya estaban en desuso."
+            },
+            {
+              "texto": "La opción recomendada para una WAN nueva",
+              "correcta": false,
+              "retroalimentacion": "Hoy dominan banda ancha, fibra y VPN/SD-WAN; recomendar ISDN sería anacrónico."
+            },
+            {
+              "texto": "Protocolos de enrutamiento dinámico",
+              "correcta": false,
+              "retroalimentacion": "Son tecnologías de enlace WAN, no protocolos de enrutamiento como OSPF."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "ocw-ua-redes",
+        "peterson-davie",
+        "netacad-basicos",
+        "packet-tracer-intro"
+      ]
+    },
+    {
+      "id": "4",
+      "titulo": "Tecnologías inalámbricas",
+      "objetivo": "[Oficial] Integrar las tecnologías inalámbricas en un proyecto de redes WLAN/WAN y analizar y aplicar mecanismos de seguridad inalámbrica para la fiabilidad de las comunicaciones (§7, pp. 7–8).",
+      "resumen": "[Propio] Lo inalámbrico se clasifica por alcance: WPAN (Bluetooth, infrarrojo), WLAN (Wi-Fi), WMAN (WiMAX, hoy residual) y WWAN (celular). El medio es compartido y semidúplex, así que planificación de canales y seguridad mandan: WEP está roto y no debe usarse, el filtrado MAC es solo una barrera menor, y lo vigente es WPA2/WPA3 (el programa escribe «WAP» y «WEP2» [sic], presumiblemente WPA/WPA2).",
+      "estado": "borrador",
+      "fuenteId": "programa-tepic",
+      "paginas": [
+        4,
+        6,
+        7,
+        8
+      ],
+      "paginasTexto": "p. 4 (§6); pp. 7–8 (§7)",
+      "subtemas": [
+        {
+          "id": "4.1",
+          "titulo": "Clasificación: WPAN, WLAN, WMAN, WWAN"
+        },
+        {
+          "id": "4.2",
+          "titulo": "Estándares y protocolos: bluetooth, Infrarrojo, Wi-Fi, Wi-Max"
+        },
+        {
+          "id": "4.3",
+          "titulo": "Dispositivos y configuración"
+        },
+        {
+          "id": "4.4",
+          "titulo": "Seguridad: WEP, WAP, WPA-PSK, WEP2, filtrado de MAC's [sic]"
+        }
+      ],
+      "aplicacion": "[Propio] En un edificio de aulas, planear canales 1/6/11 sin solape y WPA2/WPA3 empresarial evita interferencia entre AP vecinos y accesos no autorizados.",
+      "ejemplo": {
+        "titulo": "Plan de canales 2.4 GHz para tres AP",
+        "etiqueta": "propio",
+        "enunciado": "Tres puntos de acceso ficticios en aulas contiguas operan en 2.4 GHz. Asigna canales para minimizar interferencia y explica por qué no usar canales 1, 2 y 3.",
+        "pasos": [
+          "En 2.4 GHz cada canal ocupa ≈20 MHz y los canales vecinos se solapan; los únicos tres sin solape mutuo (en la mayoría de regiones) son 1, 6 y 11.",
+          "Asignación: AP aula A canal 1, AP aula B canal 6, AP aula C canal 11.",
+          "Con canales 1, 2 y 3 las señales se solapan: los AP se interfieren como ruido en vez de turnarse el medio, y baja el rendimiento de todos.",
+          "Seguridad del ejemplo: WPA2/WPA3 con clave fuerte o autenticación empresarial; WEP queda descartado por inseguro y el filtrado MAC solo como complemento."
+        ],
+        "pruebaEscritorio": [
+          "Verificado el criterio: separación de 5 canales entre 1, 6 y 11 evita el solape de ≈20 MHz; 1-2-3 se solapan. No se afirma rendimiento numérico sin medición."
+        ]
+      },
+      "ejercicios": [
+        {
+          "id": "u4-e1",
+          "titulo": "Clasificar por alcance",
+          "enunciado": "Clasifica como WPAN, WLAN, WMAN o WWAN: (a) audífonos Bluetooth, (b) Wi-Fi de una biblioteca, (c) enlace inalámbrico metropolitano tipo WiMAX, (d) datos móviles 4G/5G.",
+          "pista": "Ordena por distancia típica: personal < local < metropolitana < amplia.",
+          "solucion": "(a) WPAN, (b) WLAN, (c) WMAN, (d) WWAN."
+        },
+        {
+          "id": "u4-e2",
+          "titulo": "Seguridad insuficiente",
+          "enunciado": "Un administrador ficticio protege su WLAN solo con WEP y filtrado de MAC. Explica dos debilidades y la corrección.",
+          "pista": "WEP tiene cifrado roto; una MAC se puede suplantar.",
+          "solucion": "WEP se rompe en minutos con herramientas conocidas y el filtrado MAC se evade suplantando una MAC autorizada visible en el aire. Corrección: WPA2/WPA3 (PSK fuerte o empresarial), desactivar WEP/WPS inseguro y dejar el filtrado, si acaso, como complemento."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "u4-p1",
+          "enunciado": "¿Qué conjunto de canales 2.4 GHz evita solape entre tres AP vecinos?",
+          "opciones": [
+            {
+              "texto": "1, 6 y 11",
+              "correcta": true,
+              "retroalimentacion": "Correcto: son los tres canales sin solape mutuo habituales."
+            },
+            {
+              "texto": "1, 2 y 3",
+              "correcta": false,
+              "retroalimentacion": "Esos se solapan y se interfieren."
+            },
+            {
+              "texto": "Cualquiera, el Wi-Fi no se interfiere",
+              "correcta": false,
+              "retroalimentacion": "El medio es compartido: el solape degrada a todos."
+            }
+          ]
+        },
+        {
+          "id": "u4-p2",
+          "enunciado": "Sobre WEP hoy…",
+          "opciones": [
+            {
+              "texto": "Está roto y no debe usarse; lo vigente es WPA2/WPA3",
+              "correcta": true,
+              "retroalimentacion": "Correcto: WEP solo se estudia como antecedente."
+            },
+            {
+              "texto": "Es suficiente si la clave es larga",
+              "correcta": false,
+              "retroalimentacion": "La debilidad es del mecanismo, no solo de la clave."
+            },
+            {
+              "texto": "Es más seguro que WPA2",
+              "correcta": false,
+              "retroalimentacion": "Es al contrario: WPA2/WPA3 lo reemplazan por seguridad."
+            }
+          ]
+        },
+        {
+          "id": "u4-p3",
+          "enunciado": "El filtrado de MAC como única seguridad…",
+          "opciones": [
+            {
+              "texto": "Es débil: las MAC viajan visibles y se pueden suplantar",
+              "correcta": true,
+              "retroalimentacion": "Correcto: sirve como complemento, no como control principal."
+            },
+            {
+              "texto": "Es equivalente a cifrar con WPA3",
+              "correcta": false,
+              "retroalimentacion": "No cifra nada ni autentica de forma robusta."
+            },
+            {
+              "texto": "Impide escuchar el tráfico",
+              "correcta": false,
+              "retroalimentacion": "El tráfico sigue en el aire; sin cifrado puede capturarse."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "netacad-basicos",
+        "dordal-intro",
+        "peterson-davie",
+        "ieee-get-802",
+        "wireshark-labs"
+      ]
+    }
+  ],
+  "recursos": [
+    {
+      "id": "netacad-basicos",
+      "url": "https://www.netacad.com/es/courses/networking-basics",
+      "titulo": "Conceptos básicos de redes",
+      "autor": "Cisco Networking Academy",
+      "idioma": "es",
+      "tipo": "curso",
+      "unidadIds": [
+        "1",
+        "3",
+        "4"
+      ],
+      "seccion": "Mód. 3 inalámbricas, mód. 11 DHCP, mód. 14 enrutamiento",
+      "minuto": null,
+      "acceso": "Cuenta NetAcad requerida; alta gratuita no ejecutada",
+      "costo": "Sin cargo según ficha; examen CCST de pago aparte",
+      "licencia": "Material propietario Cisco: enlazar, no redistribuir",
+      "consulta": "2026-12-12",
+      "estado": "pendiente",
+      "estadoVerificacion": "Ficha leída 2026-12-12 (curl 200); nivel CCST, no cubre VLAN/STP/OSPF en profundidad"
+    },
+    {
+      "id": "netacad-dispositivos",
+      "url": "https://www.netacad.com/courses/networking-devices-and-initial-configuration?courseLang=es-XL",
+      "titulo": "Dispositivos de Red y Configuración Inicial",
+      "autor": "Cisco Networking Academy",
+      "idioma": "es",
+      "tipo": "curso",
+      "unidadIds": [
+        "2"
+      ],
+      "seccion": "Ethernet en red conmutada, diseño jerárquico, IOS, red pequeña (19 labs)",
+      "minuto": null,
+      "acceso": "Cuenta NetAcad requerida; alta no ejecutada",
+      "costo": "Sin cargo según ficha",
+      "licencia": "Material propietario Cisco: enlazar",
+      "consulta": "2026-12-12",
+      "estado": "pendiente",
+      "estadoVerificacion": "Ficha leída 2026-12-12 (curl 200); sin VLAN/STP/OSPF/ACL"
+    },
+    {
+      "id": "ocw-ua-redes",
+      "url": "https://ocw.ua.es/es/ingenieria-y-arquitectura/redes-2009.html",
+      "titulo": "Redes (2009)",
+      "autor": "Gil, Jara y Candelas — OCW Universidad de Alicante",
+      "idioma": "es",
+      "tipo": "curso OCW",
+      "unidadIds": [
+        "1",
+        "2",
+        "3"
+      ],
+      "seccion": "Cap. 7 HDLC/PPP, cap. 8 conmutación y encaminamiento, cap. 9 OSPF/RIP/BGP",
+      "minuto": null,
+      "acceso": "Sin registro",
+      "costo": "Sin costo",
+      "licencia": "CC BY-NC-SA (consta en la ficha)",
+      "consulta": "2026-12-12",
+      "estado": "pendiente",
+      "estadoVerificacion": "Índice leído 2026-12-12 (curl 200); material 2009–2011, no trata VLAN/STP/ACL/NAT"
+    },
+    {
+      "id": "peterson-davie",
+      "url": "https://book.systemsapproach.org/internetworking/ethernet.html",
+      "titulo": "Computer Networks: A Systems Approach",
+      "autor": "Peterson y Davie",
+      "idioma": "en",
+      "tipo": "libro abierto",
+      "unidadIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "seccion": "§3.2.3 Spanning Tree, §3.2.5 VLAN, §3.4 enrutamiento/OSPF (routing.html), §2.7 Wireless",
+      "minuto": null,
+      "acceso": "Sin registro",
+      "costo": "Sin costo",
+      "licencia": "CC BY 4.0",
+      "consulta": "2026-12-12",
+      "estado": "pendiente",
+      "estadoVerificacion": "Secciones leídas 2026-12-12 (curl 200); sustituto en inglés, teoría"
+    },
+    {
+      "id": "dordal-intro",
+      "url": "https://intronetworks.cs.luc.edu/current2/html/index.html",
+      "titulo": "An Introduction to Computer Networks, 2ª ed.",
+      "autor": "Peter L. Dordal — Loyola University Chicago",
+      "idioma": "en",
+      "tipo": "libro abierto",
+      "unidadIds": [
+        "1",
+        "2",
+        "4"
+      ],
+      "seccion": "§2.4 switches, §3.1 Spanning Tree, §3.2 VLAN, §4.2 Wi-Fi, §9.7 NAT, caps. 13–14 enrutamiento/CIDR",
+      "minuto": null,
+      "acceso": "Sin registro",
+      "costo": "Sin costo",
+      "licencia": "CC BY-NC-ND 3.0 (enlazar, no derivar)",
+      "consulta": "2026-12-12",
+      "estado": "pendiente",
+      "estadoVerificacion": "Índice leído 2026-12-12 (curl 200); sin RIP/OSPF/EIGRP específico"
+    },
+    {
+      "id": "rfc-2328-ospf",
+      "url": "https://www.rfc-editor.org/rfc/rfc2328",
+      "titulo": "RFC 2328 OSPF Version 2",
+      "autor": "IETF (J. Moy)",
+      "idioma": "en",
+      "tipo": "documentación oficial",
+      "unidadIds": [
+        "1"
+      ],
+      "seccion": "Especificación OSPFv2 completa",
+      "minuto": null,
+      "acceso": "Sin registro",
+      "costo": "Sin costo",
+      "licencia": "Distribución ilimitada RFC",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "Comprobado 2026-12-12 (curl 200); referencia normativa, no tutorial"
+    },
+    {
+      "id": "rfc-2453-rip",
+      "url": "https://www.rfc-editor.org/rfc/rfc2453",
+      "titulo": "RFC 2453 RIP Version 2",
+      "autor": "IETF (G. Malkin)",
+      "idioma": "en",
+      "tipo": "documentación oficial",
+      "unidadIds": [
+        "1"
+      ],
+      "seccion": "Especificación RIPv2",
+      "minuto": null,
+      "acceso": "Sin registro",
+      "costo": "Sin costo",
+      "licencia": "Distribución ilimitada RFC",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "Comprobado 2026-12-12 (curl 200)"
+    },
+    {
+      "id": "rfc-7868-eigrp",
+      "url": "https://www.rfc-editor.org/rfc/rfc7868",
+      "titulo": "RFC 7868 Cisco's EIGRP",
+      "autor": "IETF (informativo, Cisco)",
+      "idioma": "en",
+      "tipo": "documentación oficial",
+      "unidadIds": [
+        "1"
+      ],
+      "seccion": "Especificación EIGRP (DUAL, métricas)",
+      "minuto": null,
+      "acceso": "Sin registro",
+      "costo": "Sin costo",
+      "licencia": "Distribución ilimitada RFC",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "Comprobado 2026-12-12 (curl 200); única fuente oficial abierta de EIGRP localizada, en inglés"
+    },
+    {
+      "id": "calculadoraip-labs",
+      "url": "https://calculadoraip.org/packet-tracer",
+      "titulo": "Prácticas de Packet Tracer resueltas paso a paso",
+      "autor": "CalculadoraIP (autor no consta)",
+      "idioma": "es",
+      "tipo": "práctica interactiva guiada",
+      "unidadIds": [
+        "1",
+        "2"
+      ],
+      "seccion": "11 labs: VLAN y troncales, inter-VLAN, DHCP, rutas estáticas, OSPF área única, NAT/PAT",
+      "minuto": null,
+      "acceso": "Gratis y sin registro según la página; requiere Packet Tracer instalado",
+      "costo": "Sin costo según la página",
+      "licencia": "Autor y licencia no constan",
+      "consulta": "2026-12-12",
+      "estado": "pendiente",
+      "estadoVerificacion": "Índice de labs leído 2026-12-12 (curl 200); sin corrección automática en navegador"
+    },
+    {
+      "id": "packet-tracer-intro",
+      "url": "https://www.netacad.com/es/courses/getting-started-cisco-packet-tracer?courseLang=es-XL",
+      "titulo": "Introducción a Cisco Packet Tracer",
+      "autor": "Cisco Networking Academy",
+      "idioma": "es",
+      "tipo": "curso y descarga de simulador",
+      "unidadIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "seccion": "Curso de 2 h; descarga de Packet Tracer tras inscripción",
+      "minuto": null,
+      "acceso": "Inscripción/cuenta requerida; alta y descarga no ejecutadas",
+      "costo": "Sin cargo según ficha",
+      "licencia": "Material propietario Cisco; uso educativo",
+      "consulta": "2026-12-12",
+      "estado": "pendiente",
+      "estadoVerificacion": "Ficha leída 2026-12-12 (curl 200)"
+    },
+    {
+      "id": "ieee-get-802",
+      "url": "https://ieeexplore.ieee.org/browse/standards/get-program/page/series?id=68",
+      "titulo": "IEEE GET Program 802",
+      "autor": "IEEE",
+      "idioma": "en",
+      "tipo": "manual autorizado (normas)",
+      "unidadIds": [
+        "2",
+        "4"
+      ],
+      "seccion": "Serie 802: 802.1Q (VLAN), 802.1D (STP), 802.11",
+      "minuto": null,
+      "acceso": "Cuenta IEEE requerida; alta no ejecutada",
+      "costo": "PDF sin costo con cuenta según programa GET",
+      "licencia": "Propietario IEEE: enlazar",
+      "consulta": "2026-12-12",
+      "estado": "pendiente",
+      "estadoVerificacion": "curl 418 antibot el 2026-12-12; revalidar antes de publicar"
+    },
+    {
+      "id": "wireshark-labs",
+      "url": "https://gaia.cs.umass.edu/kurose_ross/wireshark.php",
+      "titulo": "Wireshark Labs",
+      "autor": "Kurose y Ross (UMass)",
+      "idioma": "en",
+      "tipo": "práctica guiada",
+      "unidadIds": [
+        "2",
+        "4"
+      ],
+      "seccion": "Labs NAT, DHCP, Ethernet and ARP, 802.11 WiFi",
+      "minuto": null,
+      "acceso": "Sin registro; Wireshark gratuito",
+      "costo": "Sin costo",
+      "licencia": "Uso libre citando la fuente; soluciones solo instructores",
+      "consulta": "2026-12-12",
+      "estado": "pendiente",
+      "estadoVerificacion": "Lista de labs leída 2026-12-12 (curl 200); sustituto en inglés"
+    },
+    {
+      "id": "rfc-3022-nat",
+      "url": "https://www.rfc-editor.org/rfc/rfc3022",
+      "titulo": "RFC 3022 Traditional NAT",
+      "autor": "IETF",
+      "idioma": "en",
+      "tipo": "documentación oficial",
+      "unidadIds": [
+        "1"
+      ],
+      "seccion": "NAT tradicional y NAPT/PAT (práctica §8; no es subtema del temario)",
+      "minuto": null,
+      "acceso": "Sin registro",
+      "costo": "Sin costo",
+      "licencia": "Distribución ilimitada RFC",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "Comprobado 2026-12-12 (curl 200)"
+    }
+  ],
+  "herramienta": {
+    "titulo": "Recorrido de paquetes en topología simulada",
+    "estado": "borrador",
+    "ejemploPrecargado": "Host A 198.51.100.10/26 (VLAN 10) → SW1 → R1 → R2 → SW2 → Host B 203.0.113.20/27, con tablas editables acotadas y decisión por salto en tabla accesible.",
+    "estadoOriginal": "especificada"
+  }
+}

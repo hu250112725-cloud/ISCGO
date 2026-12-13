@@ -1,0 +1,1048 @@
+{
+  "clave": "SCD-1021",
+  "nombre": "Redes de Computadoras",
+  "semestre": 6,
+  "creditos": 5,
+  "satca": "2-3-5",
+  "estado": "borrador",
+  "competencias": [
+    "[Oficial] Diseña y elabora un proyecto de cableado estructurado aplicando normas y estándares vigentes para la solución de problemas de conectividad (§4, p. 4).",
+    "Unidad 1: analiza características y clasificación de topologías para seleccionar la más adecuada (§7, p. 6).",
+    "Unidad 2: aplica normas y estándares vigentes que permitan un correcto diseño de una red local (§7, pp. 6–7).",
+    "Unidad 3: selecciona y configura los dispositivos adecuados para garantizar el funcionamiento correcto de una red local (§7, p. 7).",
+    "Unidad 4: analiza, diseña y elabora un proyecto de cableado estructurado conforme a normas y estándares vigentes (§7, pp. 7–8).",
+    "Unidad 5: planifica y diseña redes de datos para un proyecto de conectividad utilizando una metodología de trabajo (§7, pp. 8–9)."
+  ],
+  "previos": [
+    "Analiza los componentes y la funcionalidad de sistemas de comunicación para evaluar las tecnologías actuales como parte de la solución de un proyecto de conectividad (§5, p. 4). El programa no nombra asignaturas prerrequisito."
+  ],
+  "pendientes": [
+    "Revisión cruzada de Dot antes de marcar cualquier unidad como revisada.",
+    "Referencia inicial de Chilpancingo no abrió el 2026-12-12 (servidor cerró la conexión, 3 intentos); reintentar y comparar antes de citarla.",
+    "Sin programa localizado en tsj.mx ni tecmm.edu.mx; sin versión posterior a mayo 2016 localizada.",
+    "U4 cableado estructurado sin manual abierto en español de calidad universitaria; normas TIA/ISO de pago, solo citadas.",
+    "Práctica interactiva de subnetting en español con corrección automática no localizada; sustitutos declarados.",
+    "Libro UNESUM con licencia contradictoria y servidor intermitente; altas gratuitas NetAcad/IEEE/UVEG por comprobar.",
+    "Revalidar enlaces antes del PR y publicar el comentario en cola cuando Juan despierte y apruebe."
+  ],
+  "fuentes": [
+    {
+      "id": "programa-tepic",
+      "url": "https://st03.tepic.tecnm.mx/files/asignaturas/SCD-1021_Redes_de_Computadoras.pdf",
+      "institucion": "TecNM — Instituto Tecnológico de Tepic (encabezado Secretaría Académica/Dirección de Docencia)",
+      "version": "©TecNM mayo 2016",
+      "paginas": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "paginasTexto": "10 pp.; §1 p. 1, §2 pp. 1–2, §4–§5 p. 4, §6 p. 5, §7 pp. 6–9, §8–§9 p. 9, §10–§11 p. 10",
+      "consulta": "2026-12-12",
+      "tipo": "programa oficial",
+      "estadoVerificacion": "verificada dentro del PDF: SCD-1021, SATCA 2-3-5, ISC; semestre 6 según índice de Tepic/MALLA, no consta en el PDF"
+    },
+    {
+      "id": "programa-suryucatan",
+      "url": "https://suryucatan.tecnm.mx/wp-content/uploads/2020/06/Temario-6to-Semestre.pdf",
+      "institucion": "TecNM — Instituto Tecnológico Superior del Sur del Estado de Yucatán",
+      "version": "©TecNM mayo 2016 (compendio 6.º semestre ISIC-2010-224)",
+      "paginas": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        63,
+        1021
+      ],
+      "paginasTexto": "63 pp.; SCD-1021 en pp. 14–23 del PDF",
+      "consulta": "2026-12-12",
+      "tipo": "programa oficial (corroboración)",
+      "estadoVerificacion": "texto del segmento idéntico al PDF de Tepic (diff sin diferencias)",
+      "urlOriginal": "http://suryucatan.tecnm.mx/wp-content/uploads/2020/06/Temario-6to-Semestre.pdf"
+    },
+    {
+      "id": "indice-tepic",
+      "url": "https://www.tepic.tecnm.mx/ofertaeducativa/licenciatura/ingenieria-en-sistemas-computacionales",
+      "institucion": "TecNM — Instituto Tecnológico de Tepic",
+      "version": "ISIC-2010-224, fila 32: SCD-1021, HT 2, HP 3, 5 créditos, semestre 6",
+      "paginas": [],
+      "paginasTexto": "página web, tabla Plan de estudios",
+      "consulta": "2026-12-12",
+      "tipo": "índice oficial (pista)",
+      "estadoVerificacion": "enlaza el PDF principal; coincide con MALLA.md en semestre y créditos"
+    }
+  ],
+  "unidades": [
+    {
+      "id": "1",
+      "titulo": "Introducción a redes de datos",
+      "objetivo": "[Oficial] Analiza las características y clasificación de las topologías de redes para seleccionar la más adecuada de acuerdo a las necesidades (§7, p. 6).",
+      "resumen": "[Propio] Una red de datos conecta nodos para compartir información y recursos. Se clasifica por alcance (PAN, LAN, MAN, WAN), por relación entre nodos y por topología: la física describe el cableado y la lógica, el camino que siguen los datos, y no siempre coinciden. Elegir topología es balancear costo de enlaces, facilidad de expansión y qué pasa cuando un enlace o el nodo central falla.",
+      "estado": "borrador",
+      "fuenteId": "programa-tepic",
+      "paginas": [
+        5,
+        6,
+        7
+      ],
+      "paginasTexto": "§6 p. 5; §7 p. 6",
+      "subtemas": [
+        {
+          "id": "1.1",
+          "titulo": "Orígenes y evolución"
+        },
+        {
+          "id": "1.2",
+          "titulo": "Conceptos básicos de redes"
+        },
+        {
+          "id": "1.3",
+          "titulo": "Clasificación de redes"
+        },
+        {
+          "id": "1.4",
+          "titulo": "Topologías de redes: físicas y Lógicas"
+        }
+      ],
+      "aplicacion": "[Propio] En una oficina pequeña, una estrella con switch central facilita aislar una falla en un cable sin tumbar a los demás; en un enlace entre dos edificios se piensa como WAN aunque la distancia sea corta, porque cambia quién administra el medio.",
+      "ejemplo": {
+        "titulo": "Enlaces en estrella frente a malla completa",
+        "etiqueta": "propio",
+        "enunciado": "Red ficticia de 12 nodos. Compara el número de enlaces de una estrella con nodo central contra una malla completa donde cada nodo se conecta con todos los demás.",
+        "pasos": [
+          "Estrella: cada uno de los 12 nodos usa 1 enlace al centro, total 12 enlaces.",
+          "Malla completa: enlaces = n(n−1)/2 = 12×11/2 = 66 enlaces.",
+          "La malla da caminos alternos si un enlace falla, pero cuesta 5.5 veces más enlaces (66/12) y más puertos por nodo (11 contra 1).",
+          "Conclusión con criterio declarado: para una LAN de oficina suele ganar la estrella por costo y administración; la redundancia se agrega solo en enlaces críticos."
+        ],
+        "pruebaEscritorio": [
+          "Recomputado: 12×11/2 = 66; 66/12 = 5.5. Con n=2 ambas dan 1 enlace; con n=3, estrella 3 y malla 3."
+        ]
+      },
+      "ejercicios": [
+        {
+          "id": "u1e1",
+          "titulo": "Enlaces de malla con 8 nodos",
+          "enunciado": "¿Cuántos enlaces necesita una malla completa de 8 nodos y cuántos una estrella con centro?",
+          "pista": "Malla: n(n−1)/2.",
+          "solucion": "Malla: 8×7/2 = 28 enlaces. Estrella: 8 enlaces al centro. La malla usa 20 enlaces más."
+        },
+        {
+          "id": "u1e2",
+          "titulo": "Clasificar por alcance",
+          "enunciado": "Clasifica: (a) audífonos Bluetooth con el celular, (b) red de un laboratorio, (c) red que une dos campus en la misma ciudad, (d) Internet.",
+          "pista": "Piensa en distancia y administración.",
+          "solucion": "(a) PAN, (b) LAN, (c) MAN o WAN según quién administre el enlace entre campus —se declara el criterio—, (d) WAN/red de redes. La clasificación por alcance es orientativa, no una frontera física exacta."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "u1p1",
+          "enunciado": "En una estrella física con switch, si se corta el cable de un nodo, ¿qué pasa con los demás?",
+          "opciones": [
+            {
+              "texto": "Toda la red deja de funcionar",
+              "correcta": false,
+              "retroalimentacion": "Eso pasaría si fallara el nodo central o un bus compartido, no un enlace individual."
+            },
+            {
+              "texto": "Solo ese nodo queda desconectado; los demás siguen",
+              "correcta": true,
+              "retroalimentacion": "Cada nodo tiene su enlace al centro: la falla se aísla."
+            },
+            {
+              "texto": "Los datos se rerutean solos por otros nodos",
+              "correcta": false,
+              "retroalimentacion": "Eso sería comportamiento de malla, no de estrella simple."
+            }
+          ]
+        },
+        {
+          "id": "u1p2",
+          "enunciado": "¿Qué distingue topología física de lógica?",
+          "opciones": [
+            {
+              "texto": "La física es el cableado y la lógica el camino de los datos",
+              "correcta": true,
+              "retroalimentacion": "Pueden diferir: cableado en estrella puede comportarse lógicamente como bus en equipos antiguos con hub."
+            },
+            {
+              "texto": "Son dos nombres de lo mismo",
+              "correcta": false,
+              "retroalimentacion": "El programa las separa en 1.4 porque describen cosas distintas."
+            },
+            {
+              "texto": "La lógica solo aplica a redes inalámbricas",
+              "correcta": false,
+              "retroalimentacion": "También aplica a redes cableadas."
+            }
+          ]
+        },
+        {
+          "id": "u1p3",
+          "enunciado": "Una malla completa de 10 nodos necesita…",
+          "opciones": [
+            {
+              "texto": "10 enlaces",
+              "correcta": false,
+              "retroalimentacion": "Eso sería la estrella con centro."
+            },
+            {
+              "texto": "45 enlaces",
+              "correcta": true,
+              "retroalimentacion": "10×9/2 = 45."
+            },
+            {
+              "texto": "90 enlaces",
+              "correcta": false,
+              "retroalimentacion": "10×9 cuenta cada enlace dos veces; hay que dividir entre 2."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "uveg-redes",
+        "cisco-netacad",
+        "ocw-ua-redes",
+        "dordal-intro"
+      ]
+    },
+    {
+      "id": "2",
+      "titulo": "Normas y estándares de redes de datos",
+      "objetivo": "[Oficial] Aplica normas y estándares vigentes, que permitan un correcto diseño de una red local (§7, pp. 6–7).",
+      "resumen": "[Propio] OSI (7 capas) es un modelo de referencia para razonar y ubicar funciones y fallas; TCP/IP (4 o 5 capas según la presentación) es la pila que realmente corre en Internet. IEEE 802 estandariza el enlace y el medio en LAN: 802.3 Ethernet cableada y 802.11 Wi-Fi son los casos centrales. Al enviar, cada capa encapsula: agrega su cabecera y entrega la unidad de datos a la capa inferior.",
+      "estado": "borrador",
+      "fuenteId": "programa-tepic",
+      "paginas": [
+        5,
+        6,
+        7
+      ],
+      "paginasTexto": "§6 p. 5; §7 pp. 6–7",
+      "subtemas": [
+        {
+          "id": "2.1",
+          "titulo": "Modelo de Comunicación OSI"
+        },
+        {
+          "id": "2.2",
+          "titulo": "Modelo de Comunicación TCP/IP"
+        },
+        {
+          "id": "2.3",
+          "titulo": "Estándares IEEE 802"
+        },
+        {
+          "id": "2.3.1",
+          "titulo": "Estándares IEEE 802 para Redes Alámbricas"
+        },
+        {
+          "id": "2.3.2",
+          "titulo": "Estándares IEEE 802 para Redes Inalámbricas"
+        },
+        {
+          "id": "2.4",
+          "titulo": "Pilas de protocolos y flujo de datos"
+        }
+      ],
+      "aplicacion": "[Propio] Al depurar «no hay Internet», ubicar la capa ahorra tiempo: enlace caído (física/enlace), IP mal configurada (red), puerto cerrado (transporte) o DNS que no resuelve (aplicación) son fallas distintas con pruebas distintas.",
+      "ejemplo": {
+        "titulo": "Encapsulación y eficiencia de una trama",
+        "etiqueta": "propio",
+        "enunciado": "Datos de aplicación de 1000 bytes. Supuestos declarados: cabecera TCP 20 bytes, cabecera IP 20 bytes, cabecera Ethernet 14 bytes; se ignoran FCS, preámbulo y relleno. ¿Cuántos bytes viajan y qué eficiencia resulta?",
+        "pasos": [
+          "Transporte: 1000 + 20 = 1020 bytes de segmento TCP.",
+          "Red: 1020 + 20 = 1040 bytes de paquete IP.",
+          "Enlace: 1040 + 14 = 1054 bytes de trama Ethernet bajo los supuestos.",
+          "Eficiencia = 1000/1054 ≈ 0.949, es decir 94.9 % de los bytes son datos útiles en este modelo."
+        ],
+        "pruebaEscritorio": [
+          "Recomputado: 1000+20+20+14 = 1054; 1000/1054 = 0.9488 ≈ 94.9 %. Con datos de 100 bytes la eficiencia bajaría a 100/154 ≈ 64.9 %: las cabeceras pesan más en mensajes cortos."
+        ]
+      },
+      "ejercicios": [
+        {
+          "id": "u2e1",
+          "titulo": "Eficiencia con mensaje corto",
+          "enunciado": "Repite el ejemplo con datos de 200 bytes y las mismas cabeceras (20+20+14).",
+          "pista": "Total = datos + 54.",
+          "solucion": "Total = 254 bytes; eficiencia = 200/254 ≈ 78.7 %."
+        },
+        {
+          "id": "u2e2",
+          "titulo": "Ubicar la capa",
+          "enunciado": "Ubica en OSI: (a) dirección MAC, (b) dirección IP, (c) puerto TCP, (d) cable de par trenzado.",
+          "pista": "MAC es enlace; IP es red.",
+          "solucion": "(a) Capa 2 enlace, (b) capa 3 red, (c) capa 4 transporte, (d) capa 1 física."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "u2p1",
+          "enunciado": "¿Qué estándar IEEE corresponde a Ethernet cableada?",
+          "opciones": [
+            {
+              "texto": "802.11",
+              "correcta": false,
+              "retroalimentacion": "802.11 es Wi-Fi, redes inalámbricas (2.3.2)."
+            },
+            {
+              "texto": "802.3",
+              "correcta": true,
+              "retroalimentacion": "802.3 define Ethernet sobre medios cableados."
+            },
+            {
+              "texto": "802.15",
+              "correcta": false,
+              "retroalimentacion": "802.15 cubre redes personales inalámbricas, no Ethernet."
+            }
+          ]
+        },
+        {
+          "id": "u2p2",
+          "enunciado": "Al bajar por la pila al enviar, cada capa…",
+          "opciones": [
+            {
+              "texto": "Quita la cabecera de la capa superior",
+              "correcta": false,
+              "retroalimentacion": "Quitar cabeceras ocurre al recibir, al subir."
+            },
+            {
+              "texto": "Agrega su cabecera encapsulando la unidad recibida",
+              "correcta": true,
+              "retroalimentacion": "Esa es la encapsulación de 2.4."
+            },
+            {
+              "texto": "Cifra los datos siempre",
+              "correcta": false,
+              "retroalimentacion": "El cifrado depende del protocolo, no es automático por capa."
+            }
+          ]
+        },
+        {
+          "id": "u2p3",
+          "enunciado": "OSI frente a TCP/IP: lo correcto es…",
+          "opciones": [
+            {
+              "texto": "OSI es la pila que usa Internet y TCP/IP un modelo teórico",
+              "correcta": false,
+              "retroalimentacion": "Es al revés: TCP/IP es la pila real de Internet."
+            },
+            {
+              "texto": "OSI es modelo de referencia de 7 capas; TCP/IP es la pila implementada",
+              "correcta": true,
+              "retroalimentacion": "OSI sirve para razonar y clasificar; TCP/IP corre en la práctica."
+            },
+            {
+              "texto": "Ambos tienen exactamente 7 capas",
+              "correcta": false,
+              "retroalimentacion": "TCP/IP se presenta en 4 o 5 capas según el autor."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "uveg-redes",
+        "cisco-netacad",
+        "ocw-ua-redes",
+        "peterson-davie",
+        "rfc1918",
+        "ieee-get",
+        "wireshark-labs"
+      ]
+    },
+    {
+      "id": "3",
+      "titulo": "Dispositivos de red",
+      "objetivo": "[Oficial] Selecciona y configura los dispositivos adecuados para garantizar el funcionamiento correcto de una red local (§7, p. 7).",
+      "resumen": "[Propio] Cada dispositivo se entiende por la capa en que decide: repetidores y hubs (física) solo regeneran o repiten señal; switches y puentes (enlace) reenvían por dirección MAC y separan dominios de colisión por puerto; routers (red) reenvían por IP y separan dominios de broadcast; pasarelas y proxies (capas superiores) traducen o median entre aplicaciones. Configurar empieza por saber qué decisión toma cada caja.",
+      "estado": "borrador",
+      "fuenteId": "programa-tepic",
+      "paginas": [
+        5,
+        6,
+        7
+      ],
+      "paginasTexto": "§6 p. 5; §7 p. 7",
+      "subtemas": [
+        {
+          "id": "3.1",
+          "titulo": "Dispositivos de capa física"
+        },
+        {
+          "id": "3.2",
+          "titulo": "Dispositivos de capa de enlace"
+        },
+        {
+          "id": "3.3",
+          "titulo": "Dispositivos de capa de red"
+        },
+        {
+          "id": "3.4",
+          "titulo": "Dispositivos de capas superiores"
+        }
+      ],
+      "aplicacion": "[Propio] Sustituir un hub por un switch en un laboratorio elimina colisiones entre estaciones; poner un router entre dos laboratorios separa sus broadcasts y permite aplicar políticas por subred.",
+      "ejemplo": {
+        "titulo": "Dominios de colisión y broadcast",
+        "etiqueta": "propio",
+        "enunciado": "Red ficticia: 10 computadoras conectadas a un switch. Luego se parten en dos grupos de 5, cada uno en su switch, unidos por un router. Cuenta dominios de colisión y de broadcast en cada caso, suponiendo enlaces full-duplex al switch.",
+        "pasos": [
+          "Caso 1, un switch: cada puerto es su dominio de colisión en full-duplex: 10 dominios de colisión.",
+          "Caso 1: el switch reenvía broadcast a todos los puertos: 1 dominio de broadcast.",
+          "Caso 2, dos switches y router: siguen siendo 10 dominios de colisión, uno por computadora.",
+          "Caso 2: el router no reenvía broadcast entre redes: 2 dominios de broadcast, uno por grupo."
+        ],
+        "pruebaEscritorio": [
+          "Recomputado con el modelo declarado. Con un hub en vez de switch, el caso 1 tendría 1 solo dominio de colisión compartido por las 10 computadoras."
+        ]
+      },
+      "ejercicios": [
+        {
+          "id": "u3e1",
+          "titulo": "Hub contra switch",
+          "enunciado": "8 computadoras en un hub: ¿dominios de colisión y de broadcast? ¿Y en un switch full-duplex?",
+          "pista": "El hub repite a todos; el switch decide por MAC.",
+          "solucion": "Hub: 1 dominio de colisión y 1 de broadcast. Switch: 8 dominios de colisión y 1 de broadcast."
+        },
+        {
+          "id": "u3e2",
+          "titulo": "Elegir dispositivo",
+          "enunciado": "Necesitas unir dos subredes IP distintas y que el broadcast de una no pase a la otra. ¿Switch o router? ¿Por qué?",
+          "pista": "Piensa en qué capa decide cada uno.",
+          "solucion": "Router: decide por dirección IP (capa 3) y no reenvía broadcast entre redes; un switch solo separa colisiones, no broadcasts."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "u3p1",
+          "enunciado": "Un switch reenvía tramas según…",
+          "opciones": [
+            {
+              "texto": "La dirección IP destino",
+              "correcta": false,
+              "retroalimentacion": "Eso lo hace el router en capa 3."
+            },
+            {
+              "texto": "La dirección MAC destino",
+              "correcta": true,
+              "retroalimentacion": "El switch aprende MAC por puerto y reenvía en capa 2."
+            },
+            {
+              "texto": "El puerto TCP destino",
+              "correcta": false,
+              "retroalimentacion": "El puerto TCP es de transporte, capa 4."
+            }
+          ]
+        },
+        {
+          "id": "u3p2",
+          "enunciado": "¿Qué dispositivo separa dominios de broadcast?",
+          "opciones": [
+            {
+              "texto": "El hub",
+              "correcta": false,
+              "retroalimentacion": "El hub repite todo a todos los puertos."
+            },
+            {
+              "texto": "El switch",
+              "correcta": false,
+              "retroalimentacion": "El switch reenvía broadcast a toda la LAN (salvo VLAN, fuera de este modelo)."
+            },
+            {
+              "texto": "El router",
+              "correcta": true,
+              "retroalimentacion": "El router une redes distintas y no propaga broadcast entre ellas."
+            }
+          ]
+        },
+        {
+          "id": "u3p3",
+          "enunciado": "Un repetidor trabaja en…",
+          "opciones": [
+            {
+              "texto": "Capa física: regenera la señal sin interpretar tramas",
+              "correcta": true,
+              "retroalimentacion": "No lee MAC ni IP; solo restaura la señal."
+            },
+            {
+              "texto": "Capa de red: elige ruta por IP",
+              "correcta": false,
+              "retroalimentacion": "Esa es la función del router."
+            },
+            {
+              "texto": "Capa de aplicación: traduce protocolos",
+              "correcta": false,
+              "retroalimentacion": "Eso corresponde a pasarelas de capas superiores."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "cisco-netacad",
+        "peterson-davie",
+        "dordal-intro",
+        "wireshark-labs"
+      ]
+    },
+    {
+      "id": "4",
+      "titulo": "Cableado estructurado",
+      "objetivo": "[Oficial] Analiza, diseña, y elabora un proyecto de cableado estructurado para proporcionar soluciones de conectividad, conforme a las normas y estándares vigentes (§7, pp. 7–8).",
+      "resumen": "[Propio] El cableado estructurado ordena el medio físico con normas (familia TIA-568 e ISO/IEC 11801, documentos de pago: se citan, no se reproducen), componentes identificables (cuarto de telecomunicaciones, paneles de parcheo, cable horizontal, salidas) y etiquetado consistente. La regla práctica central del canal de par trenzado: enlace horizontal máximo de 90 m y canal total máximo de 100 m incluyendo cordones; verificar con pruebas y documentar en la memoria técnica.",
+      "estado": "borrador",
+      "fuenteId": "programa-tepic",
+      "paginas": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "paginasTexto": "§6 p. 5; §7 pp. 7–8",
+      "subtemas": [
+        {
+          "id": "4.1",
+          "titulo": "Normas y estándares"
+        },
+        {
+          "id": "4.2",
+          "titulo": "Componentes y herramientas de Instalación"
+        },
+        {
+          "id": "4.3",
+          "titulo": "Identificación y especificaciones"
+        }
+      ],
+      "aplicacion": "[Propio] Etiquetar cada salida y su puerto en el panel convierte una falla futura en minutos de diagnóstico en vez de horas siguiendo cables; medir longitudes antes de instalar evita enlaces que certifican mal.",
+      "ejemplo": {
+        "titulo": "Verificar longitudes de un canal",
+        "etiqueta": "propio",
+        "enunciado": "Salida ficticia: cable horizontal de 78 m desde el panel hasta la salida, cordón de parcheo de 3 m y cordón de equipo de 2 m. Verifica contra los límites declarados: horizontal ≤ 90 m y canal total ≤ 100 m.",
+        "pasos": [
+          "Horizontal: 78 m ≤ 90 m, cumple con 12 m de margen.",
+          "Canal total: 78 + 3 + 2 = 83 m ≤ 100 m, cumple con 17 m de margen.",
+          "Conclusión: el canal cumple ambos límites bajo estos supuestos; queda registrar longitudes y etiquetas en la memoria técnica."
+        ],
+        "pruebaEscritorio": [
+          "Recomputado: 78+3+2 = 83. Si el horizontal midiera 95 m fallaría aunque el total fuera 100 m: el límite de 90 m es independiente."
+        ]
+      },
+      "ejercicios": [
+        {
+          "id": "u4e1",
+          "titulo": "Canal que no cumple",
+          "enunciado": "Horizontal de 88 m, cordones de 7 m y 6 m. ¿Cumple horizontal ≤ 90 m y canal ≤ 100 m? ¿Qué ajustas?",
+          "pista": "Suma cordones al horizontal para el canal.",
+          "solucion": "Horizontal 88 ≤ 90 cumple, pero canal = 88+7+6 = 101 m > 100 m, no cumple. Ajuste: cordones más cortos (p. ej. 5 m y 5 m dan 98 m) o acercar el cuarto de telecomunicaciones."
+        },
+        {
+          "id": "u4e2",
+          "titulo": "Identificación",
+          "enunciado": "Diseña una etiqueta para la salida 14 del laboratorio B, piso 2, panel P1 puerto 14, y di dónde se registra.",
+          "pista": "Incluye edificio/piso, cuarto, panel y puerto.",
+          "solucion": "Ejemplo válido: «B-P2-LAB-P1-14» en la salida y la misma clave en el puerto del panel; se registra en la memoria técnica con longitud medida y resultado de la prueba. Lo importante es que el esquema sea único y consistente, no estas letras exactas."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "u4p1",
+          "enunciado": "El límite habitual del enlace horizontal de par trenzado es…",
+          "opciones": [
+            {
+              "texto": "90 m, con canal total de 100 m incluyendo cordones",
+              "correcta": true,
+              "retroalimentacion": "Es la regla práctica de la familia TIA-568 citada en la explicación."
+            },
+            {
+              "texto": "100 m de horizontal más cordones sin límite",
+              "correcta": false,
+              "retroalimentacion": "El total del canal también tiene límite: 100 m."
+            },
+            {
+              "texto": "185 m, como el coaxial delgado antiguo",
+              "correcta": false,
+              "retroalimentacion": "Esa cifra era de otro medio, no del par trenzado estructurado."
+            }
+          ]
+        },
+        {
+          "id": "u4p2",
+          "enunciado": "¿Para qué sirve la identificación/etiquetado (4.3)?",
+          "opciones": [
+            {
+              "texto": "Solo para que se vea ordenado",
+              "correcta": false,
+              "retroalimentacion": "Su función es operativa: localizar y mantener."
+            },
+            {
+              "texto": "Para localizar cada salida y su puerto al diagnosticar y mantener",
+              "correcta": true,
+              "retroalimentacion": "Sin etiquetas, cada falla exige rastrear cables físicamente."
+            },
+            {
+              "texto": "Para aumentar la velocidad del enlace",
+              "correcta": false,
+              "retroalimentacion": "La etiqueta no cambia el desempeño eléctrico."
+            }
+          ]
+        },
+        {
+          "id": "u4p3",
+          "enunciado": "Las normas TIA/ISO de cableado…",
+          "opciones": [
+            {
+              "texto": "Se descargan gratis como los RFC",
+              "correcta": false,
+              "retroalimentacion": "Son documentos de pago; en la ficha se citan sin reproducirlas."
+            },
+            {
+              "texto": "Son documentos de pago: se citan y se enlaza al editor, no se copian",
+              "correcta": true,
+              "retroalimentacion": "Por eso U4 se apoya en material propio y sustitutos declarados."
+            },
+            {
+              "texto": "No existen; cada instalador inventa su criterio",
+              "correcta": false,
+              "retroalimentacion": "Existen y son el objeto de 4.1."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "ocw-ua-redes",
+        "ieee-get",
+        "uveg-redes"
+      ]
+    },
+    {
+      "id": "5",
+      "titulo": "Planificación y diseño de una red LAN",
+      "objetivo": "[Oficial] Planifica y diseña redes de datos para la implementación de un proyecto de conectividad en las empresas, utilizando una metodología de trabajo (§7, pp. 8–9).",
+      "resumen": "[Propio] Diseñar una LAN es pasar de necesidades (usuarios, servicios, crecimiento) a un diseño lógico (topología, subredes y direccionamiento IP) y uno físico (cableado, dispositivos, servidores, sistemas operativos), cerrar con pruebas y liberación, y dejarlo todo en la memoria técnica. El direccionamiento se planifica con bloques privados RFC 1918 en redes reales internas y con bloques de documentación RFC 5737 en ejemplos ficticios como los de esta ficha.",
+      "estado": "borrador",
+      "fuenteId": "programa-tepic",
+      "paginas": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "paginasTexto": "§6 p. 5; §7 pp. 8–9",
+      "subtemas": [
+        {
+          "id": "5.1",
+          "titulo": "Memoria técnica"
+        },
+        {
+          "id": "5.2",
+          "titulo": "Análisis de necesidades y requerimientos"
+        },
+        {
+          "id": "5.3",
+          "titulo": "Diseño lógico de la red"
+        },
+        {
+          "id": "5.3.1",
+          "titulo": "Direccionamiento IP"
+        },
+        {
+          "id": "5.4",
+          "titulo": "Diseño físico de la red"
+        },
+        {
+          "id": "5.4.1",
+          "titulo": "Sistema de cableado estructurado"
+        },
+        {
+          "id": "5.4.2",
+          "titulo": "Dispositivos de red"
+        },
+        {
+          "id": "5.4.3",
+          "titulo": "Servidores y estaciones de trabajo"
+        },
+        {
+          "id": "5.4.4",
+          "titulo": "Sistemas operativos de red y aplicaciones"
+        },
+        {
+          "id": "5.4.5",
+          "titulo": "Pruebas y liberación"
+        }
+      ],
+      "aplicacion": "[Propio] Un plan de direccionamiento documentado evita IP duplicadas cuando crece la red y permite que otra persona mantenga la LAN sin adivinar qué rango usa cada laboratorio.",
+      "ejemplo": {
+        "titulo": "Dividir una red ficticia en 4 subredes",
+        "etiqueta": "propio",
+        "enunciado": "Red ficticia de documentación 198.51.100.0/24 (RFC 5737). Divídela en 4 subredes iguales y da red, broadcast y rango utilizable de la segunda subred.",
+        "pasos": [
+          "4 subredes piden 2 bits prestados: nuevo prefijo /26, máscara 255.255.255.192.",
+          "Cada subred tiene 2^(32−26) = 64 direcciones; utilizables 64−2 = 62 (sin red ni broadcast).",
+          "Subredes: .0/26, .64/26, .128/26 y .192/26.",
+          "Segunda subred: red 198.51.100.64, broadcast 198.51.100.127, utilizables .65 a .126."
+        ],
+        "pruebaEscritorio": [
+          "Recomputado: bloque 64; .64+63 = .127 broadcast; utilizables .65–.126 = 62 direcciones. En una LAN real interna se usaría un bloque privado RFC 1918, no el de documentación."
+        ]
+      },
+      "ejercicios": [
+        {
+          "id": "u5e1",
+          "titulo": "Hosts en un /27",
+          "enunciado": "¿Cuántas direcciones utilizables tiene una subred /27 y cuál es su máscara?",
+          "pista": "Utilizables = 2^(32−prefijo) − 2.",
+          "solucion": "2^5 − 2 = 30 utilizables; máscara 255.255.255.224."
+        },
+        {
+          "id": "u5e2",
+          "titulo": "¿Misma subred?",
+          "enunciado": "Con prefijo /26, ¿están 198.51.100.70 y 198.51.100.120 en la misma subred? ¿Y .70 con .130?",
+          "pista": "Bloques de 64: .0, .64, .128, .192.",
+          "solucion": ".70 y .120 caen en .64/26: misma subred. .130 cae en .128/26: subred distinta, se necesita router entre ellas."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "u5p1",
+          "enunciado": "En una subred /26, las direcciones utilizables son…",
+          "opciones": [
+            {
+              "texto": "64",
+              "correcta": false,
+              "retroalimentacion": "64 es el total; red y broadcast no se asignan a hosts en este modelo."
+            },
+            {
+              "texto": "62",
+              "correcta": true,
+              "retroalimentacion": "2^6 − 2 = 62."
+            },
+            {
+              "texto": "26",
+              "correcta": false,
+              "retroalimentacion": "26 es la longitud del prefijo, no el número de hosts."
+            }
+          ]
+        },
+        {
+          "id": "u5p2",
+          "enunciado": "Los bloques 10.0.0.0/8, 172.16.0.0/12 y 192.168.0.0/16 son…",
+          "opciones": [
+            {
+              "texto": "Bloques privados RFC 1918 para redes internas",
+              "correcta": true,
+              "retroalimentacion": "Se usan sin coordinación con IANA dentro de la organización."
+            },
+            {
+              "texto": "Bloques de documentación RFC 5737",
+              "correcta": false,
+              "retroalimentacion": "Los de documentación son 192.0.2.0/24, 198.51.100.0/24 y 203.0.113.0/24."
+            },
+            {
+              "texto": "Direcciones públicas asignables a cualquier servidor",
+              "correcta": false,
+              "retroalimentacion": "No se enrutan como públicas en Internet."
+            }
+          ]
+        },
+        {
+          "id": "u5p3",
+          "enunciado": "La memoria técnica (5.1) sirve para…",
+          "opciones": [
+            {
+              "texto": "Sustituir las pruebas de liberación",
+              "correcta": false,
+              "retroalimentacion": "Las pruebas son 5.4.5; la memoria las documenta, no las reemplaza."
+            },
+            {
+              "texto": "Documentar diseño, direccionamiento, etiquetas y pruebas para mantener la red",
+              "correcta": true,
+              "retroalimentacion": "Es el entregable que permite operar y auditar lo instalado."
+            },
+            {
+              "texto": "Solo cumplir un trámite sin uso posterior",
+              "correcta": false,
+              "retroalimentacion": "Su uso es mantenimiento, crecimiento y diagnóstico."
+            }
+          ]
+        }
+      ],
+      "recursoIds": [
+        "cisco-netacad",
+        "rfc1918",
+        "iana-especial",
+        "subnet-practice",
+        "calculadoraip",
+        "dordal-intro"
+      ]
+    }
+  ],
+  "recursos": [
+    {
+      "id": "uveg-redes",
+      "url": "https://uveg.edu.mx/comunicacion-y-redes",
+      "titulo": "Comunicación y redes — curso en línea",
+      "autor": "Universidad Virtual del Estado de Guanajuato (UVEG)",
+      "idioma": "es",
+      "tipo": "curso",
+      "unidadIds": [
+        "1",
+        "2",
+        "4",
+        "5"
+      ],
+      "seccion": "Contenido temático: Módulo 1 introducción/clasificación/topologías; Módulo 2 OSI, TCP/IP, medios y normas; Módulo 3 SO de red",
+      "minuto": null,
+      "acceso": "acceso gratuito con inscripción; documento de acreditación final de pago; alta no comprobada",
+      "costo": "gratis (acreditación de pago)",
+      "licencia": "no consta en la página; enlazar, no redistribuir",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado por lectura web 2026-12-12 (HTTP 200)"
+    },
+    {
+      "id": "cisco-netacad",
+      "url": "https://www.netacad.com/es/courses/networking-basics",
+      "titulo": "Conceptos básicos de redes — Cisco Networking Academy",
+      "autor": "Cisco Networking Academy",
+      "idioma": "es",
+      "tipo": "curso",
+      "unidadIds": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "seccion": "Resultados de aprendizaje de la ficha; ruta Técnico en Redes: dispositivos/configuración inicial y direccionamiento IPv4/IPv6",
+      "minuto": null,
+      "acceso": "curso «sin cargo» según la ficha; requiere cuenta NetAcad, alta gratuita no comprobada; certificación CCST de pago aparte",
+      "costo": "gratis según ficha (cuenta por comprobar)",
+      "licencia": "material propietario de Cisco; enlazar, no copiar",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado por lectura web 2026-12-12 (HTTP 200)"
+    },
+    {
+      "id": "ocw-ua-redes",
+      "url": "https://ocw.ua.es/es/ingenieria-y-arquitectura/redes-2009.html",
+      "titulo": "Redes (2009) — OpenCourseWare Universidad de Alicante",
+      "autor": "Pablo Gil Vázquez, Carlos Alberto Jara Bravo y Francisco Andrés Candelas Herías, Universidad de Alicante",
+      "idioma": "es",
+      "tipo": "curso",
+      "unidadIds": [
+        "1",
+        "2",
+        "4"
+      ],
+      "seccion": "Cap. 1 introducción/topologías/OSI/TCP-IP; Cap. 4 medios de transmisión; Caps. 5–9 enlace, red y encaminamiento",
+      "minuto": null,
+      "acceso": "sin registro, descarga directa",
+      "costo": "gratis",
+      "licencia": "CC BY-NC-SA 3.0 ES (sello en la página)",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado por lectura web 2026-12-12 (HTTP 200); material 2009–2011, revisar cifras de velocidades"
+    },
+    {
+      "id": "unesum-libro",
+      "url": "https://repositorio.unesum.edu.ec/handle/53000/2137",
+      "titulo": "Redes de Computadoras — libro en repositorio UNESUM (2018)",
+      "autor": "Regalado Jalca et al., docentes UNESUM; Editorial Área de Innovación y Desarrollo",
+      "idioma": "es",
+      "tipo": "libro",
+      "unidadIds": [
+        "1",
+        "2"
+      ],
+      "seccion": "Cap. I redes y medios; Cap. VI protocolos; Cap. VII enlace; Cap. VIII TCP/IP y OSI",
+      "minuto": null,
+      "acceso": "texto completo en repositorio institucional, sin registro",
+      "costo": "gratis",
+      "licencia": "ambigua: el repositorio sugiere Creative Commons sin tipo y el PDF reserva derechos; enlazar al repositorio, no redistribuir",
+      "consulta": "2026-12-12",
+      "estado": "pendiente",
+      "estadoVerificacion": "contenido leído por fetch 2026-12-12; curl directo devolvió 000 en dos intentos, servidor intermitente, revalidar"
+    },
+    {
+      "id": "peterson-davie",
+      "url": "https://book.systemsapproach.org/",
+      "titulo": "Computer Networks: A Systems Approach",
+      "autor": "Larry Peterson y Bruce Davie",
+      "idioma": "en",
+      "tipo": "libro abierto",
+      "unidadIds": [
+        "2",
+        "3",
+        "5"
+      ],
+      "seccion": "Cap. 1 Foundation; Cap. 2 Direct Links; Cap. 3 Internetworking (IP, subnetting); Cap. 9 aplicaciones/gestión",
+      "minuto": null,
+      "acceso": "lectura completa sin registro; edición impresa de pago aparte",
+      "costo": "gratis",
+      "licencia": "CC BY 4.0 (prefacio, con atribución indicada)",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado por lectura web 2026-12-12 (HTTP 200); sustituto en inglés"
+    },
+    {
+      "id": "dordal-intro",
+      "url": "https://intronetworks.cs.luc.edu/",
+      "titulo": "An Introduction to Computer Networks",
+      "autor": "Peter L. Dordal, Loyola University Chicago",
+      "idioma": "en",
+      "tipo": "libro abierto",
+      "unidadIds": [
+        "1",
+        "3",
+        "5"
+      ],
+      "seccion": "Cap. 1 Overview; Cap. 2 Ethernet/switches; Cap. 9 IPv4 y 9.6 subredes; Caps. 13–14 enrutamiento/CIDR",
+      "minuto": null,
+      "acceso": "sin registro",
+      "costo": "gratis",
+      "licencia": "CC BY-NC-ND 3.0 (portada); no adaptar sin revisar",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado por lectura web 2026-12-12 (HTTP 200); sustituto en inglés"
+    },
+    {
+      "id": "rfc1918",
+      "url": "https://www.rfc-editor.org/rfc/rfc1918",
+      "titulo": "RFC 1918 — Address Allocation for Private Internets",
+      "autor": "Y. Rekhter, B. Moskowitz, D. Karrenberg, G. J. de Groot y E. Lear (IETF, BCP 5, 1996)",
+      "idioma": "en",
+      "tipo": "documentación oficial",
+      "unidadIds": [
+        "2",
+        "5"
+      ],
+      "seccion": "§3 Private Address Space: 10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16",
+      "minuto": null,
+      "acceso": "sin registro",
+      "costo": "gratis",
+      "licencia": "licencia de los RFC (no CC); distribución ilimitada según el propio RFC",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado por lectura web 2026-12-12 (HTTP 200)"
+    },
+    {
+      "id": "iana-especial",
+      "url": "https://www.iana.org/assignments/iana-ipv4-special-registry/iana-ipv4-special-registry.txt",
+      "titulo": "IANA — IPv4 Special-Purpose Address Space",
+      "autor": "IANA",
+      "idioma": "en",
+      "tipo": "documentación oficial",
+      "unidadIds": [
+        "2",
+        "5"
+      ],
+      "seccion": "Filas Private-Use [RFC 1918] y bloques especiales (loopback, link-local, documentación)",
+      "minuto": null,
+      "acceso": "sin registro",
+      "costo": "gratis",
+      "licencia": "no consta licencia CC; enlazar",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado por lectura web 2026-12-12 (HTTP 200)"
+    },
+    {
+      "id": "ieee-get",
+      "url": "https://ieeexplore.ieee.org/browse/standards/get-program/page/series?id=68",
+      "titulo": "IEEE GET Program — estándares IEEE 802",
+      "autor": "IEEE",
+      "idioma": "en",
+      "tipo": "manual autorizado",
+      "unidadIds": [
+        "2",
+        "4"
+      ],
+      "seccion": "Serie 802: 802.3 Ethernet y 802.11 entre otros",
+      "minuto": null,
+      "acceso": "PDF sin costo vía programa, requiere cuenta IEEE; alta no comprobada",
+      "costo": "gratis con cuenta (por comprobar)",
+      "licencia": "términos IEEE, no CC; no redistribuir",
+      "consulta": "2026-12-12",
+      "estado": "pendiente",
+      "estadoVerificacion": "página leída por fetch 2026-12-12; curl devolvió 418 antibot"
+    },
+    {
+      "id": "wireshark-labs",
+      "url": "https://gaia.cs.umass.edu/kurose_ross/wireshark.php",
+      "titulo": "Wireshark Labs — Kurose y Ross",
+      "autor": "J. F. Kurose y K. W. Ross, UMass Amherst",
+      "idioma": "en",
+      "tipo": "práctica",
+      "unidadIds": [
+        "2",
+        "3",
+        "5"
+      ],
+      "seccion": "Labs Ethernet/ARP, IP, DHCP y 802.11 con trazas descargables",
+      "minuto": null,
+      "acceso": "sin registro; soluciones solo para instructores vía editorial",
+      "costo": "gratis",
+      "licencia": "© Kurose y Ross, uso libre citando la fuente según la página; enlazar a los autores",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado por lectura web 2026-12-12 (HTTP 200)"
+    },
+    {
+      "id": "subnet-practice",
+      "url": "https://onlinesubnetcalculator.com/subnetting-practice/",
+      "titulo": "Subnetting Practice — práctica interactiva",
+      "autor": "No consta autor identificable en la página",
+      "idioma": "en",
+      "tipo": "práctica interactiva",
+      "unidadIds": [
+        "5"
+      ],
+      "seccion": "Generador de ejercicios IPv4: red, broadcast, rango útil, máscara, siguiente subred (9 tipos, 3 niveles)",
+      "minuto": null,
+      "acceso": "sin cuenta, corre en el navegador según la página",
+      "costo": "gratis",
+      "licencia": "no consta",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado por lectura web 2026-12-12 (HTTP 200); sustituto en inglés"
+    },
+    {
+      "id": "calculadoraip",
+      "url": "https://calculadoraip.org/ejemplos/ejercicios-de-subnetting-resueltos",
+      "titulo": "Ejercicios de subnetting resueltos: 12 prácticas paso a paso",
+      "autor": "No consta autor en la página («Laboratorio de redes»)",
+      "idioma": "es",
+      "tipo": "práctica",
+      "unidadIds": [
+        "5"
+      ],
+      "seccion": "Niveles red/broadcast, FLSM, VLSM con red ficticia y supernetting, con soluciones desplegables",
+      "minuto": null,
+      "acceso": "sin registro visible, marcado «Gratis»",
+      "costo": "gratis",
+      "licencia": "no consta",
+      "consulta": "2026-12-12",
+      "estado": "verificado",
+      "estadoVerificacion": "verificado por lectura web 2026-12-12 (HTTP 200); aritmética coherente en casos revisados"
+    }
+  ],
+  "herramienta": {
+    "titulo": "Práctica de direccionamiento IPv4 en redes ficticias",
+    "estado": "borrador",
+    "ejemploPrecargado": "Red ficticia de documentación 198.51.100.0/24 dividida en 4 subredes /26: tabla con red, broadcast, rango utilizable y 62 hosts por subred; IP/prefijo editables validados, /31 y /32 tratados como casos límite explicados y octeto mayor que 255 rechazado conservando la última salida válida.",
+    "estadoOriginal": "especificada"
+  }
+}
