@@ -133,31 +133,52 @@
       "subtemas": [
         {
           "id": "1.1",
-          "titulo": "Conceptos básicos"
+          "titulo": "Conceptos básicos",
+          "paginas": [
+            4
+          ]
         },
         {
           "id": "1.2",
-          "titulo": "Objetivos de las Bases de Datos"
+          "titulo": "Objetivos de las Bases de Datos",
+          "paginas": [
+            4
+          ]
         },
         {
           "id": "1.3",
-          "titulo": "Áreas de Aplicación de los Sistemas de Bases de datos"
+          "titulo": "Áreas de Aplicación de los Sistemas de Bases de datos",
+          "paginas": [
+            4
+          ]
         },
         {
           "id": "1.4",
-          "titulo": "Modelos de bases de datos"
+          "titulo": "Modelos de bases de datos",
+          "paginas": [
+            4
+          ]
         },
         {
           "id": "1.5",
-          "titulo": "Clasificación de Bases de Datos"
+          "titulo": "Clasificación de Bases de Datos",
+          "paginas": [
+            4
+          ]
         },
         {
           "id": "1.6",
-          "titulo": "Arquitectura de base de datos"
+          "titulo": "Arquitectura de base de datos",
+          "paginas": [
+            4
+          ]
         },
         {
           "id": "1.7",
-          "titulo": "Arquitectura del SGBD"
+          "titulo": "Arquitectura del SGBD",
+          "paginas": [
+            4
+          ]
         }
       ],
       "aplicacion": "En un sistema de ventas, la base de datos evita que el precio de un producto viva copiado en cada nota: se guarda una vez y todas las consultas leen el mismo valor, con permisos distintos para cajero y administrador.",
@@ -279,23 +300,38 @@
       "subtemas": [
         {
           "id": "2.1",
-          "titulo": "El Proceso de Diseño"
+          "titulo": "El Proceso de Diseño",
+          "paginas": [
+            4
+          ]
         },
         {
           "id": "2.2",
-          "titulo": "Modelo Entidad-Relación"
+          "titulo": "Modelo Entidad-Relación",
+          "paginas": [
+            4
+          ]
         },
         {
           "id": "2.3",
-          "titulo": "Diseño con diagramas E-R"
+          "titulo": "Diseño con diagramas E-R",
+          "paginas": [
+            4
+          ]
         },
         {
           "id": "2.4",
-          "titulo": "Modelo E-R extendido"
+          "titulo": "Modelo E-R extendido",
+          "paginas": [
+            4
+          ]
         },
         {
           "id": "2.5",
-          "titulo": "La Notación E-R con UML."
+          "titulo": "La Notación E-R con UML.",
+          "paginas": [
+            4
+          ]
         }
       ],
       "aplicacion": "Al diseñar el sistema de una biblioteca escolar, primero se acuerda el diagrama E-R con la bibliotecaria (qué es un préstamo, si un socio puede tener varios) y solo después se crean tablas: corregir el diagrama es barato, corregir datos ya cargados no.",
@@ -418,31 +454,52 @@
       "subtemas": [
         {
           "id": "3.1",
-          "titulo": "Introducción al modelo relacional"
+          "titulo": "Introducción al modelo relacional",
+          "paginas": [
+            4
+          ]
         },
         {
           "id": "3.2",
-          "titulo": "Conversión de Modelo E-R a Modelo relacional"
+          "titulo": "Conversión de Modelo E-R a Modelo relacional",
+          "paginas": [
+            4
+          ]
         },
         {
           "id": "3.3",
-          "titulo": "Esquema de la base de datos"
+          "titulo": "Esquema de la base de datos",
+          "paginas": [
+            4
+          ]
         },
         {
           "id": "3.4",
-          "titulo": "Restricciones"
+          "titulo": "Restricciones",
+          "paginas": [
+            4
+          ]
         },
         {
           "id": "3.3.1",
-          "titulo": "Integridad de entidad"
+          "titulo": "Integridad de entidad",
+          "paginas": [
+            4
+          ]
         },
         {
           "id": "3.3.2",
-          "titulo": "Integridad referencial"
+          "titulo": "Integridad referencial",
+          "paginas": [
+            4
+          ]
         },
         {
           "id": "3.5",
-          "titulo": "Integridad de dominio"
+          "titulo": "Integridad de dominio",
+          "paginas": [
+            4
+          ]
         }
       ],
       "aplicacion": "En el sistema de la biblioteca, Libro.editorial_id como foránea impide registrar un libro de una editorial inexistente, y la tabla intermedia LibroAutor permite coautorías sin repetir el libro por cada autor.",
@@ -588,7 +645,10 @@
         },
         {
           "id": "4.7",
-          "titulo": "Otras formas normales."
+          "titulo": "Otras formas normales.",
+          "paginas": [
+            5
+          ]
         }
       ],
       "aplicacion": "En inscripciones escolares, guardar el nombre del alumno y de la materia en cada renglón de inscripción hace que corregir un nombre exija tocar muchos renglones; al separar Alumno, Materia e Inscripcion, cada nombre vive una vez.",

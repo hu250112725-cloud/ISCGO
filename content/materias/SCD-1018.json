@@ -248,31 +248,52 @@
         },
         {
           "id": "2.1.1",
-          "titulo": "Materiales semiconductores tipo N y tipo P"
+          "titulo": "Materiales semiconductores tipo N y tipo P",
+          "paginas": [
+            6
+          ]
         },
         {
           "id": "2.1.2",
-          "titulo": "Dispositivos semiconductores"
+          "titulo": "Dispositivos semiconductores",
+          "paginas": [
+            6
+          ]
         },
         {
           "id": "2.1.2.1",
-          "titulo": "Diodos (LED, rectificadores, Zener) [impreso 1.3.2.1]"
+          "titulo": "Diodos (LED, rectificadores, Zener) [impreso 1.3.2.1]",
+          "paginas": [
+            6
+          ]
         },
         {
           "id": "2.1.3",
-          "titulo": "Transistores bipolares (BJT)"
+          "titulo": "Transistores bipolares (BJT)",
+          "paginas": [
+            6
+          ]
         },
         {
           "id": "2.1.4",
-          "titulo": "Tiristores (SCR, DIAC, TRIAC)"
+          "titulo": "Tiristores (SCR, DIAC, TRIAC)",
+          "paginas": [
+            6
+          ]
         },
         {
           "id": "2.2",
-          "titulo": "Amplificadores operacionales"
+          "titulo": "Amplificadores operacionales",
+          "paginas": [
+            6
+          ]
         },
         {
           "id": "2.3",
-          "titulo": "Armar una fuente de voltaje en base a un diseño propuesto"
+          "titulo": "Armar una fuente de voltaje en base a un diseño propuesto",
+          "paginas": [
+            6
+          ]
         }
       ],
       "aplicacion": "[Propio] Un pin de microcontrolador entrega miliamperios: para encender un LED, mover un relevador o leer un sensor se usan la resistencia limitadora, el BJT como interruptor y el op-amp como acondicionador de señal.",
