@@ -25,7 +25,7 @@ export interface Iteracion {
   b: number;
   m: number;
   fm: number;
-  /** Cota de error del punto medio del intervalo conservado: (b − a)/2. */
+  /** Distancia mayor del punto medio mostrado a los extremos del intervalo conservado. */
   cota: number;
   decision: string;
 }
@@ -57,9 +57,18 @@ export function parseNumero(texto: string, etiqueta: string): number {
   return v;
 }
 
-export function formatear(n: number, decimales = 6): string {
-  const r = Number(n.toFixed(decimales));
-  return String(Object.is(r, -0) ? 0 : r);
+// Conserva la precisión de ida y vuelta: la cota corresponde al número que se muestra.
+export function formatear(n: number): string {
+  return String(n);
+}
+
+function medio(a: number, b: number): number {
+  return a / 2 + b / 2;
+}
+
+function radio(a: number, b: number): number {
+  const m = medio(a, b);
+  return Math.max(m - a, b - m);
 }
 
 export function biseccion(
@@ -86,6 +95,9 @@ export function biseccion(
   }
   if (fa === 0 || fb === 0) {
     const raiz = fa === 0 ? a : b;
+    if (funcionId !== 'lineal') {
+      throw new Error('La evaluación numérica de un extremo da cero. No confirma una raíz exacta; elige extremos con valores no nulos y de signos opuestos.');
+    }
     return {
       tipo: 'raiz-en-extremo',
       funcionId,
@@ -101,7 +113,7 @@ export function biseccion(
       mensaje: `Raíz exacta en el extremo ${fa === 0 ? 'izquierdo' : 'derecho'}: f(${formatear(raiz)}) = 0, sin necesidad de iterar.`,
     };
   }
-  if (fa * fb > 0) {
+  if (Math.sign(fa) === Math.sign(fb)) {
     throw new Error(
       `No hay cambio de signo en [${formatear(a)}, ${formatear(b)}]: f(a) = ${formatear(fa)} y f(b) = ${formatear(fb)} tienen el mismo signo; bisección no garantiza una raíz ahí.`,
     );
@@ -110,19 +122,27 @@ export function biseccion(
   const iteraciones: Iteracion[] = [];
   let signoA = Math.sign(fa);
   let avisoTope = false;
-  while ((b - a) / 2 > tol) {
+  let motivoTope = '';
+  while (radio(a, b) > tol) {
     if (iteraciones.length >= MAX_ITERACIONES) {
       avisoTope = true;
+      motivoTope = 'Se alcanzó el máximo de iteraciones';
       break;
     }
-    const m = (a + b) / 2;
+    const m = medio(a, b);
     if (m === a || m === b) {
       avisoTope = true;
+      motivoTope = 'La precisión numérica impide dividir más el intervalo';
       break;
     }
     const fm = funcion.f(m);
     let decision: string;
     if (fm === 0) {
+      if (funcionId !== 'lineal') {
+        avisoTope = true;
+        motivoTope = 'La evaluación numérica de f(m) da cero, sin confirmar que m sea una raíz exacta';
+        break;
+      }
       iteraciones.push({
         n: iteraciones.length + 1,
         a: m,
@@ -150,18 +170,18 @@ export function biseccion(
       b,
       m,
       fm,
-      cota: (b - a) / 2,
+      cota: radio(a, b),
       decision,
     });
   }
 
-  const puntoMedio = (a + b) / 2;
-  const cota = (b - a) / 2;
+  const puntoMedio = medio(a, b);
+  const cota = radio(a, b);
   const mensaje = avisoTope
-    ? `Se alcanzó el tope de seguridad de ${MAX_ITERACIONES} iteraciones sin cumplir la tolerancia; la raíz sigue en [${formatear(a)}, ${formatear(b)}] con cota ${formatear(cota, 10)}.`
+    ? `${motivoTope}. No se alcanzó la tolerancia; se conserva el intervalo [${formatear(a)}, ${formatear(b)}] con cota ${formatear(cota)}.`
     : iteraciones.length === 0
-      ? `El intervalo inicial ya cumple la tolerancia: la raíz está en [${formatear(a)}, ${formatear(b)}]; el punto medio ${formatear(puntoMedio)} dista de ella a lo sumo la cota ${formatear(cota, 10)} ≤ ${formatear(tol, 10)}.`
-      : `Tras ${iteraciones.length} iteraciones, la raíz está en [${formatear(a)}, ${formatear(b)}]; la aproximación es el punto medio ${formatear(puntoMedio)} y dista de la raíz a lo sumo la cota garantizada ${formatear(cota, 10)} ≤ ${formatear(tol, 10)}. La cota es una garantía; el error real es desconocido en general y suele ser menor.`;
+      ? `El intervalo inicial ya cumple la tolerancia: la raíz está en [${formatear(a)}, ${formatear(b)}]; el punto medio ${formatear(puntoMedio)} dista de ella a lo sumo la cota ${formatear(cota)} ≤ ${formatear(tol)}.`
+      : `Tras ${iteraciones.length} iteraciones, la raíz está en [${formatear(a)}, ${formatear(b)}]; la aproximación es el punto medio ${formatear(puntoMedio)} y dista de la raíz a lo sumo la cota garantizada ${formatear(cota)} ≤ ${formatear(tol)}. La cota es una garantía; el error real es desconocido en general y suele ser menor.`;
 
   return {
     tipo: 'iteraciones',

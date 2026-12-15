@@ -6,7 +6,7 @@ test('normal: x³−x−2 en [1, 2], tol=0.01 → 6 iteraciones, [1.515625, 1.53
   expect(r.iteraciones).toHaveLength(6);
   expect(r.intervaloFinal).toEqual({ a: 1.515625, b: 1.53125 });
   expect(r.puntoMedio).toBe(1.5234375);
-  expect(formatear(r.puntoMedio)).toBe('1.523438');
+  expect(formatear(r.puntoMedio)).toBe('1.5234375');
   expect(r.cota).toBe(0.0078125);
   expect(r.cota).toBeLessThanOrEqual(0.01);
   // La cota decrece a la mitad en cada fila.
@@ -43,4 +43,12 @@ test('catálogo: x²−2 en [1, 2] aproxima √2 y cos x − x en [0, 1] converg
   expect(Math.abs(r.puntoMedio - Math.SQRT2)).toBeLessThanOrEqual(r.cota);
   const c = biseccion('coseno', '0', '1', '0.001');
   expect(c.puntoMedio).toBeCloseTo(0.739085, 2);
+});
+
+test('un cero numérico no se presenta como una raíz exacta', () => {
+  const r = biseccion('cubica', '1.5213797068045674', '1.5213797068045678', '1e-20');
+  expect(r.avisoTope).toBe(true);
+  expect(r.raizExacta).toBeNull();
+  expect(r.cota).toBeGreaterThan(0);
+  expect(r.mensaje).toContain('No se alcanzó la tolerancia');
 });

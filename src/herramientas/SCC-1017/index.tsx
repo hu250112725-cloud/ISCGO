@@ -121,13 +121,11 @@ export default function RecorridoBiseccion() {
       </div>
 
       <p aria-live="polite">
-        {resultado.tipo === 'raiz-en-extremo'
+        {completo || resultado.tipo === 'raiz-en-extremo'
           ? resultado.mensaje
           : visibles === 0
             ? `${resultado.etiqueta}: f(a) = ${formatear(resultado.fa)} y f(b) = ${formatear(resultado.fb)} tienen signos opuestos. Pulsa «Paso siguiente» o «Completar» para recorrer las iteraciones.`
-            : completo
-              ? resultado.mensaje
-              : `Iteración ${visibles} de ${total}: intervalo conservado [${formatear(ultimaVisible?.a ?? 0)}, ${formatear(ultimaVisible?.b ?? 0)}], cota de error ${formatear(ultimaVisible?.cota ?? 0, 10)}. ${ultimaVisible?.decision ?? ''}`}
+            : `Iteración ${visibles} de ${total}: intervalo conservado [${formatear(ultimaVisible?.a ?? 0)}, ${formatear(ultimaVisible?.b ?? 0)}], cota para el punto medio del nuevo intervalo: ${formatear(ultimaVisible?.cota ?? 0)}. ${ultimaVisible?.decision ?? ''}`}
         {error ? ' (Salida anterior válida.)' : ''}
       </p>
 
@@ -136,7 +134,7 @@ export default function RecorridoBiseccion() {
           <table>
             <caption>
               Iteraciones de bisección: a y b son el intervalo conservado tras evaluar el punto
-              medio m
+              medio m del intervalo anterior. La cota corresponde al punto medio del intervalo nuevo.
             </caption>
             <thead>
               <tr>
@@ -145,7 +143,7 @@ export default function RecorridoBiseccion() {
                 <th scope="col">b (nuevo)</th>
                 <th scope="col">Punto medio m</th>
                 <th scope="col">f(m)</th>
-                <th scope="col">Cota de error (b − a)/2</th>
+                <th scope="col">Cota del nuevo punto medio</th>
                 <th scope="col">Decisión</th>
               </tr>
             </thead>
@@ -157,7 +155,7 @@ export default function RecorridoBiseccion() {
                   <td>{formatear(it.b)}</td>
                   <td>{formatear(it.m)}</td>
                   <td>{formatear(it.fm)}</td>
-                  <td>{formatear(it.cota, 10)}</td>
+                  <td>{formatear(it.cota)}</td>
                   <td>
                     {it.n === visibles ? '▶ última iteración mostrada; ' : ''}
                     {it.decision}
@@ -176,8 +174,8 @@ export default function RecorridoBiseccion() {
             La raíz está en [{formatear(resultado.intervaloFinal.a)},{' '}
             {formatear(resultado.intervaloFinal.b)}]; el punto medio{' '}
             {formatear(resultado.puntoMedio)} dista de ella a lo sumo la cota garantizada{' '}
-            {formatear(resultado.cota, 10)}, tras {total} iteraciones. La cota no es el error
-            real: es el peor caso garantizado por el ancho del intervalo.
+            {formatear(resultado.cota)}, tras {total} iteraciones. La cota no es el error
+            real: es la mayor distancia del punto medio mostrado a los extremos.
           </p>
         </section>
       )}

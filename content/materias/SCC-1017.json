@@ -134,10 +134,10 @@
           "Valor verdadero de referencia: π = 3.14159265…",
           "Error absoluto = |3.14159265 − 3.1416| ≈ 7.35×10⁻⁶.",
           "Error relativo = 7.35×10⁻⁶ / 3.14159265 ≈ 2.34×10⁻⁶, es decir ≈ 0.000234 %.",
-          "3.1416 tiene 5 cifras significativas; el error aparece recién en la sexta cifra decimal."
+          "3.1416 tiene cinco cifras significativas y es π redondeado a cuatro decimales."
         ],
         "pruebaEscritorio": [
-          "Comprobación: 3.1416 − 7.35×10⁻⁶ = 3.14159265, que coincide con π a 8 decimales; el error relativo (2.34×10⁻⁶) es menor que media unidad de la última cifra significativa relativa (0.5×10⁻⁴), coherente con un redondeo correcto."
+          "Comprobación: 3.1416 − 7.35×10⁻⁶ = 3.14159265, que coincide con π a 8 decimales; el error absoluto es menor que 0.00005, la mitad de la unidad en el cuarto decimal."
         ]
       },
       "ejercicios": [
@@ -277,7 +277,7 @@
           "Iteración 3: m=1.625, f(m)=0.666016 → [1.5, 1.625].",
           "Iteración 4: m=1.5625, f(m)=0.252197 → [1.5, 1.5625].",
           "Iteración 5: m=1.53125, f(m)=0.059113 → [1.5, 1.53125]; cota = 0.03125/2 = 0.015625 > 0.01, se continúa.",
-          "Iteración 6: m=1.515625, f(m)=−0.033753 → [1.515625, 1.53125]; cota = 0.015625/2 = 0.0078125 ≤ 0.01, paro.",
+          "Iteración 6: m=1.515625, f(m)=−0.034054 → [1.515625, 1.53125]; cota = 0.015625/2 = 0.0078125 ≤ 0.01, paro.",
           "Aproximación: punto medio 1.523438 con error absoluto garantizado ≤ 0.0078125. Número de iteraciones previsto: (2−1)/2^(n+1) ≤ 0.01 ⇒ n ≥ 6."
         ],
         "pruebaEscritorio": [
@@ -832,7 +832,7 @@
           "Con el doble de paso, RK4 es unas 4000 veces más preciso aquí: es el efecto del orden 4 frente al orden 1."
         ],
         "pruebaEscritorio": [
-          "Prueba de escritorio: Euler con h=0.1 equivale a (1.1)²=1.21 < e^0.2 porque subestima el crecimiento; RK4 reproduce e^0.2 a 6 decimales (1.221400 vs 1.221403)."
+          "Prueba de escritorio: Euler con h=0.1 equivale a (1.1)²=1.21 < e^0.2 porque subestima el crecimiento; RK4 da 1.221400 frente a e^0.2 ≈ 1.221403. Ambos valores coinciden al redondear a cinco decimales."
         ]
       },
       "ejercicios": [
